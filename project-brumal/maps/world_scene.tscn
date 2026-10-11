@@ -277,7 +277,6 @@ _switch = NodePath("Switch")
 
 [node name="Switch" parent="World/OGTestMap/WallLampBody" instance=ExtResource("10_ep2rr")]
 transform = Transform3D(3.3333328, 0, 0, 0, 3.3333328, 0, 0, 0, 3.3333328, -8.806252, -8.510425, -10.684543)
-outline_width = 1.0
 
 [node name="Ore" parent="World/OGTestMap" instance=ExtResource("16_ep2rr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.887019, 1.8899016, 4.9641023)

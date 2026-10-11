@@ -1,3 +1,4 @@
+using System;
 using System.Net.Http.Headers;
 using Godot;
 public partial class PlayerData : Node
@@ -32,7 +33,18 @@ public partial class PlayerData : Node
 
 	// states
 	public static string CurrentState = "";
+	public string GetCurrentState() => CurrentState;
+	public void SetCurrentState(String value)
+	{
+		CurrentState = value;
+	}
+
+
 	public static string CurrentItem = "";
+	
+	
+	
+	
 	public static bool IsInAir = false;
 	public static bool IsBlocking = false;
 	public static bool[] hotbarinventory = {false, false, false, false, false};
@@ -40,5 +52,14 @@ public partial class PlayerData : Node
 
 	// raycast
 	public static (bool colliding, Vector3? point) ray;
+
+
 	public static Node collider;
+	public Node GetCollider() => collider;
+	public void SetCollider(Node value)
+	{
+		collider = value;
+	
+	}
+
 }

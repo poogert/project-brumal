@@ -23,13 +23,17 @@ public partial class PickaxeScript : Node3D
 
 	public override void _Process(double delta)
 	{
-		//GD.Print(holdingTimer);
+
 		if (PlayerData.CurrentState == "running" && isHolding == false && !(Input.IsActionPressed("leftclick")))
 		{
 			stateMachine.Travel(Anim[5]);
-		}else if (!(PlayerData.CurrentState == "running") && isHolding == false && !(Input.IsActionPressed("leftclick"))){
+
+		} else if (!(PlayerData.CurrentState == "running") && isHolding == false && !(Input.IsActionPressed("leftclick"))) {
+
 			stateMachine.Travel(Anim[1]);
 		}
+
+		
 		if (Input.IsActionPressed("leftclick") && !(stateMachine.GetCurrentNode() == Anim[4]) && !(stateMachine.GetCurrentNode() == Anim[3]))
 		{
 			holdingTimer += delta;
@@ -42,29 +46,30 @@ public partial class PickaxeScript : Node3D
 			}
 
 			
-		}else
-		{	
-			if (holdingTimer >= HOLD_TIME)
-			{
+		} else {
+
+			if (holdingTimer >= HOLD_TIME) {
+				
 				Mine();
+
 				if (Mine() == true)
 				{
+				
 					stateMachine.Travel(Anim[3]);
-				}
-				else
-				{
+				
+				} else {
+				
 					stateMachine.Travel(Anim[4]);
 
 				}
 				
-				//PlayStrikeTween();
 				holdingTimer = 0.0;
 				
-			}else 	if (isHolding) 
-			{ 
-				//ResetSwingTween();
+			} else if (isHolding) { 
+
 				stateMachine.Travel(Anim[1]);
 				isHolding = false;
+
 			}
 			
 			holdingTimer = 0.0;
@@ -78,13 +83,8 @@ public partial class PickaxeScript : Node3D
 	public bool Mine()
 	{
 
-		GD.Print("Attempting mining");
-
 		if (PlayerData.collider == null) 
-		{ 
-			GD.Print("raycast isnt grabbing anything");
 			return false;
-		}
 
 		Node nodeobject = PlayerData.collider.GetParent().GetParent();
 		Mineable mineable = findObject(nodeobject);
@@ -92,13 +92,9 @@ public partial class PickaxeScript : Node3D
 		if (mineable != null) 
 		{ 
 			mineable.Mine(); 
-			GD.Print("success");
 			return true;
 
-		} else
-		{
-			GD.Print("the thing youre mining is wrong -> " + nodeobject.Name);
-			GD.Print("failed");
+		} else {
 			return false;
 		}
 		
