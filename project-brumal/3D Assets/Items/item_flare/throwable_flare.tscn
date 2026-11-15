@@ -1,12 +1,12 @@
-[gd_scene load_steps=8 format=4 uid="uid://dinscgucgqm5p"]
+[gd_scene format=4 uid="uid://dinscgucgqm5p"]
 
-[ext_resource type="Script" uid="uid://nqm158pgf5ux" path="res://3D Assets/Items/item_flare/ThrowableFlareScript.cs" id="1_hgnl6"]
+[ext_resource type="Script" uid="uid://cysq6sfut7jbw" path="res://3D Assets/Items/item_flare/ThrowableFlareScriptGD.gd" id="1_hgnl6"]
 [ext_resource type="Texture2D" uid="uid://bjcntg6yemsx0" path="res://3D Assets/Items/item_flare/UsedFlare_NewFlareUsed.png" id="2_hgnl6"]
 [ext_resource type="PackedScene" uid="uid://bo6db23py38y8" path="res://3D Assets/Items/item_flare/flare_particles.tscn" id="2_resfx"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_td65t"]
 margin = 0.02
-radius = 0.2
+radius = 0.15
 height = 1.5
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jgbxw"]
@@ -49,29 +49,29 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_qr3ta")
 
-[node name="flare" type="Node3D" node_paths=PackedStringArray("timer", "light", "particles")]
+[node name="flare" type="Node3D" unique_id=1479481662 node_paths=PackedStringArray("timer", "light", "particles")]
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0, 0, 0)
 script = ExtResource("1_hgnl6")
 timer = NodePath("Timer")
 light = NodePath("RigidBody3D/CollisionShape3D/Cylinder_007/OmniLight3D")
 particles = NodePath("RigidBody3D/CollisionShape3D/Cylinder_007/OmniLight3D/FlareParticles")
 
-[node name="RigidBody3D" type="RigidBody3D" parent="."]
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1233388137]
 mass = 0.1
 center_of_mass_mode = 1
 continuous_cd = true
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=539599366]
 transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, -0.06382125, 0)
 shape = SubResource("CapsuleShape3D_td65t")
 
-[node name="Cylinder_007" type="MeshInstance3D" parent="RigidBody3D/CollisionShape3D"]
+[node name="Cylinder_007" type="MeshInstance3D" parent="RigidBody3D/CollisionShape3D" unique_id=1016266369]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.063821256, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_m1pcp")
 skeleton = NodePath("")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="RigidBody3D/CollisionShape3D/Cylinder_007"]
+[node name="OmniLight3D" type="OmniLight3D" parent="RigidBody3D/CollisionShape3D/Cylinder_007" unique_id=2113915466]
 transform = Transform3D(1.6666669, 0, 0, 0, 1.6666669, 0, 0, 0, 1.6666669, 0, 0.6691161, 0)
 layers = 3
 light_color = Color(1, 0.14117648, 0, 1)
@@ -80,12 +80,12 @@ light_size = 0.206
 shadow_enabled = true
 omni_range = 20.0
 
-[node name="FlareParticles" parent="RigidBody3D/CollisionShape3D/Cylinder_007/OmniLight3D" instance=ExtResource("2_resfx")]
+[node name="FlareParticles" parent="RigidBody3D/CollisionShape3D/Cylinder_007/OmniLight3D" unique_id=95419701 instance=ExtResource("2_resfx")]
 transform = Transform3D(-2.1855695e-09, -0.05, 0, 0.05, -2.1855695e-09, 0, 0, 0, 0.05, -3.3981267e-09, -0.20772964, 0)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=2083400169]
 wait_time = 20.0
 one_shot = true
 autostart = true
 
-[node name="UsedFlare" type="Node3D" parent="."]
+[node name="UsedFlare" type="Node3D" parent="." unique_id=1942605867]

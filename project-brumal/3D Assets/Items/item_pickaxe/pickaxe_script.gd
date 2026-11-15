@@ -14,12 +14,14 @@ const HIT = &"Hit"          # 3
 const MISS = &"Miss"        # 4
 const SPRINT = &"Sprint"    # 5
 
-@onready var player_data: Node = get_node("/root/PlayerData")
+@onready var player_data = load("res://player/playerdata.gd")
+
+
 
 func _ready() -> void:
 	animation_tree =  get_node("AnimationTree") as AnimationTree
 	state_machine = animation_tree.get("parameters/playback") as AnimationNodeStateMachinePlayback
-	state_machine.state(EQUIP)
+	state_machine.start(EQUIP)
 
 
 func _process(delta: float) -> void:
@@ -92,7 +94,7 @@ func find_object(target: Node) -> Node:
 	return find_object(target.get_parent())
 
 	
-func get_player_state() -> String:
+func get_player_state():
 	return player_data.GetCurrentState()
 
 func get_player_collider() -> Node:

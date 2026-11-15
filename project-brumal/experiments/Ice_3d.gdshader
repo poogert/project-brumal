@@ -155,52 +155,52 @@ vec4 paletteLookup(float x){
 #define VOLUME_Z    0.7
 
 vec2 latticeOffset(vec2 cell) {
-    float row = floor(cell.y);
-    return vec2(0.0);
+	float row = floor(cell.y);
+	return vec2(0.0);
 }
 
 vec3 hash3(vec3 p) {
-    p = vec3(dot(p, vec3(127.1, 311.7, 74.7)),
-             dot(p, vec3(269.5, 183.3, 246.1)),
-             dot(p, vec3(113.5, 271.9, 124.6)));
-    return fract(sin(p) * 43758.5453);
+	p = vec3(dot(p, vec3(127.1, 311.7, 74.7)),
+			 dot(p, vec3(269.5, 183.3, 246.1)),
+			 dot(p, vec3(113.5, 271.9, 124.6)));
+	return fract(sin(p) * 43758.5453);
 }
 
 float metricDist3(vec3 d, float ang) {
-    float s = sin(ang), c = cos(ang);
-    d.xy = mat2(vec2(c, -s), vec2(s, c)) * d.xy;
-    d.x *= cellStretch; d.y /= cellStretch;
-    float p  = max(minkowskiP, 0.1);
-    float md = pow(pow(abs(d.x), p) + pow(abs(d.y), p) + pow(abs(d.z), p), 1.0 / p);
-    return md * (1.0 + starDepth * cos(starPoints * atan(d.y, d.x)));
+	float s = sin(ang), c = cos(ang);
+	d.xy = mat2(vec2(c, -s), vec2(s, c)) * d.xy;
+	d.x *= cellStretch; d.y /= cellStretch;
+	float p  = max(minkowskiP, 0.1);
+	float md = pow(pow(abs(d.x), p) + pow(abs(d.y), p) + pow(abs(d.z), p), 1.0 / p);
+	return md * (1.0 + starDepth * cos(starPoints * atan(d.y, d.x)));
 }
 
 float cellSpin(vec2 cell) {
-    float turns = cellAngle / 360.0;
-    turns += spinPhase;
-    return -turns * TAU;
+	float turns = cellAngle / 360.0;
+	turns += spinPhase;
+	return -turns * TAU;
 }
 
 float smin(float a, float b, float k) {
-    if (k <= 0.0) return min(a, b);
-    float h = clamp(0.5 + 0.5 * (a - b) / k, 0.0, 1.0);
-    return mix(a, b, h) - k * h * (1.0 - h);
+	if (k <= 0.0) return min(a, b);
+	float h = clamp(0.5 + 0.5 * (a - b) / k, 0.0, 1.0);
+	return mix(a, b, h) - k * h * (1.0 - h);
 }
 
 void consider(float d, inout float f1, inout float f2) {
-    if      (d < f1) f2 = f1;
-    else if (d < f2) f2 = d;
-    f1 = smin(f1, d, smoothK);
+	if      (d < f1) f2 = f1;
+	else if (d < f2) f2 = d;
+	f1 = smin(f1, d, smoothK);
 }
 
 float comboValue(float f1, float f2) {
-    float s = 1.0 / max(cellRadius, 0.001);
-    f1 *= s; f2 *= s;
-    float v;
-    v = f1 / max(f2, 0.001);
-    v = clamp(v, 0.0, 1.0);
+	float s = 1.0 / max(cellRadius, 0.001);
+	f1 *= s; f2 *= s;
+	float v;
+	v = f1 / max(f2, 0.001);
+	v = clamp(v, 0.0, 1.0);
 
-    return clamp(v, 0.0, 1.0);
+	return clamp(v, 0.0, 1.0);
 }
 
 #define CELL_EMPTY_LO 4.0
@@ -208,28 +208,28 @@ float comboValue(float f1, float f2) {
 #define CELL_EMPTY_VALUE 1.0
 
 float cellFinish(float f1, float f2, bool doCells) {
-    float v = comboValue(f1, f2);
-    if (doCells) v = mix(v, CELL_EMPTY_VALUE, smoothstep(CELL_EMPTY_LO, CELL_EMPTY_HI, f1));
-    
-    return v;
+	float v = comboValue(f1, f2);
+	if (doCells) v = mix(v, CELL_EMPTY_VALUE, smoothstep(CELL_EMPTY_LO, CELL_EMPTY_HI, f1));
+	
+	return v;
 }
 
 float cellFieldVol(vec3 P){
   vec3 ip = floor(P), fp = fract(P);
   float f1 = 8.0, f2 = 8.0;
   for (int k = -1; k <= 1; k++) {
-    for (int j = -2; j <= 2; j++) {
-      for (int i = -2; i <= 2; i++) {
-        vec3 g    = vec3(float(i), float(j), float(k));
-        vec3 cell = ip + g;
-        vec3 rnd  = hash3(cell);
-        vec3 pt   = g + vec3(mix(vec2(0.5), rnd.xy, jitter), rnd.z);
-        pt.xy    += latticeOffset(cell.xy) * (1.0 - jitter);
-        vec3 d    = pt - fp;
-        d.z      *= VOLUME_Z;
-        consider(metricDist3(d, cellSpin(cell.xy)), f1, f2);
-      }
-    }
+	for (int j = -2; j <= 2; j++) {
+	  for (int i = -2; i <= 2; i++) {
+		vec3 g    = vec3(float(i), float(j), float(k));
+		vec3 cell = ip + g;
+		vec3 rnd  = hash3(cell);
+		vec3 pt   = g + vec3(mix(vec2(0.5), rnd.xy, jitter), rnd.z);
+		pt.xy    += latticeOffset(cell.xy) * (1.0 - jitter);
+		vec3 d    = pt - fp;
+		d.z      *= VOLUME_Z;
+		consider(metricDist3(d, cellSpin(cell.xy)), f1, f2);
+	  }
+	}
   }
   return cellFinish(f1, f2, false);
 }
@@ -237,11 +237,11 @@ float cellFBMVol(vec3 p){
   float v = 0.0, a = 0.5, norm = 0.0;
   int oct = int(octaves + 0.5);
   for (int i = 0; i < MAX_OCTAVES; i++) {
-    if (i >= oct) break;
-    v    += a * cellFieldVol(p);
-    norm += a;
-    p     = p * 2.0 + vec3(5.3, 1.7, 3.1);
-    a    *= gain;
+	if (i >= oct) break;
+	v    += a * cellFieldVol(p);
+	norm += a;
+	p     = p * 2.0 + vec3(5.3, 1.7, 3.1);
+	a    *= gain;
   }
   return v / norm;
 }
@@ -261,10 +261,10 @@ void fragment(){
   vec4 c = paletteLookup(n);
   vec3 col = c.rgb * tint.rgb;
   if (lit){
-    ALBEDO = col; ROUGHNESS = MAT_ROUGHNESS; METALLIC = MAT_METALLIC;
-    EMISSION = col * max(glow - 1.0, 0.0);
+	ALBEDO = col; ROUGHNESS = MAT_ROUGHNESS; METALLIC = MAT_METALLIC;
+	EMISSION = col * max(glow - 1.0, 0.0);
   } else {
-    ALBEDO = vec3(0.0); EMISSION = col * glow;
+	ALBEDO = vec3(0.0); EMISSION = col * glow;
   }
   ALPHA = c.a * tint.a;
 }

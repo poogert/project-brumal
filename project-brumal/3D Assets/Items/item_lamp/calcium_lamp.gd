@@ -16,7 +16,10 @@ var lamp_active: bool = false
 var flashing_active: bool = false
 var flicker_enabled: bool = true
 
-@onready var player_data: Node = get_node("/root/PlayerData")
+
+
+@onready var PlayerDataGD = "res://player/playerdata.gd"
+
 
 func _ready() -> void:
 
@@ -47,7 +50,7 @@ func handle_input():
 func turn_light_on() -> void:
 	
 	# no light if out of fuel
-	if (lamp_active || get_calcium_fuel() <= 0): 
+	if (lamp_active || (get_calcium_fuel() <= 0)): 
 		return
 
 	lamp_active 			= true
@@ -169,8 +172,8 @@ func _on_fuel_timer_timeout() -> void:
 # these are temporary since player data will be replaced
 # ========================================================================
 
-func get_calcium_fuel() -> float:
-	return player_data.GetCalciumFuel()
+func get_calcium_fuel():
+	return PlayerDataGD.GetCalciumFuel()
 
 func set_calcium_fuel(value: float) -> void:
-	player_data.SetCalciumFuel(value)
+	PlayerDataGD.SetCalciumFuel(value)

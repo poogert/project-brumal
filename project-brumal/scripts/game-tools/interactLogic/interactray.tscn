@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://h4wvm1qcl6i1"]
+[gd_scene format=3 uid="uid://h4wvm1qcl6i1"]
 
-[ext_resource type="Script" uid="uid://kg84m4ijlc73" path="res://scripts/game-tools/interactLogic/Interactray.cs" id="1_4wcro"]
+[ext_resource type="Script" uid="uid://boyoqyyjxkxuc" path="res://scripts/game-tools/interactLogic/interact_ray.gd" id="1_qm5kh"]
 
-[node name="interactray" type="RayCast3D"]
+[node name="interactray" type="RayCast3D" unique_id=2142817604]
 target_position = Vector3(0, 0, -3.5)
 debug_shape_custom_color = Color(1, 0, 1, 1)
-script = ExtResource("1_4wcro")
+script = ExtResource("1_qm5kh")

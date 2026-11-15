@@ -1,12 +1,12 @@
-[gd_scene load_steps=4 format=3 uid="uid://cjylo30xgtjw2"]
+[gd_scene format=3 uid="uid://cjylo30xgtjw2"]
 
 [ext_resource type="PackedScene" uid="uid://c6vx8325r66f8" path="res://3D Assets/Items/item_flare/flareUpdated.glb" id="1_ihtwa"]
-[ext_resource type="Script" uid="uid://bab667ijqjd6j" path="res://3D Assets/Items/item_flare/FlareScript.cs" id="2_ea7fx"]
+[ext_resource type="Script" uid="uid://ckth8gmhh2s20" path="res://3D Assets/Items/item_flare/flareScriptGD.gd" id="2_h76i4"]
 [ext_resource type="PackedScene" uid="uid://dinscgucgqm5p" path="res://3D Assets/Items/item_flare/throwable_flare.tscn" id="3_h76i4"]
 
-[node name="flare" type="Node3D"]
+[node name="flare" type="Node3D" unique_id=941126123]
 
-[node name="flareUpdated" parent="." instance=ExtResource("1_ihtwa")]
+[node name="flareUpdated" parent="." unique_id=410739146 instance=ExtResource("1_ihtwa")]
 transform = Transform3D(0.665, 0, 0, 0, 0.5840031, 0.3180651, 0, -0.3180651, 0.5840031, 0, 0, 0)
-script = ExtResource("2_ea7fx")
+script = ExtResource("2_h76i4")
 throwable = ExtResource("3_h76i4")

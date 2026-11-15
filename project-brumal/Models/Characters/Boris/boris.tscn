@@ -1,10 +1,10 @@
-[gd_scene load_steps=17 format=4 uid="uid://cie8veob6lupg"]
+[gd_scene format=4 uid="uid://cie8veob6lupg"]
 
-[ext_resource type="Script" uid="uid://dorv5day0fyr4" path="res://Models/Characters/Boris/BorisScript.cs" id="1_ddx8q"]
+[ext_resource type="Script" uid="uid://bdjtfn2jdet3o" path="res://Models/Characters/Boris/BorisScriptGD.gd" id="1_8ul2g"]
 [ext_resource type="Texture2D" uid="uid://docdrl52gjqog" path="res://Models/Characters/Boris/boris3_OLDMANTEXTURE2.png" id="1_ga26f"]
 [ext_resource type="Texture2D" uid="uid://csocxh88ytitc" path="res://Models/Characters/Boris/boris3_beanER.png" id="2_j535s"]
 [ext_resource type="Texture2D" uid="uid://t7hvqrywfniw" path="res://Models/Characters/Boris/BorisLamp_Ucupaint Material.png" id="4_8kae6"]
-[ext_resource type="Script" uid="uid://cxb8fnrp0rms3" path="res://Models/Characters/Boris/BorisLookAt.cs" id="5_8ul2g"]
+[ext_resource type="Script" uid="uid://be4tb17uvwm6p" path="res://Models/Characters/Boris/LookAtScript.gd" id="5_8ul2g"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lvdea"]
 resource_name = "Material.009"
@@ -652,18 +652,18 @@ _data = {
 &"Hunchback": SubResource("Animation_pfp8m")
 }
 
-[node name="boris" type="Node3D" node_paths=PackedStringArray("sound")]
+[node name="boris" type="Node3D" unique_id=1869161076 node_paths=PackedStringArray("sound")]
 transform = Transform3D(0.21556714, 0, 0, 0, 0.21, 0, 0, 0, 0.20990816, 0, 0, 0)
-script = ExtResource("1_ddx8q")
+script = ExtResource("1_8ul2g")
 sound = NodePath("AudioStreamPlayer3D")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=2088122830]
 pitch_scale = 0.95
 max_distance = 10.0
 attenuation_filter_cutoff_hz = 1.0
 attenuation_filter_db = -30.0
 
-[node name="Skeleton3D" type="Skeleton3D" parent="."]
+[node name="Skeleton3D" type="Skeleton3D" parent="." unique_id=655161620]
 bones/0/name = "hand_tweak.R"
 bones/0/parent = -1
 bones/0/rest = Transform3D(0.122272804, 0.4032776, 0.9068722, 0.9367734, -0.34875125, 0.028782012, 0.32787976, 0.8460143, -0.4204225, 0.09829458, 2.0616665, 3.6653752)
@@ -924,35 +924,35 @@ bones/36/position = Vector3(0.5551777, 1.536654, 0.5033597)
 bones/36/rotation = Quaternion(-0.67509997, -0.21033269, -0.6751002, 0.2103328)
 bones/36/scale = Vector3(1, 0.9999998, 0.9999999)
 
-[node name="Cube_005" type="MeshInstance3D" parent="Skeleton3D"]
+[node name="Cube_005" type="MeshInstance3D" parent="Skeleton3D" unique_id=1821655919]
 mesh = SubResource("ArrayMesh_ddx8q")
 skin = SubResource("Skin_8kae6")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Skeleton3D/Cube_005"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Skeleton3D/Cube_005" unique_id=1307041941]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/Cube_005/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/Cube_005/StaticBody3D" unique_id=442189332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7184681, -0.1973875, 0)
 shape = SubResource("CapsuleShape3D_8ul2g")
 
-[node name="Icosphere" type="MeshInstance3D" parent="Skeleton3D"]
+[node name="Icosphere" type="MeshInstance3D" parent="Skeleton3D" unique_id=2095359829]
 mesh = SubResource("ArrayMesh_ox8qt")
 skin = SubResource("Skin_8kae6")
 
-[node name="ModifierBoneTarget3D" type="BoneAttachment3D" parent="Skeleton3D"]
+[node name="ModifierBoneTarget3D" type="BoneAttachment3D" parent="Skeleton3D" unique_id=2051472840]
 transform = Transform3D(0.19841781, 0.9241985, -0.32783645, 0.8644698, -0.3461236, -0.394425, -0.45911223, -0.18146843, -0.8574922, 2.7181773, 1.9208153, 1.3048723)
 bone_name = "DEF-hand.R"
 bone_idx = 34
 
-[node name="BorisLamp" type="Node3D" parent="Skeleton3D/ModifierBoneTarget3D"]
+[node name="BorisLamp" type="Node3D" parent="Skeleton3D/ModifierBoneTarget3D" unique_id=2043078930]
 transform = Transform3D(-0.47097677, 0.84984136, -0.23653923, -0.16542827, -0.34847155, -0.9226053, -0.866495, -0.39539534, 0.3047093, -1.4021196, 0.9746399, 0.7210479)
 
-[node name="Cylinder_003" type="MeshInstance3D" parent="Skeleton3D/ModifierBoneTarget3D/BorisLamp"]
+[node name="Cylinder_003" type="MeshInstance3D" parent="Skeleton3D/ModifierBoneTarget3D/BorisLamp" unique_id=2112658974]
 transform = Transform3D(2.0487994e-08, 0, 0.11457716, 0, 0.29800588, 0, -0.11457716, 0, 2.0487994e-08, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_rmdfk")
 skeleton = NodePath("")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="Skeleton3D/ModifierBoneTarget3D/BorisLamp"]
+[node name="OmniLight3D" type="OmniLight3D" parent="Skeleton3D/ModifierBoneTarget3D/BorisLamp" unique_id=1666526064]
 transform = Transform3D(4.8099246, -0.013801783, 0.11252802, -1.4901161e-08, 4.707399, -0.0868691, -5.9604645e-08, 1.8975697e-08, 4.765816, -0.0042341948, 0.35638994, -0.008649588)
 light_color = Color(0.5045139, 0.5346646, 0.35219973, 1)
 light_energy = 10.0
@@ -961,7 +961,7 @@ shadow_enabled = true
 omni_range = 11.0
 omni_attenuation = 1.61
 
-[node name="LookAtModifier3D" type="LookAtModifier3D" parent="Skeleton3D"]
+[node name="LookAtModifier3D" type="LookAtModifier3D" parent="Skeleton3D" unique_id=973522666]
 target_node = NodePath("TargetNode")
 bone_name = "DEF-spine.005"
 bone = 7
@@ -972,12 +972,10 @@ primary_damp_threshold = 1.0
 secondary_limit_angle = 0.5235988
 secondary_damp_threshold = 1.0
 
-[node name="TargetNode" type="Node3D" parent="Skeleton3D/LookAtModifier3D"]
+[node name="TargetNode" type="Node3D" parent="Skeleton3D/LookAtModifier3D" unique_id=811879175]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1, 0)
 script = ExtResource("5_8ul2g")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_a5hql")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1037060380]
+libraries/ = SubResource("AnimationLibrary_a5hql")
 movie_quit_on_finish = true
