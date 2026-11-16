@@ -20,4 +20,5 @@ func _process(delta: float) -> void:
 		spawn += direction * float(1.0)
 		
 		hook.global_position = spawn
-		hook.LookAt(spawn + direction, Vector3.UP)
+		hook.look_at(spawn + direction, Vector3.UP)
+		

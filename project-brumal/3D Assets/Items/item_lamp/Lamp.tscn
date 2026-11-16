@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=4 uid="uid://fwax6bmyntfr"]
+[gd_scene format=4 uid="uid://fwax6bmyntfr"]
 
 [ext_resource type="Script" uid="uid://kw6731cjytct" path="res://3D Assets/Items/item_lamp/calcium_lamp.gd" id="1_kv88a"]
 [ext_resource type="Texture2D" uid="uid://be2gede0j8gn0" path="res://3D Assets/Items/item_lamp/CalciumLamp_LampBody.png" id="2_kbwh8"]
@@ -165,27 +165,30 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_hhomj")
 
-[node name="lamp" type="Node3D"]
+[node name="lamp" type="Node3D" unique_id=1996560331]
 
-[node name="CalciumLamp" type="Node3D" parent="." node_paths=PackedStringArray("_fuel_timer")]
+[node name="CalciumLamp" type="Node3D" parent="." unique_id=424423665 node_paths=PackedStringArray("_fuel_timer")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
 script = ExtResource("1_kv88a")
 _fuel_timer = NodePath("FuelTimer")
+flicker_intensity = 0.0
+flicker_threshold = 4.0
 
-[node name="lamp_model" type="MeshInstance3D" parent="CalciumLamp"]
+[node name="lamp_model" type="MeshInstance3D" parent="CalciumLamp" unique_id=840075166]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_6of7a")
 skeleton = NodePath("")
 
-[node name="light" type="SpotLight3D" parent="CalciumLamp"]
+[node name="light" type="SpotLight3D" parent="CalciumLamp" unique_id=971452308]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.33240473, 0.2591654, 1.4901161e-08)
 light_color = Color(0.69411767, 0.69803923, 0.21568628, 1)
 light_energy = 0.0
 light_indirect_energy = 20.0
+light_size = 0.05
 shadow_enabled = true
 distance_fade_enabled = true
 spot_range = 16.0
 spot_angle = 51.15685
 
-[node name="FuelTimer" type="Timer" parent="CalciumLamp"]
+[node name="FuelTimer" type="Timer" parent="CalciumLamp" unique_id=1658054189]

@@ -6,22 +6,22 @@ func _ready() -> void:
 
 func _process(delta: float):
 	if (is_colliding()):
-		return
+		
 
-	if (not Input.is_action_just_pressed("interact")):
-		return
+		if (not Input.is_action_just_pressed("interact")):
+			return
 
-	var target: Node = get_collider()
-	var cs_script: Node = find_interactable(target)
+		var target: Node = get_collider()
+		var cs_script: Node = find_interactable(target)
 
-	if (cs_script != null):
-		cs_script.Interact()
-		return
+		if (cs_script != null):
+			cs_script.Interact()
+			return
 
-	var gd_script: Node = find_gd_interactable(target)
+		var gd_script: Node = find_gd_interactable(target)
 
-	if (gd_script != null):
-		gd_script.Call("interact")
+		if (gd_script != null):
+			gd_script.interact()
 
 
 

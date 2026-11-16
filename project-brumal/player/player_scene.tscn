@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://cjylo30xgtjw2" path="res://3D Assets/Items/item_flare/Flare.tscn" id="4_apwb0"]
 [ext_resource type="Script" uid="uid://ddn42evu6qi67" path="res://player/player_crouch.gd" id="4_ulli2"]
 [ext_resource type="PackedScene" uid="uid://cc2rh8xtuf8qi" path="res://3D Assets/Items/item_grapple_hook/GrappleHook.tscn" id="5_tr6w4"]
+[ext_resource type="PackedScene" uid="uid://35l2kcqfvo1n" path="res://3D Assets/Items/item_chainsaw/chainsaw test.tscn" id="6_lduuk"]
 [ext_resource type="PackedScene" uid="uid://h4wvm1qcl6i1" path="res://scripts/game-tools/interactLogic/interactray.tscn" id="8_ulli2"]
 [ext_resource type="AudioStream" uid="uid://dn4uh6xlq1ru1" path="res://player/misc/test voicelines/tools.mp3" id="9_0la1k"]
 [ext_resource type="PackedScene" uid="uid://c8pgtyfm87bke" path="res://2D Assets/UI/aaronsUI_TW.tscn" id="10_3jmlc"]
@@ -42,6 +43,7 @@ lamp_scene = ExtResource("2_x61a0")
 pickaxe_scene = ExtResource("3_lduuk")
 flare_scene = ExtResource("4_apwb0")
 ghook_scene = ExtResource("5_tr6w4")
+CHAINSAW_scene = ExtResource("6_lduuk")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1820955462]
 visible = false

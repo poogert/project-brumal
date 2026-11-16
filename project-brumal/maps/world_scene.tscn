@@ -192,7 +192,6 @@ environment = SubResource("Environment_1rsa4")
 
 [node name="Player" parent="World" unique_id=1042655865 groups=["Player"] instance=ExtResource("1_s7hj5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8324702, 0.9976176, -1.1870968)
-dev_mode_check = true
 
 [node name="BeginningMap" type="Node3D" parent="World" unique_id=1916351576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.945353, 12.857117, -20.356094)

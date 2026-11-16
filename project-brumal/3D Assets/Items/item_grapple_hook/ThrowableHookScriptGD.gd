@@ -27,7 +27,7 @@ func _on_body_entered(body: Node) -> void:
 	# var offset = 1.5
 	# var spawn_global = PlayerData.player_position + (PlayerData.look_direction.normalized() * offset)
 	
-	var end_local = rope_instance.to_local(PlayerData.player_position)
+	var end_local = rope_instance.to_local(playerdata.player_position)
 	rope_instance.curve.add_point(end_local)
 
 	rope_instance.call("generate")

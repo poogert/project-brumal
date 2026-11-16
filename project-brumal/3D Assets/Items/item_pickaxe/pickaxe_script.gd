@@ -14,7 +14,7 @@ const HIT = &"Hit"          # 3
 const MISS = &"Miss"        # 4
 const SPRINT = &"Sprint"    # 5
 
-@onready var player_data = load("res://player/playerdata.gd")
+#@onready var player_data = load("res://player/playerdata.gd")
 
 
 
@@ -95,7 +95,7 @@ func find_object(target: Node) -> Node:
 
 	
 func get_player_state():
-	return player_data.GetCurrentState()
+	return playerdata.CurrentState
 
 func get_player_collider() -> Node:
-	return player_data.GetCollider()
+	return playerdata.collider

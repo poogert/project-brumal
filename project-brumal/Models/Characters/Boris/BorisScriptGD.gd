@@ -19,9 +19,8 @@ func _ready() -> void:
 	borisAP.play("Hunchback")
 	pass
 	#borisAP.autoplay = "Hunchback"
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-@warning_ignore("unused_parameter")
-func _process(delta: float) -> void:
+
+func playSound() -> void:
 	if(line >= lines.size()): line = 0
 	
 	sound.stream = ResourceLoader.load(lines[line])
@@ -35,4 +34,7 @@ func _process(delta: float) -> void:
 		await get_tree().create_timer(.1).timeout
 	borisAT.set("parameters/MouthBlend/add_amount", 0.0)
 	print("NOT mouthing")	
-	
+
+func Interact() -> void:
+		playSound()
+		player.equip_item(player.Items.ALL, true)

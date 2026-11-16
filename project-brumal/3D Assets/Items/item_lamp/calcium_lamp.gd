@@ -52,11 +52,11 @@ func turn_light_on() -> void:
 	# no light if out of fuel
 	if (lamp_active || (get_calcium_fuel() <= 0)): 
 		return
-
-	lamp_active 			= true
+	
+	lamp_active = true
 	_light.light_energy = default_brightness
-	_light.spot_angle	= default_spot_angle
-	_light.spot_range	= default_spot_range
+	_light.spot_angle = default_spot_angle
+	_light.spot_range = default_spot_range
 	_fuel_timer.start()
 
 
@@ -173,7 +173,7 @@ func _on_fuel_timer_timeout() -> void:
 # ========================================================================
 
 func get_calcium_fuel():
-	return PlayerDataGD.GetCalciumFuel()
+	return playerdata.calcium_fuel
 
 func set_calcium_fuel(value: float) -> void:
-	PlayerDataGD.SetCalciumFuel(value)
+	playerdata.calcium_fuel = value

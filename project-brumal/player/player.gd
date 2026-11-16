@@ -1,5 +1,5 @@
 extends CharacterBody3D
-
+class_name player
 @export var DEFAULT_SPEED: float = 3
 @export var CROUCH_SPEED: float = 2
 @export var CRAWL_SPEED: float = 1.5
@@ -44,7 +44,7 @@ const CLIMBING_SPEED: float = 3.5
 @export var pickaxe_scene: PackedScene
 @export var flare_scene: PackedScene
 @export var ghook_scene: PackedScene
-#@export var CHAINSAW_scene: PackedScene
+@export var CHAINSAW_scene: PackedScene
 #@export var map_scene: PackedScene
 
 # Bobbing point
@@ -80,7 +80,7 @@ enum Items {
 var current_item: Items = Items.EMPTY
 
 # 1 lamp 2 pickaxe 3 flare 4 grapple hook 5 map 6 CHAINSAW
-static var available_items: Array[bool] = [false, false, false, false, false]
+static var available_items: Array[bool] = [false, false, false, false, false, false]
 
 static func equip_item(item: Items, give: bool = false) -> void:
 	match item:
@@ -314,6 +314,8 @@ func _handle_input() -> void:
 		await set_item(Items.FLARE, flare_scene)
 	if Input.is_action_just_pressed("itemfour"):
 		await set_item(Items.GHOOK, ghook_scene)
+	if Input.is_action_just_pressed("itemfive"):
+		await set_item(Items.GHOOK, CHAINSAW_scene)
 
 	# Crouching
 	if Input.is_action_just_pressed("crouch"):

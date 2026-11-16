@@ -1,6 +1,6 @@
-[gd_scene load_steps=7 format=4 uid="uid://cc2rh8xtuf8qi"]
+[gd_scene format=4 uid="uid://cc2rh8xtuf8qi"]
 
-[ext_resource type="Script" uid="uid://7frpasna34sq" path="res://3D Assets/Items/item_grapple_hook/ThrowableGrappleScript.cs" id="2_gexwr"]
+[ext_resource type="Script" uid="uid://kh8ntp7b06a" path="res://3D Assets/Items/item_grapple_hook/ThrowableGrappleScriptGD.gd" id="1_87mu6"]
 [ext_resource type="Texture2D" uid="uid://cjk8d66odb2a8" path="res://3D Assets/Items/item_grapple_hook/GrappleHook_MetalDirty-0002-export.png" id="3_74gni"]
 [ext_resource type="PackedScene" uid="uid://feocu0h81ksy" path="res://3D Assets/Items/item_grapple_hook/ThrowableHook.tscn" id="3_87mu6"]
 
@@ -43,14 +43,14 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_id8te")
 
-[node name="GrappleHook" type="Node3D"]
-
-[node name="GrappleHook" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.79755235, 0.6032498, 0, -0.6032498, 0.79755235, 0, 0.28176188, -0.2570926)
-script = ExtResource("2_gexwr")
+[node name="GrappleHook" type="Node3D" unique_id=1360514064]
+script = ExtResource("1_87mu6")
 throwable = ExtResource("3_87mu6")
 
-[node name="Cylinder_001" type="MeshInstance3D" parent="GrappleHook"]
+[node name="GrappleHook" type="Node3D" parent="." unique_id=2044549719]
+transform = Transform3D(1, 0, 0, 0, 0.79755235, 0.6032498, 0, -0.6032498, 0.79755235, 0, 0.28176188, -0.2570926)
+
+[node name="Cylinder_001" type="MeshInstance3D" parent="GrappleHook" unique_id=1075266807]
 transform = Transform3D(8.761823e-08, 0, 0.45, 0, 0.45, 0, -0.45, 0, 8.761823e-08, 0, 0, 0)
 mesh = SubResource("ArrayMesh_mbiop")
 skeleton = NodePath("")
