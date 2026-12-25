@@ -4,6 +4,7 @@ class_name playerdata
 extends Node
 
 const MAX_STAMINA = int(200)
+const INITIAL_HEALTH = int(100)
 const INITIAL_FLARE_COUNT = int(5)
 const INITIAL_CALCIUM_COUNT = int(100)
 
@@ -30,10 +31,11 @@ func SetCalciumFuel(value: float):
 	calcium_fuel = value
 
 static var stamina = int(MAX_STAMINA)
+static var health = int(INITIAL_HEALTH)
 
 static var CurrentState = String("")
 
-func GetCurrentState():
+static func GetCurrentState():
 	return CurrentState
 
 func SetCurrentState(value: String):

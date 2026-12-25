@@ -1,6 +1,7 @@
-[gd_scene load_steps=6 format=4 uid="uid://ve7v2boapbm8"]
+[gd_scene format=4 uid="uid://ve7v2boapbm8"]
 
 [ext_resource type="Texture2D" uid="uid://b0g6ay0mi3ea" path="res://3D Assets/Objects/WorldProps/prop_planks/Plank1/Plank1_Plank.png" id="1_1f51n"]
+[ext_resource type="Texture2D" uid="uid://c01j4v3qfu8fp" path="res://3D Assets/Objects/WorldProps/prop_planks/plankNormal.png" id="2_qhao8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1acqm"]
 resource_name = "Material.022"
@@ -8,6 +9,8 @@ cull_mode = 2
 albedo_color = Color(0.64705884, 0.64705884, 0.42745098, 1)
 albedo_texture = ExtResource("1_1f51n")
 metallic_specular = 0.0
+normal_enabled = true
+normal_texture = ExtResource("2_qhao8")
 texture_filter = 2
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_anuar"]
@@ -47,14 +50,14 @@ shadow_mesh = SubResource("ArrayMesh_anuar")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_qhao8"]
 data = PackedVector3Array(-0.16, -0.119799994, -1.9, 0.16, 0.119799994, -1.9, -0.16, 0.119799994, -1.9, -0.16, -0.119799994, -1.9, 0.16, -0.119799994, -1.9, 0.16, 0.119799994, -1.9, -0.16, 0.119799994, 1.9, -0.16, -0.119799994, 0, -0.16, 0.119799994, 0, -0.16, 0.119799994, 1.9, -0.16, -0.119799994, 1.9, -0.16, -0.119799994, 0, -0.16, -0.119799994, 0, -0.16, 0.119799994, -1.9, -0.16, 0.119799994, 0, -0.16, -0.119799994, 0, -0.16, -0.119799994, -1.9, -0.16, 0.119799994, -1.9, 0.16, -0.119799994, 1.9, -0.16, 0.119799994, 1.9, 0.16, 0.119799994, 1.9, 0.16, -0.119799994, 1.9, -0.16, -0.119799994, 1.9, -0.16, 0.119799994, 1.9, 0.16, 0.119799994, -1.9, 0.16, -0.119799994, 0, 0.16, 0.119799994, 0, 0.16, 0.119799994, -1.9, 0.16, -0.119799994, -1.9, 0.16, -0.119799994, 0, 0.16, -0.119799994, 0, 0.16, 0.119799994, 1.9, 0.16, 0.119799994, 0, 0.16, -0.119799994, 0, 0.16, -0.119799994, 1.9, 0.16, 0.119799994, 1.9, 0.16, -0.119799994, -1.9, -0.16, -0.119799994, 0, 0.16, -0.119799994, 0, 0.16, -0.119799994, -1.9, -0.16, -0.119799994, -1.9, -0.16, -0.119799994, 0, -0.16, -0.119799994, 0, 0.16, -0.119799994, 1.9, 0.16, -0.119799994, 0, -0.16, -0.119799994, 0, -0.16, -0.119799994, 1.9, 0.16, -0.119799994, 1.9, 0.16, 0.119799994, 0, -0.16, 0.119799994, 1.9, -0.16, 0.119799994, 0, 0.16, 0.119799994, 0, 0.16, 0.119799994, 1.9, -0.16, 0.119799994, 1.9, -0.16, 0.119799994, -1.9, 0.16, 0.119799994, 0, -0.16, 0.119799994, 0, -0.16, 0.119799994, -1.9, 0.16, 0.119799994, -1.9, 0.16, 0.119799994, 0)
 
-[node name="Plank1" type="Node3D"]
+[node name="Plank1" type="Node3D" unique_id=2027420561]
 
-[node name="Cube_141" type="MeshInstance3D" parent="."]
+[node name="Cube_141" type="MeshInstance3D" parent="." unique_id=133906123]
 transform = Transform3D(0.975, 0, 0, 0, 0.975, 0, 0, 0, 0.975, 0, 0, 0)
 mesh = SubResource("ArrayMesh_05k35")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Cube_141"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_141" unique_id=1443318577]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_141/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_141/StaticBody3D" unique_id=1433943415]
 shape = SubResource("ConcavePolygonShape3D_qhao8")

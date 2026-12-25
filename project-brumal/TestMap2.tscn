@@ -1,4 +1,4 @@
-[gd_scene load_steps=74 format=4 uid="uid://bhl4pmg7jfxyg"]
+[gd_scene format=4 uid="uid://bhl4pmg7jfxyg"]
 
 [ext_resource type="Environment" uid="uid://blh4bolfsrdpy" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveRooms/Room2doorL/RegularEnv.tres" id="1_62s4q"]
 [ext_resource type="PackedScene" uid="uid://cb5bfetto2a3m" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveRooms/LargeCaveRoom1/LargeCaveRoomNormal.tscn" id="1_ihw2a"]
@@ -45,6 +45,7 @@
 [ext_resource type="PackedScene" uid="uid://doi4jcd2ev0q7" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveDecor/CaveStalagmitePillarBig/CaveStalagmitePillarBig.tscn" id="37_lodhk"]
 [ext_resource type="PackedScene" uid="uid://ve7v2boapbm8" path="res://3D Assets/Objects/WorldProps/prop_planks/Plank1/plank_1.tscn" id="38_2do6p"]
 [ext_resource type="PackedScene" uid="uid://bk3rq2qdtlrik" path="res://3D Assets/Objects/WorldProps/prop_planks/Plank4/plank_4.tscn" id="39_yv81w"]
+[ext_resource type="PackedScene" uid="uid://b53vcvlsbg5vy" path="res://3D Assets/Objects/gameplayProps/gate/Gate.tscn" id="45_0ul20"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3x1ku"]
 resource_name = "Material.005"
@@ -7755,25 +7756,23 @@ shadow_mesh = SubResource("ArrayMesh_woph1")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_5c5bk"]
 data = PackedVector3Array(0.45, -1, 4.0695, 0.9, 2.6288, 4.0695, 0.45, 2.6288, 4.0695, 0.45, -1, 4.0695, 0.9, -1, 4.0695, 0.9, 2.6288, 4.0695, 0.9, -1, 4.0695, 0.9, 2.6288, 5.8694997, 0.9, 2.6288, 4.0695, 0.9, -1, 4.0695, 0.9, -1, 5.8694997, 0.9, 2.6288, 5.8694997, 0.45, -1, 4.0695, 0.9, -1, 5.8694997, 0.9, -1, 4.0695, 0.45, -1, 4.0695, 0.45, -1, 5.8694997, 0.9, -1, 5.8694997, 0, -1, 4.0695, 0.45, -1, 5.8694997, 0.45, -1, 4.0695, 0, -1, 4.0695, 0, -1, 5.8694997, 0.45, -1, 5.8694997, 0, -1, 4.0695, -0.45, -1, 5.8694997, 0, -1, 5.8694997, 0, -1, -4.5214, 0, -1, 4.0695, 0.45, -1, 4.0695, 0, -1, -4.5214, 0.45, -1, 4.0695, 0.43129998, -1, -4.5214, 0, -1, 4.0695, -0.45, -1, 4.0695, -0.45, -1, 5.8694997, 0, -1, -4.5214, -0.45, -1, 4.0695, 0, -1, 4.0695, 0, -1, -4.5214, -0.4314, -1, -4.5214, -0.45, -1, 4.0695, -0.45, -1, 4.0695, -0.9, -1, 5.8694997, -0.45, -1, 5.8694997, -0.45, -1, 4.0695, -0.9, -1, 4.0695, -0.9, -1, 5.8694997, 0.43129998, -1, -4.5214, 0.45, 2.6288, 4.0695, 0.43129998, 2.6288, -4.5214, 0.43129998, -1, -4.5214, 0.45, -1, 4.0695, 0.45, 2.6288, 4.0695, 0, 2.6288, -4.5214, 0.43129998, -1, -4.5214, 0.43129998, 2.6288, -4.5214, 0, 2.6288, -4.5214, 0, -1, -4.5214, 0.43129998, -1, -4.5214, 0, 2.6288, -4.5214, -0.4314, -1, -4.5214, 0, -1, -4.5214, 0, 2.6288, -4.5214, -0.4314, 2.6288, -4.5214, -0.4314, -1, -4.5214, 0.45, 2.6288, 4.0695, 0, 2.6288, 5.8694997, 0, 2.6288, 4.0695, 0.45, 2.6288, 4.0695, 0.45, 2.6288, 5.8694997, 0, 2.6288, 5.8694997, 0.9, 2.6288, 4.0695, 0.45, 2.6288, 5.8694997, 0.45, 2.6288, 4.0695, 0.9, 2.6288, 4.0695, 0.9, 2.6288, 5.8694997, 0.45, 2.6288, 5.8694997, 0.43129998, 2.6288, -4.5214, 0.45, 2.6288, 4.0695, 0, 2.6288, 4.0695, 0.43129998, 2.6288, -4.5214, 0, 2.6288, 4.0695, 0, 2.6288, -4.5214, -0.4314, 2.6288, -4.5214, 0, 2.6288, -4.5214, 0, 2.6288, 4.0695, -0.4314, 2.6288, -4.5214, 0, 2.6288, 4.0695, -0.45, 2.6288, 4.0695, -0.45, 2.6288, 4.0695, 0, 2.6288, 4.0695, 0, 2.6288, 5.8694997, -0.45, 2.6288, 4.0695, 0, 2.6288, 5.8694997, -0.45, 2.6288, 5.8694997, -0.9, 2.6288, 4.0695, -0.45, 2.6288, 4.0695, -0.45, 2.6288, 5.8694997, -0.9, 2.6288, 4.0695, -0.45, 2.6288, 5.8694997, -0.9, 2.6288, 5.8694997, 0.45, -1, 5.8694997, 0, 2.6288, 5.8694997, 0.45, 2.6288, 5.8694997, 0.9, -1, 5.8694997, 0.45, -1, 5.8694997, 0.45, 2.6288, 5.8694997, 0.9, -1, 5.8694997, 0.45, 2.6288, 5.8694997, 0.9, 2.6288, 5.8694997, 0.45, -1, 5.8694997, 0, -1, 5.8694997, 0, 2.6288, 5.8694997, -0.45, -1, 5.8694997, 0, 2.6288, 5.8694997, 0, -1, 5.8694997, -0.45, -1, 5.8694997, -0.45, 2.6288, 5.8694997, 0, 2.6288, 5.8694997, -0.9, -1, 5.8694997, -0.45, 2.6288, 5.8694997, -0.45, -1, 5.8694997, -0.9, -1, 5.8694997, -0.9, 2.6288, 5.8694997, -0.45, 2.6288, 5.8694997, -0.45, -1, 4.0695, -0.9, 2.6288, 4.0695, -0.9, -1, 4.0695, -0.45, -1, 4.0695, -0.45, 2.6288, 4.0695, -0.9, 2.6288, 4.0695, -0.9, -1, 4.0695, -0.9, 2.6288, 5.8694997, -0.9, -1, 5.8694997, -0.9, -1, 4.0695, -0.9, 2.6288, 4.0695, -0.9, 2.6288, 5.8694997, -0.4314, -1, -4.5214, -0.45, 2.6288, 4.0695, -0.45, -1, 4.0695, -0.4314, -1, -4.5214, -0.4314, 2.6288, -4.5214, -0.45, 2.6288, 4.0695)
 
-[node name="Node3D" type="Node3D"]
+[node name="Node3D" type="Node3D" unique_id=1252908803]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1900160626]
 environment = ExtResource("1_62s4q")
 
-[node name="Player" parent="." instance=ExtResource("8_37oky")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5235697, -0.44862986, -5.8186884)
-
-[node name="Stitcher" type="Node3D" parent="."]
+[node name="Stitcher" type="Node3D" parent="." unique_id=2076808488 node_paths=PackedStringArray("Player")]
 transform = Transform3D(-0.20989662, 0, 0.006588919, 0, 0.21, 0, -0.006588919, 0, -0.20989662, -1.5660627, -1.3455974, 23.481422)
 script = ExtResource("3_albta")
+Player = NodePath("../CharacterBody3D")
 
-[node name="Timer" type="Timer" parent="Stitcher"]
+[node name="Timer" type="Timer" parent="Stitcher" unique_id=1705281848]
 wait_time = 1.75
 one_shot = true
 
-[node name="rig" type="Node3D" parent="Stitcher"]
+[node name="rig" type="Node3D" parent="Stitcher" unique_id=570533189]
 
-[node name="Skeleton3D" type="Skeleton3D" parent="Stitcher/rig"]
+[node name="Skeleton3D" type="Skeleton3D" parent="Stitcher/rig" unique_id=1589712978]
 bones/0/name = "MCH-foot_ik.parent.L"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.7027315, 0.29129052, -0.098463446)
@@ -7988,8 +7987,8 @@ bones/30/name = "MCH-thigh_ik_target.parent.L"
 bones/30/parent = -1
 bones/30/rest = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.7027315, 3.6103792, 6.320262)
 bones/30/enabled = true
-bones/30/position = Vector3(-1.1554044, 2.904253, 7.219866)
-bones/30/rotation = Quaternion(-0.69376576, -0.26242533, 0.09753337, 0.663558)
+bones/30/position = Vector3(-1.1437476, 2.9116504, 7.218845)
+bones/30/rotation = Quaternion(-0.6936483, -0.26308632, 0.09828047, 0.6633088)
 bones/30/scale = Vector3(1, 1, 1)
 bones/31/name = "thigh_ik_target.L"
 bones/31/parent = 30
@@ -8002,8 +8001,8 @@ bones/32/name = "MCH-thigh_ik_target.parent.R"
 bones/32/parent = -1
 bones/32/rest = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7027315, 3.6103792, 6.320262)
 bones/32/enabled = true
-bones/32/position = Vector3(-2.3405476, 2.2105708, 6.920589)
-bones/32/rotation = Quaternion(-0.69376576, -0.26242533, 0.09753337, 0.663558)
+bones/32/position = Vector3(-2.327503, 2.2154417, 6.9199433)
+bones/32/rotation = Quaternion(-0.6936483, -0.26308632, 0.09828047, 0.6633088)
 bones/32/scale = Vector3(1, 1, 1)
 bones/33/name = "thigh_ik_target.R"
 bones/33/parent = 32
@@ -8023,15 +8022,15 @@ bones/35/name = "torso"
 bones/35/parent = 34
 bones/35/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/35/enabled = true
-bones/35/position = Vector3(-1.6521282, -0.6351261, -1.3212179)
-bones/35/rotation = Quaternion(-0.021360008, -0.25452927, -0.11659621, 0.95977294)
+bones/35/position = Vector3(-1.6455835, -0.6330641, -1.317912)
+bones/35/rotation = Quaternion(-0.021453168, -0.2555249, -0.116535336, 0.95951366)
 bones/35/scale = Vector3(1, 1, 1)
 bones/36/name = "chest"
 bones/36/parent = 35
 bones/36/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.217592, 1.2721233)
 bones/36/enabled = true
 bones/36/position = Vector3(0, -0.217592, 1.2721233)
-bones/36/rotation = Quaternion(0.52974194, -0.106231205, 0.1173589, 0.83325595)
+bones/36/rotation = Quaternion(0.529027, -0.10245344, 0.11528445, 0.8344718)
 bones/36/scale = Vector3(1, 1, 1)
 bones/37/name = "hips"
 bones/37/parent = 35
@@ -8094,36 +8093,36 @@ bones/45/parent = 44
 bones/45/rest = Transform3D(1, 7.1054274e-14, 4.7683685e-07, 1.5944089e-07, -0.9424411, -0.3343729, 4.493899e-07, 0.3343724, -0.9424426, 0.7027315, 0.35501713, 0.17711934)
 bones/45/enabled = true
 bones/45/position = Vector3(0.7027315, 0.35501713, 0.17711934)
-bones/45/rotation = Quaternion(0.99668324, 0.042696547, -0.007349568, 0.06888748)
-bones/45/scale = Vector3(1.0027244, 0.9945738, 1.0027237)
+bones/45/rotation = Quaternion(0.9967503, 0.040912773, -0.007042504, 0.06903155)
+bones/45/scale = Vector3(1.0026995, 0.9946234, 1.0026991)
 bones/46/name = "DEF-thigh.L.001"
 bones/46/parent = 45
 bones/46/rest = Transform3D(1, 1.6968035e-14, 1.3478106e-13, -1.6968038e-14, 0.99999994, 1.1175872e-08, -1.3478108e-13, -1.1175872e-08, 0.99999994, -2.4961473e-09, 1.4076499, -2.9991213e-08)
 bones/46/enabled = true
 bones/46/position = Vector3(-2.4961473e-09, 1.4076499, -2.9991213e-08)
-bones/46/rotation = Quaternion(-4.0504293e-09, -0.2011613, -2.686868e-08, 0.97955817)
+bones/46/rotation = Quaternion(-3.5803904e-09, -0.20126319, 3.4125822e-08, 0.97953725)
 bones/46/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/47/name = "DEF-shin.L"
 bones/47/parent = 46
 bones/47/rest = Transform3D(1, -8.0636454e-08, -4.6996942e-07, 0, 0.9855976, -0.16910696, 4.76837e-07, 0.16910696, 0.98559767, -2.4959874e-09, 1.4076502, 7.261775e-09)
 bones/47/enabled = true
 bones/47/position = Vector3(-2.4959874e-09, 1.4076502, 7.261775e-09)
-bones/47/rotation = Quaternion(0.12344421, -0.20109504, 0.025365584, 0.97143143)
-bones/47/scale = Vector3(0.99958, 1.0003338, 1.0000939)
+bones/47/rotation = Quaternion(0.12292495, -0.20119792, 0.025272088, 0.9714784)
+bones/47/scale = Vector3(0.99958414, 1.0003347, 1.0000892)
 bones/48/name = "DEF-shin.L.001"
 bones/48/parent = 47
 bones/48/rest = Transform3D(1, -7.105425e-15, -9.391726e-13, 7.105407e-15, 1, -1.8626451e-08, 9.391726e-13, 1.8626451e-08, 1, -5.9604638e-08, 1.6766273, 7.449518e-09)
 bones/48/enabled = true
 bones/48/position = Vector3(-5.9604638e-08, 1.6766273, 7.449518e-09)
-bones/48/rotation = Quaternion(2.6224896e-08, 0.048307065, -2.4872138e-08, 0.9988325)
+bones/48/rotation = Quaternion(1.8469297e-08, 0.048454046, -1.9547151e-08, 0.9988255)
 bones/48/scale = Vector3(1, 1, 1)
 bones/49/name = "DEF-foot.L"
 bones/49/parent = 48
 bones/49/rest = Transform3D(0.99999964, -2.081668e-17, -0.00084532954, 0.00075085124, 0.45938942, 0.8882346, 0.00038833544, -0.8882349, 0.45938927, -5.9604538e-08, 1.6766274, 1.3036793e-08)
 bones/49/enabled = true
 bones/49/position = Vector3(-5.9604538e-08, 1.6766274, 1.3036793e-08)
-bones/49/rotation = Quaternion(-0.47099257, 0.047635734, 0.31444743, 0.8228121)
-bones/49/scale = Vector3(0.999534, 0.9980203, 1.0024755)
+bones/49/rotation = Quaternion(-0.47092834, 0.047785453, 0.31387058, 0.8230603)
+bones/49/scale = Vector3(0.99953556, 0.99803555, 1.0024577)
 bones/50/name = "DEF-toe.L"
 bones/50/parent = 49
 bones/50/rest = Transform3D(-0.9999996, -0.00044802457, -0.00071685284, 8.149072e-09, 0.8479978, -0.5299999, 0.00084534247, -0.52999973, -0.8479974, -6.625487e-08, 0.988346, -1.9732397e-08)
@@ -8136,36 +8135,36 @@ bones/51/parent = 44
 bones/51/rest = Transform3D(1, -7.1054274e-14, -4.7683685e-07, -1.5944089e-07, -0.9424411, -0.3343729, -4.493899e-07, 0.3343724, -0.9424426, -0.7027315, 0.35501713, 0.17711934)
 bones/51/enabled = true
 bones/51/position = Vector3(-0.7027315, 0.35501713, 0.17711934)
-bones/51/rotation = Quaternion(0.85845804, -0.38971356, 0.06708526, 0.32660785)
-bones/51/scale = Vector3(1.0195632, 0.9619924, 1.0195633)
+bones/51/rotation = Quaternion(0.85764754, -0.39108303, 0.06732101, 0.32705146)
+bones/51/scale = Vector3(1.0195585, 0.9620011, 1.0195589)
 bones/52/name = "DEF-thigh.R.001"
 bones/52/parent = 51
 bones/52/rest = Transform3D(1, -1.6968035e-14, -1.3478106e-13, 1.6968038e-14, 0.99999994, 1.1175872e-08, 1.3478108e-13, -1.1175872e-08, 0.99999994, 2.4961473e-09, 1.4076499, -2.9991213e-08)
 bones/52/enabled = true
 bones/52/position = Vector3(2.4961473e-09, 1.4076499, -2.9991213e-08)
-bones/52/rotation = Quaternion(1.7594616e-08, 0.14994296, -4.3111065e-08, 0.98869467)
+bones/52/rotation = Quaternion(3.7210334e-08, 0.14974874, 2.5098641e-08, 0.9887241)
 bones/52/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/53/name = "DEF-shin.R"
 bones/53/parent = 52
 bones/53/rest = Transform3D(1, 8.0636454e-08, 4.6996942e-07, 0, 0.9855976, -0.16910696, -4.76837e-07, 0.16910696, 0.98559767, 2.4959874e-09, 1.4076502, 7.261775e-09)
 bones/53/enabled = true
 bones/53/position = Vector3(2.4959874e-09, 1.4076502, 7.261775e-09)
-bones/53/rotation = Quaternion(0.5808871, 0.14819819, -0.10951048, 0.79285246)
-bones/53/scale = Vector3(0.99770314, 0.95315087, 1.052152)
+bones/53/rotation = Quaternion(0.58078295, 0.14800541, -0.10932892, 0.7929898)
+bones/53/scale = Vector3(0.9977033, 0.95317334, 1.0521276)
 bones/54/name = "DEF-shin.R.001"
 bones/54/parent = 53
 bones/54/rest = Transform3D(1, 7.105425e-15, 9.391726e-13, -7.105407e-15, 1, -1.8626451e-08, -9.391726e-13, 1.8626451e-08, 1, 5.9604638e-08, 1.6766273, 7.449518e-09)
 bones/54/enabled = true
 bones/54/position = Vector3(5.9604638e-08, 1.6766273, 7.449518e-09)
-bones/54/rotation = Quaternion(5.1289987e-08, -0.2598175, 6.4623524e-09, 0.9656578)
+bones/54/rotation = Quaternion(8.676235e-08, -0.2596846, -4.237389e-08, 0.9656935)
 bones/54/scale = Vector3(1, 1, 1)
 bones/55/name = "DEF-foot.R"
 bones/55/parent = 54
 bones/55/rest = Transform3D(0.99999964, 1.1641529e-10, -0.0008461258, 0.00075155846, 0.45938942, 0.8882346, 0.00038870136, -0.8882349, 0.45938927, 5.9604538e-08, 1.6766274, 1.3036793e-08)
 bones/55/enabled = true
 bones/55/position = Vector3(5.9604538e-08, 1.6766274, 1.3036793e-08)
-bones/55/rotation = Quaternion(-0.6825473, -0.25790644, 0.1487031, 0.66745853)
-bones/55/scale = Vector3(0.99906003, 0.9830086, 1.0193743)
+bones/55/rotation = Quaternion(-0.68229485, -0.2577732, 0.14794257, 0.667937)
+bones/55/scale = Vector3(0.9989918, 0.98301625, 1.0194324)
 bones/56/name = "DEF-toe.R"
 bones/56/parent = 55
 bones/56/rest = Transform3D(-0.9999996, -0.00044844666, -0.000717447, -3.4880937e-08, 0.8479978, -0.5299999, 0.00084607006, -0.52999973, -0.8479974, 7.6543074e-08, 0.988346, -1.6647391e-08)
@@ -8185,22 +8184,22 @@ bones/58/parent = 57
 bones/58/rest = Transform3D(1, -7.4384936e-14, 4.7683625e-07, -4.768329e-07, 0.0037576554, 0.9999929, -1.7918609e-09, -0.9999929, 0.0037576554, 5.9604645e-08, -5.2750693e-11, -4.7459105e-07)
 bones/58/enabled = true
 bones/58/position = Vector3(5.9604645e-08, -5.2750693e-11, -4.7459105e-07)
-bones/58/rotation = Quaternion(-0.6298303, 0.0052282987, 0.005247639, 0.7766974)
+bones/58/rotation = Quaternion(-0.6300953, 0.006350002, 0.0063735684, 0.7764657)
 bones/58/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/59/name = "thigh_ik.L"
 bones/59/parent = 58
 bones/59/rest = Transform3D(1, 4.3991804e-08, 2.0336415e-09, -4.3991804e-08, 0.99573517, 0.09225767, 2.033613e-09, -0.09225767, 0.99573517, -4.7472334e-08, -2.197337e-08, -4.6754394e-08)
 bones/59/enabled = true
 bones/59/position = Vector3(-4.7472334e-08, -2.197337e-08, -4.6754394e-08)
-bones/59/rotation = Quaternion(-0.062898904, -0.40092802, -0.027605146, 0.91353077)
-bones/59/scale = Vector3(0.99457395, 0.99457395, 0.99457395)
+bones/59/rotation = Quaternion(-0.06263439, -0.40093496, -0.027488902, 0.9135495)
+bones/59/scale = Vector3(0.99462354, 0.99462366, 0.9946235)
 bones/60/name = "MCH-shin_ik.L"
 bones/60/parent = 59
 bones/60/rest = Transform3D(1, -8.063647e-08, -4.6996956e-07, -1.4921397e-13, 0.98559767, -0.16910724, 4.7683713e-07, 0.16910726, 0.9855976, -6.210062e-08, 2.8153005, 3.7064666e-08)
 bones/60/enabled = true
 bones/60/position = Vector3(-6.210062e-08, 2.8153005, 3.7064666e-08)
-bones/60/rotation = Quaternion(0.12601967, -2.2459696e-07, 2.5208255e-08, 0.9920278)
-bones/60/scale = Vector3(1.00084, 1.00084, 1.00084)
+bones/60/rotation = Quaternion(0.12549235, -2.2381784e-07, 5.1804328e-08, 0.99209464)
+bones/60/scale = Vector3(1.0008324, 1.0008323, 1.0008323)
 bones/61/name = "thigh_fk.L"
 bones/61/parent = 57
 bones/61/rest = Transform3D(1, -2.842171e-14, 4.7683628e-07, -4.7496462e-07, -0.08851528, 0.9960748, 4.220729e-08, -0.9960748, -0.08851528, 5.9604645e-08, -5.2750693e-11, -4.7459105e-07)
@@ -8255,21 +8254,21 @@ bones/68/parent = 67
 bones/68/rest = Transform3D(1, 7.4384936e-14, -4.7683625e-07, 4.768329e-07, 0.0037576554, 0.9999929, 1.7918609e-09, -0.9999929, 0.0037576554, -5.9604645e-08, -5.2750693e-11, -4.7459105e-07)
 bones/68/enabled = true
 bones/68/position = Vector3(-5.9604645e-08, -5.2750693e-11, -4.7459105e-07)
-bones/68/rotation = Quaternion(-0.66380674, 0.12191383, 0.122373156, 0.72768295)
+bones/68/rotation = Quaternion(-0.6638786, 0.12315018, 0.12361415, 0.7271993)
 bones/68/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/69/name = "thigh_ik.R"
 bones/69/parent = 68
 bones/69/rest = Transform3D(1, -4.3991804e-08, -2.0336415e-09, 4.3991804e-08, 0.99573517, 0.09225767, -2.033613e-09, -0.09225767, 0.99573517, 4.7472334e-08, -2.197337e-08, -4.6754394e-08)
 bones/69/enabled = true
 bones/69/position = Vector3(4.7472334e-08, -2.197337e-08, -4.6754394e-08)
-bones/69/rotation = Quaternion(-0.3130275, 0.3788311, 0.13790008, 0.8599327)
-bones/69/scale = Vector3(0.9619929, 0.96199286, 0.961993)
+bones/69/rotation = Quaternion(-0.31294513, 0.37884438, 0.13786384, 0.85996276)
+bones/69/scale = Vector3(0.9620012, 0.96200144, 0.9620015)
 bones/70/name = "MCH-shin_ik.R"
 bones/70/parent = 69
 bones/70/rest = Transform3D(1, 8.063647e-08, 4.6996956e-07, 1.4921397e-13, 0.98559767, -0.16910724, -4.7683713e-07, 0.16910726, 0.9855976, 6.210062e-08, 2.8153005, 3.7064666e-08)
 bones/70/enabled = true
 bones/70/position = Vector3(6.210062e-08, 2.8153005, 3.7064666e-08)
-bones/70/rotation = Quaternion(0.5913145, 1.9724764e-07, -1.5890039e-07, 0.80644107)
+bones/70/rotation = Quaternion(0.5911786, 1.9635436e-07, -1.4534625e-07, 0.80654067)
 bones/70/scale = Vector3(1.0046091, 1.0046091, 1.0046088)
 bones/71/name = "thigh_fk.R"
 bones/71/parent = 67
@@ -8318,7 +8317,7 @@ bones/77/parent = 44
 bones/77/rest = Transform3D(1, 4.9737998e-14, 4.7683648e-07, 1.5944099e-07, -0.942441, -0.33437285, 4.4938986e-07, 0.3343726, -0.94244164, 0.7027315, 0.35501713, 0.17711934)
 bones/77/enabled = true
 bones/77/position = Vector3(0.7027315, 0.35501713, 0.17711934)
-bones/77/rotation = Quaternion(0.99668324, 0.042696476, -0.007349563, 0.0688876)
+bones/77/rotation = Quaternion(0.9967503, 0.040912747, -0.007042502, 0.069031514)
 bones/77/scale = Vector3(1, 1, 1.0000007)
 bones/78/name = "thigh_tweak.L"
 bones/78/parent = 77
@@ -8332,7 +8331,7 @@ bones/79/parent = 44
 bones/79/rest = Transform3D(1, -4.9737998e-14, -4.7683648e-07, -1.5944099e-07, -0.942441, -0.33437285, -4.4938986e-07, 0.3343726, -0.94244164, -0.7027315, 0.35501713, 0.17711934)
 bones/79/enabled = true
 bones/79/position = Vector3(-0.7027315, 0.35501713, 0.17711934)
-bones/79/rotation = Quaternion(0.85845816, -0.3897136, 0.06708526, 0.32660782)
+bones/79/rotation = Quaternion(0.85764754, -0.39108306, 0.067321025, 0.32705143)
 bones/79/scale = Vector3(1, 1, 1.0000007)
 bones/80/name = "thigh_tweak.R"
 bones/80/parent = 79
@@ -8374,22 +8373,22 @@ bones/85/parent = 44
 bones/85/rest = Transform3D(1, 9.2370556e-14, 4.7683716e-07, 1.5944093e-07, -0.9424411, -0.33437294, 4.4939003e-07, 0.3343723, -0.9424429, 0.7027315, 0.35501713, 0.17711934)
 bones/85/enabled = true
 bones/85/position = Vector3(0.7027315, 0.35501713, 0.17711934)
-bones/85/rotation = Quaternion(0.91246283, 0.01196021, -0.40105265, 0.08015882)
-bones/85/scale = Vector3(0.99457264, 0.99457395, 0.99457467)
+bones/85/rotation = Quaternion(0.91256773, 0.010249443, -0.4009751, 0.079587445)
+bones/85/scale = Vector3(0.99462247, 0.9946236, 0.99462444)
 bones/86/name = "MCH-thigh_parent_widget.L"
 bones/86/parent = 85
 bones/86/rest = Transform3D(1, -2.7083298e-15, -2.2426505e-14, 2.7083313e-15, 0.99999994, 5.5879358e-08, 2.2426505e-14, -5.5879354e-08, 1, -2.4959625e-09, -1.3830117e-07, -7.46947e-08)
 bones/86/enabled = true
 bones/86/position = Vector3(-2.4959625e-09, -1.3830117e-07, -7.46947e-08)
 bones/86/rotation = Quaternion(-2.7939679e-08, -1.12132525e-14, 1.3541653e-15, 1)
-bones/86/scale = Vector3(1.0054557, 1.0054557, 1.0054556)
+bones/86/scale = Vector3(1.0054055, 1.0054055, 1.0054058)
 bones/87/name = "MCH-thigh_tweak.L.001"
 bones/87/parent = 85
 bones/87/rest = Transform3D(1, 1.09301995e-14, -2.3798735e-07, -2.9133614e-16, 1, 4.4703484e-08, 2.3798735e-07, -4.4703484e-08, 1, -2.495952e-09, 1.4076499, -1.0449702e-07)
 bones/87/enabled = true
 bones/87/position = Vector3(-2.495952e-09, 1.4076499, -1.0449702e-07)
-bones/87/rotation = Quaternion(-9.966473e-08, 0.20277788, -9.7444484e-08, 0.9792248)
-bones/87/scale = Vector3(1.0054555, 1.0054559, 1.005456)
+bones/87/rotation = Quaternion(1.1855339e-07, 0.20286682, 2.7231504e-08, 0.9792064)
+bones/87/scale = Vector3(1.0054055, 1.0054055, 1.0054057)
 bones/88/name = "thigh_tweak.L.001"
 bones/88/parent = 87
 bones/88/rest = Transform3D(1, -1.7169256e-15, 2.3798674e-07, 1.590204e-14, 1, -5.9604645e-08, -2.3798674e-07, 5.9604645e-08, 1, -1.0345955e-09, -5.6344993e-07, -6.684725e-08)
@@ -8402,15 +8401,15 @@ bones/89/parent = 85
 bones/89/rest = Transform3D(1, -8.063648e-08, -4.699696e-07, 1.0658141e-14, 0.98559767, -0.16910698, 4.7683713e-07, 0.16910696, 0.9855977, -2.4959732e-09, 2.8153005, -3.7441794e-08)
 bones/89/enabled = true
 bones/89/position = Vector3(-2.4959732e-09, 2.8153005, -3.7441794e-08)
-bones/89/rotation = Quaternion(0.12601967, -2.2244748e-07, 3.17163e-08, 0.9920278)
-bones/89/scale = Vector3(1.00084, 1.00084, 1.00084)
+bones/89/rotation = Quaternion(0.12549233, -2.2696479e-07, 5.125082e-08, 0.9920946)
+bones/89/scale = Vector3(1.0008324, 1.0008324, 1.0008323)
 bones/90/name = "MCH-shin_tweak.L"
 bones/90/parent = 89
 bones/90/rest = Transform3D(1, -7.105453e-15, -1.0528594e-12, 7.105453e-15, 1, -3.7405215e-27, 1.0528594e-12, -3.7405215e-27, 1, -5.960464e-08, -2.3376195e-07, -6.7056426e-08)
 bones/90/enabled = true
 bones/90/position = Vector3(-5.960464e-08, -2.3376195e-07, -6.7056426e-08)
 bones/90/rotation = Quaternion(0, -5.264297e-13, 3.5527264e-15, 1)
-bones/90/scale = Vector3(1.0046118, 1.004612, 1.0046118)
+bones/90/scale = Vector3(1.0045693, 1.0045694, 1.0045695)
 bones/91/name = "shin_tweak.L"
 bones/91/parent = 90
 bones/91/rest = Transform3D(1, -5.6264203e-21, -2.1474403e-18, 5.6264446e-21, 1, 1.1175871e-08, 2.1474403e-18, -1.1175871e-08, 1, -5.9604538e-08, 5.587945e-09, 2.2349798e-08)
@@ -8423,8 +8422,8 @@ bones/92/parent = 89
 bones/92/rest = Transform3D(0.99999994, -1.8662268e-12, -0.00038943492, 2.36276e-11, 1, 5.587935e-08, 0.00038943492, -5.5879358e-08, 0.99999994, -5.960465e-08, 1.6766274, -7.078172e-08)
 bones/92/enabled = true
 bones/92/position = Vector3(-5.960465e-08, 1.6766274, -7.078172e-08)
-bones/92/rotation = Quaternion(-3.8707892e-08, 0.048112597, 1.9750045e-08, 0.99884194)
-bones/92/scale = Vector3(1.0046118, 1.0046116, 1.0046115)
+bones/92/rotation = Quaternion(1.2636529e-08, 0.04825955, -5.4230944e-09, 0.99883485)
+bones/92/scale = Vector3(1.0045693, 1.0045694, 1.0045692)
 bones/93/name = "shin_tweak.L.001"
 bones/93/parent = 92
 bones/93/rest = Transform3D(0.99999994, 1.968956e-11, 0.0003894341, -8.297434e-13, 1.0000001, -4.842877e-08, -0.0003894341, 4.8428774e-08, 0.99999994, -7.5013304e-08, -1.5320512e-07, -1.21071935e-08)
@@ -8437,8 +8436,8 @@ bones/94/parent = 89
 bones/94/rest = Transform3D(0.99999964, -2.9103858e-11, -0.00084532937, 0.0007508511, 0.45938927, 0.88823485, 0.00038833517, -0.8882351, 0.45938915, -5.9604666e-08, 3.3532553, -1.676501e-08)
 bones/94/enabled = true
 bones/94/position = Vector3(-5.9604666e-08, 3.3532553, -1.676501e-08)
-bones/94/rotation = Quaternion(-0.45474294, 0.08766807, 0.33625743, 0.8200331)
-bones/94/scale = Vector3(1.0046117, 1.004612, 1.0046116)
+bones/94/rotation = Quaternion(-0.4546585, 0.0879474, 0.3357477, 0.8202587)
+bones/94/scale = Vector3(1.0045693, 1.0045693, 1.004569)
 bones/95/name = "MCH-foot_tweak.L"
 bones/95/parent = 94
 bones/95/rest = Transform3D(1, 2.0492938e-10, -5.529728e-10, -2.0492949e-10, 1, -1.937151e-07, 5.529728e-10, 1.937151e-07, 1, -6.7993824e-09, -1.7881393e-07, -4.777685e-07)
@@ -8464,7 +8463,7 @@ bones/98/name = "ORG-toe.L"
 bones/98/parent = 94
 bones/98/rest = Transform3D(-0.9999996, -0.0004480241, -0.0007168528, 8.090863e-09, 0.84799767, -0.52999973, 0.0008453422, -0.5299993, -0.8479976, -6.359187e-09, 0.98834574, -3.4458935e-08)
 bones/98/enabled = true
-bones/98/position = Vector3(-0.00067519053, 0.9877762, -0.00093638134)
+bones/98/position = Vector3(-0.0006743801, 0.9877748, -0.00093797426)
 bones/98/rotation = Quaternion(-0.000116478855, 0.96124876, -0.2756825, -0.00040631226)
 bones/98/scale = Vector3(0.99999994, 0.99999976, 1)
 bones/99/name = "ORG-thigh.R"
@@ -8472,22 +8471,22 @@ bones/99/parent = 44
 bones/99/rest = Transform3D(1, -9.2370556e-14, -4.7683716e-07, -1.5944093e-07, -0.9424411, -0.33437294, -4.4939003e-07, 0.3343723, -0.9424429, -0.7027315, 0.35501713, 0.17711934)
 bones/99/enabled = true
 bones/99/position = Vector3(-0.7027315, 0.35501713, 0.17711934)
-bones/99/rotation = Quaternion(0.7878041, -0.25956523, 0.3475853, 0.4372358)
-bones/99/scale = Vector3(0.96199155, 0.96199244, 0.9619943)
+bones/99/rotation = Quaternion(0.78712267, -0.26091424, 0.3471734, 0.43798667)
+bones/99/scale = Vector3(0.96200013, 0.9620012, 0.9620029)
 bones/100/name = "MCH-thigh_parent_widget.R"
 bones/100/parent = 99
 bones/100/rest = Transform3D(1, 2.7083298e-15, 2.2426505e-14, -2.7083313e-15, 0.99999994, 5.5879358e-08, -2.2426505e-14, -5.5879354e-08, 1, 2.4959625e-09, -1.3830117e-07, -7.46947e-08)
 bones/100/enabled = true
 bones/100/position = Vector3(2.4959625e-09, -1.3830117e-07, -7.46947e-08)
 bones/100/rotation = Quaternion(-2.7939679e-08, 1.12132525e-14, -1.3541653e-15, 1)
-bones/100/scale = Vector3(1.0395088, 1.0395089, 1.0395088)
+bones/100/scale = Vector3(1.0394998, 1.0394994, 1.0394995)
 bones/101/name = "MCH-thigh_tweak.R.001"
 bones/101/parent = 99
 bones/101/rest = Transform3D(1, -1.09301995e-14, 2.3798735e-07, 2.9133614e-16, 1, 4.4703484e-08, -2.3798735e-07, -4.4703484e-08, 1, 2.495952e-09, 1.4076499, -1.0449702e-07)
 bones/101/enabled = true
 bones/101/position = Vector3(2.495952e-09, 1.4076499, -1.0449702e-07)
-bones/101/rotation = Quaternion(6.265442e-08, -0.18593162, 7.7912844e-08, 0.9825627)
-bones/101/scale = Vector3(1.0395087, 1.0395088, 1.0395088)
+bones/101/rotation = Quaternion(-1.0828263e-07, -0.18566781, 5.523332e-08, 0.9826126)
+bones/101/scale = Vector3(1.0394996, 1.0394998, 1.0394996)
 bones/102/name = "thigh_tweak.R.001"
 bones/102/parent = 101
 bones/102/rest = Transform3D(1, 1.7169256e-15, -2.3798674e-07, -1.590204e-14, 1, -5.9604645e-08, 2.3798674e-07, 5.9604645e-08, 1, 1.0345955e-09, -5.6344993e-07, -6.684725e-08)
@@ -8500,7 +8499,7 @@ bones/103/parent = 99
 bones/103/rest = Transform3D(1, 8.063648e-08, 4.699696e-07, -1.0658141e-14, 0.98559767, -0.16910698, -4.7683713e-07, 0.16910696, 0.9855977, 2.4959732e-09, 2.8153005, -3.7441794e-08)
 bones/103/enabled = true
 bones/103/position = Vector3(2.4959732e-09, 2.8153005, -3.7441794e-08)
-bones/103/rotation = Quaternion(0.59131455, 2.0060786e-07, -1.6233587e-07, 0.806441)
+bones/103/rotation = Quaternion(0.59117866, 2.0097036e-07, -1.4695071e-07, 0.8065406)
 bones/103/scale = Vector3(1.0046091, 1.004609, 1.004609)
 bones/104/name = "MCH-shin_tweak.R"
 bones/104/parent = 103
@@ -8508,7 +8507,7 @@ bones/104/rest = Transform3D(1, 7.105453e-15, 1.0528594e-12, -7.105453e-15, 1, -
 bones/104/enabled = true
 bones/104/position = Vector3(5.960464e-08, -2.3376195e-07, -6.7056426e-08)
 bones/104/rotation = Quaternion(0, 5.264297e-13, -3.5527264e-15, 1)
-bones/104/scale = Vector3(1.0347393, 1.0347393, 1.0347393)
+bones/104/scale = Vector3(1.0347303, 1.0347304, 1.03473)
 bones/105/name = "shin_tweak.R"
 bones/105/parent = 104
 bones/105/rest = Transform3D(1, 5.6264203e-21, 2.1474403e-18, -5.6264446e-21, 1, 1.1175871e-08, -2.1474403e-18, -1.1175871e-08, 1, 5.9604538e-08, 5.587945e-09, 2.2349798e-08)
@@ -8521,8 +8520,8 @@ bones/106/parent = 103
 bones/106/rest = Transform3D(0.99999994, -9.016225e-15, -0.0003898017, 2.1790882e-11, 1, 5.587935e-08, 0.0003898017, -5.5879358e-08, 0.99999994, 5.960465e-08, 1.6766274, -7.078172e-08)
 bones/106/enabled = true
 bones/106/position = Vector3(5.960465e-08, 1.6766274, -7.078172e-08)
-bones/106/rotation = Quaternion(3.1472975e-08, -0.26000568, -1.1150877e-07, 0.9656071)
-bones/106/scale = Vector3(1.034739, 1.034739, 1.034739)
+bones/106/rotation = Quaternion(2.6489635e-08, -0.25987276, -8.482373e-08, 0.96564287)
+bones/106/scale = Vector3(1.0347302, 1.0347302, 1.0347298)
 bones/107/name = "shin_tweak.R.001"
 bones/107/parent = 106
 bones/107/rest = Transform3D(0.99999994, 2.195004e-11, 0.00038980084, -3.0724616e-12, 1.0000001, -4.842877e-08, -0.00038980084, 4.8428774e-08, 0.99999994, 8.886127e-08, -3.3993274e-08, -5.84987e-09)
@@ -8535,8 +8534,8 @@ bones/108/parent = 103
 bones/108/rest = Transform3D(0.99999964, -1.0408341e-17, -0.0008461259, 0.0007515586, 0.45938927, 0.88823485, 0.0003887011, -0.8882351, 0.45938915, 5.9604666e-08, 3.3532553, -1.676501e-08)
 bones/108/enabled = true
 bones/108/position = Vector3(5.9604666e-08, 3.3532553, -1.676501e-08)
-bones/108/rotation = Quaternion(-0.6964717, -0.4247143, -0.035632674, 0.5773001)
-bones/108/scale = Vector3(1.034739, 1.0347395, 1.0347391)
+bones/108/rotation = Quaternion(-0.6960448, -0.4246274, -0.03620807, 0.5778428)
+bones/108/scale = Vector3(1.0347302, 1.03473, 1.0347303)
 bones/109/name = "MCH-foot_tweak.R"
 bones/109/parent = 108
 bones/109/rest = Transform3D(1, 2.1953346e-10, -4.8748916e-10, -2.1953354e-10, 1, -1.9371508e-07, 4.8748916e-10, 1.9371508e-07, 1, -4.2775355e-08, -1.7881393e-07, -4.749745e-07)
@@ -8598,21 +8597,21 @@ bones/117/parent = 35
 bones/117/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.217592, 1.2721233)
 bones/117/enabled = true
 bones/117/position = Vector3(0, -0.217592, 1.2721233)
-bones/117/rotation = Quaternion(0.27665448, -0.055478606, 0.061289944, 0.9574069)
+bones/117/rotation = Quaternion(0.27618963, -0.053487953, 0.060186654, 0.95772433)
 bones/117/scale = Vector3(1, 1, 1)
 bones/118/name = "spine_fk.002"
 bones/118/parent = 117
 bones/118/rest = Transform3D(1, 0, 0, 0, 0.03181261, -0.99949384, 0, 0.99949384, 0.03181261, 0, 8.940697e-08, 0)
 bones/118/enabled = true
 bones/118/position = Vector3(0, 8.940697e-08, 0)
-bones/118/rotation = Quaternion(0.698222, -0.0037046769, 0.0004538574, 0.7158716)
+bones/118/rotation = Quaternion(0.6964989, -0.0010999792, 0.00013476016, 0.71755713)
 bones/118/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/119/name = "MCH-pivot"
 bones/119/parent = 118
 bones/119/rest = Transform3D(1, 0, 0, 0, 0.98799855, -0.15446284, 0, 0.15446284, 0.98799855, 0, 5.7601574e-07, -2.8405339e-08)
 bones/119/enabled = true
 bones/119/position = Vector3(0, 5.7601574e-07, -2.8405339e-08)
-bones/119/rotation = Quaternion(-0.06463122, -0.030871734, -0.027683616, 0.99704736)
+bones/119/rotation = Quaternion(-0.063069224, -0.031217406, -0.025936926, 0.99718356)
 bones/119/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/120/name = "tweak_spine.002"
 bones/120/parent = 119
@@ -8633,7 +8632,7 @@ bones/122/parent = 118
 bones/122/rest = Transform3D(1, 0, 0, 0, 0.03181261, 0.99949384, 0, -0.99949384, 0.03181261, 0, 1.0508087, 7.450581e-09)
 bones/122/enabled = true
 bones/122/position = Vector3(0, 1.0508087, 7.450581e-09)
-bones/122/rotation = Quaternion(-0.46742195, 0.0027952122, 0.082622744, 0.88016057)
+bones/122/rotation = Quaternion(-0.4679768, 0.0034574238, 0.0804453, 0.8800651)
 bones/122/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/123/name = "spine_fk.003"
 bones/123/parent = 122
@@ -8647,7 +8646,7 @@ bones/124/parent = 123
 bones/124/rest = Transform3D(1, 0, 0, 0, 0.028559566, 0.9995921, 0, -0.9995921, 0.028559566, 0, 1.1704903, 7.450581e-09)
 bones/124/enabled = true
 bones/124/position = Vector3(0, 1.1704903, 7.450581e-09)
-bones/124/rotation = Quaternion(-0.86648935, -0.0009927378, -0.08281546, 0.49227732)
+bones/124/rotation = Quaternion(-0.8657882, -0.0030134656, -0.080498725, 0.49388438)
 bones/124/scale = Vector3(1, 1, 1)
 bones/125/name = "neck"
 bones/125/parent = 124
@@ -8661,7 +8660,7 @@ bones/126/parent = 125
 bones/126/rest = Transform3D(1, 0, 0, 0, -0.22497784, 0.9743638, 0, -0.97436386, -0.22497782, 0, 0.97527575, -1.1920929e-07)
 bones/126/enabled = true
 bones/126/position = Vector3(0, 0.97527575, -1.1920929e-07)
-bones/126/rotation = Quaternion(-0.9221428, -0.01153494, -0.08201422, 0.37788016)
+bones/126/rotation = Quaternion(-0.9216521, -0.013244086, -0.07945885, 0.3795633)
 bones/126/scale = Vector3(1, 0.99999994, 0.9999999)
 bones/127/name = "head"
 bones/127/parent = 126
@@ -8710,7 +8709,7 @@ bones/133/parent = 123
 bones/133/rest = Transform3D(1, 0, 0, 0, 0.91860354, -0.39518037, 0, 0.39518034, 0.91860354, 0, 1.1704903, 7.450581e-09)
 bones/133/enabled = true
 bones/133/position = Vector3(0, 1.1704903, 7.450581e-09)
-bones/133/rotation = Quaternion(-0.07953335, -0.06906931, -0.0457036, 0.99338573)
+bones/133/rotation = Quaternion(-0.07781034, -0.0682879, -0.042730186, 0.9937085)
 bones/133/scale = Vector3(0.99999976, 0.9999995, 0.9999997)
 bones/134/name = "ORG-spine.005"
 bones/134/parent = 133
@@ -8724,7 +8723,7 @@ bones/135/parent = 134
 bones/135/rest = Transform3D(1, 2.9189284e-08, -2.366249e-07, 0, 0.9924773, 0.1224288, 2.3841845e-07, -0.1224288, 0.9924773, -3.5527137e-14, 0.58084834, 1.0430813e-07)
 bones/135/enabled = true
 bones/135/position = Vector3(-3.5527137e-14, 0.58084834, 1.0430813e-07)
-bones/135/rotation = Quaternion(-0.33646578, -0.06346469, -0.053213056, 0.9380466)
+bones/135/rotation = Quaternion(-0.33488682, -0.06302421, -0.050170504, 0.93880874)
 bones/135/scale = Vector3(0.9999999, 1, 1.0000001)
 bones/136/name = "ORG-face"
 bones/136/parent = 135
@@ -8752,8 +8751,8 @@ bones/139/parent = 137
 bones/139/rest = Transform3D(0.3918529, -0.5612014, -0.7290434, -0.84709007, -0.52928925, -0.047866624, -0.359012, 0.63632214, -0.68279177, -1.4901163e-08, -1.8714194e-06, 4.4703494e-08)
 bones/139/enabled = true
 bones/139/position = Vector3(-1.4901163e-08, -1.8714194e-06, 4.4703494e-08)
-bones/139/rotation = Quaternion(0.8126981, -0.42766812, -0.33829165, 0.20537944)
-bones/139/scale = Vector3(0.99793226, 1.0041486, 0.9979323)
+bones/139/rotation = Quaternion(0.8129795, -0.4272948, -0.33830926, 0.20501326)
+bones/139/scale = Vector3(0.9975036, 1.005012, 0.9975037)
 bones/140/name = "ORG-brow.T.L"
 bones/140/parent = 137
 bones/140/rest = Transform3D(0.9723307, -0.17831859, 0.15091531, 0.23358026, 0.732057, -0.6399474, 0.003635913, 0.65749145, 0.7534531, -1.4901163e-08, -1.8714194e-06, 4.4703494e-08)
@@ -8843,8 +8842,8 @@ bones/152/parent = 150
 bones/152/rest = Transform3D(0.3918529, 0.5612014, 0.7290434, 0.84709007, -0.52928925, -0.047866624, 0.359012, 0.63632214, -0.68279177, 1.4901163e-08, -1.8714194e-06, 4.4703494e-08)
 bones/152/enabled = true
 bones/152/position = Vector3(1.4901163e-08, -1.8714194e-06, 4.4703494e-08)
-bones/152/rotation = Quaternion(0.812691, 0.4279112, 0.33811936, 0.2051844)
-bones/152/scale = Vector3(0.9973268, 1.005368, 0.9973269)
+bones/152/rotation = Quaternion(0.81297696, 0.4273775, 0.3382509, 0.20494738)
+bones/152/scale = Vector3(0.9972993, 1.0054238, 0.9972994)
 bones/153/name = "ORG-brow.T.R"
 bones/153/parent = 150
 bones/153/rest = Transform3D(0.9723307, 0.17831859, -0.15091531, -0.23358026, 0.732057, -0.6399474, -0.003635913, 0.65749145, 0.7534531, 1.4901163e-08, -1.8714194e-06, 4.4703494e-08)
@@ -9151,8 +9150,8 @@ bones/196/parent = 195
 bones/196/rest = Transform3D(0.91368216, -0.17546977, -0.36659893, -0.1992236, -0.9795633, -0.027668893, -0.35425174, 0.09831577, -0.92996746, -2.4214387e-08, 9.696331e-07, -1.117586e-08)
 bones/196/enabled = true
 bones/196/position = Vector3(-2.4214387e-08, 9.696331e-07, -1.117586e-08)
-bones/196/rotation = Quaternion(0.9786333, -0.085209064, -0.18467097, 0.03021957)
-bones/196/scale = Vector3(0.967001, 1.0694256, 0.96700126)
+bones/196/rotation = Quaternion(0.9782609, -0.086316876, -0.18511792, 0.03586916)
+bones/196/scale = Vector3(0.95380574, 1.0992149, 0.9538058)
 bones/197/name = "ORG-jaw.L"
 bones/197/parent = 195
 bones/197/rest = Transform3D(0.91368216, -0.17546977, -0.36659893, -0.1992236, -0.9795633, -0.027668893, -0.35425174, 0.09831577, -0.92996746, -2.4214387e-08, 9.696331e-07, -1.117586e-08)
@@ -9172,8 +9171,8 @@ bones/199/parent = 198
 bones/199/rest = Transform3D(0.91368216, 0.17546977, 0.36659893, 0.1992236, -0.9795633, -0.027668893, 0.35425174, 0.09831577, -0.92996746, 2.4214387e-08, 9.696331e-07, -1.117586e-08)
 bones/199/enabled = true
 bones/199/position = Vector3(2.4214387e-08, 9.696331e-07, -1.117586e-08)
-bones/199/rotation = Quaternion(0.9770849, 0.09396613, 0.18555897, 0.045203503)
-bones/199/scale = Vector3(0.95804703, 1.0895008, 0.9580473)
+bones/199/rotation = Quaternion(0.97775346, 0.089228556, 0.18540564, 0.04075958)
+bones/199/scale = Vector3(0.9507758, 1.1062269, 0.950776)
 bones/200/name = "ORG-jaw.R"
 bones/200/parent = 198
 bones/200/rest = Transform3D(0.91368216, 0.17546977, 0.36659893, 0.1992236, -0.9795633, -0.027668893, 0.35425174, 0.09831577, -0.92996746, 2.4214387e-08, 9.696331e-07, -1.117586e-08)
@@ -9186,7 +9185,7 @@ bones/201/parent = 136
 bones/201/rest = Transform3D(1, -1.1368684e-13, 1.4305276e-06, 1.1782233e-06, -0.56712973, -0.82362854, 8.1129474e-07, 0.82362854, -0.56712973, -1.5119432e-15, 0.21285915, -0.21278717)
 bones/201/enabled = true
 bones/201/position = Vector3(-1.5119432e-15, 0.21285915, -0.21278717)
-bones/201/rotation = Quaternion(0.91651493, 0.006722098, -0.006775885, 0.39988664)
+bones/201/rotation = Quaternion(0.92481226, 0.0022684801, -0.0022862533, 0.38041013)
 bones/201/scale = Vector3(1, 1, 1)
 bones/202/name = "chin"
 bones/202/parent = 201
@@ -9242,8 +9241,8 @@ bones/209/parent = 208
 bones/209/rest = Transform3D(0.99720067, 0.0047210865, 0.07462192, 0.019497823, 0.94705665, -0.32047385, -0.07218418, 0.32103175, 0.9443134, -9.45937e-09, -5.5606925e-08, -4.884896e-09)
 bones/209/enabled = true
 bones/209/position = Vector3(-9.45937e-09, -5.5606925e-08, -4.884896e-09)
-bones/209/rotation = Quaternion(0.20525856, 0.03597589, 0.010464875, 0.97799045)
-bones/209/scale = Vector3(0.99212044, 1.015992, 0.9921203)
+bones/209/rotation = Quaternion(0.18688895, 0.037409045, 0.0021956738, 0.98166615)
+bones/209/scale = Vector3(0.9655527, 1.0726491, 0.9655527)
 bones/210/name = "ORG-chin.L"
 bones/210/parent = 208
 bones/210/rest = Transform3D(0.99720067, 0.0047210865, 0.07462192, 0.019497823, 0.94705665, -0.32047385, -0.07218418, 0.32103175, 0.9443134, -9.45937e-09, -5.5606925e-08, -4.884896e-09)
@@ -9263,8 +9262,8 @@ bones/212/parent = 211
 bones/212/rest = Transform3D(0.99720067, -0.0047209826, -0.074621946, -0.01949793, 0.9470566, -0.32047385, 0.07218417, 0.32103172, 0.9443134, 2.2347479e-08, 1.842557e-08, 9.2882146e-10)
 bones/212/enabled = true
 bones/212/position = Vector3(2.2347479e-08, 1.842557e-08, 9.2882146e-10)
-bones/212/rotation = Quaternion(0.19382755, -0.040300015, 0.015530393, 0.98008454)
-bones/212/scale = Vector3(0.99555194, 1.0090089, 0.99555194)
+bones/212/rotation = Quaternion(0.18322453, -0.038771227, 0.0060034986, 0.9822879)
+bones/212/scale = Vector3(0.9665459, 1.0704502, 0.9665457)
 bones/213/name = "ORG-chin.R"
 bones/213/parent = 211
 bones/213/rest = Transform3D(0.99720067, -0.0047209826, -0.074621946, -0.01949793, 0.9470566, -0.32047385, 0.07218417, 0.32103172, 0.9443134, 2.2347479e-08, 1.842557e-08, 9.2882146e-10)
@@ -10124,7 +10123,7 @@ bones/335/parent = 136
 bones/335/rest = Transform3D(1, -8.526512e-14, 1.4305261e-06, 6.6632083e-07, -0.8848968, -0.46578667, 1.2658691e-06, 0.46578696, -0.8848962, 2.0397505e-17, 0.75213623, 0.0028706938)
 bones/335/enabled = true
 bones/335/position = Vector3(3.6280902e-08, 0.21285844, -0.21278779)
-bones/335/rotation = Quaternion(0.916515, 0.006722097, -0.00677588, 0.39988667)
+bones/335/rotation = Quaternion(0.9248123, 0.0022684797, -0.002286245, 0.38041013)
 bones/335/scale = Vector3(1, 0.99999994, 0.9999992)
 bones/336/name = "lip.B"
 bones/336/parent = 335
@@ -10145,21 +10144,21 @@ bones/338/parent = 336
 bones/338/rest = Transform3D(0.49120635, 0.85375893, -0.17266257, -0.07675258, 0.23987809, 0.96776426, 0.8676553, -0.46211964, 0.18335779, -2.1211388e-09, -8.79267e-07, -8.682956e-08)
 bones/338/enabled = true
 bones/338/position = Vector3(-2.1211388e-09, -8.79267e-07, -8.682956e-08)
-bones/338/rotation = Quaternion(-0.30088177, -0.4913858, -0.30080128, 0.75995314)
-bones/338/scale = Vector3(0.94507843, 1.1196572, 0.9450786)
+bones/338/rotation = Quaternion(-0.2807418, -0.49922192, -0.29451635, 0.7649978)
+bones/338/scale = Vector3(0.9183878, 1.1856567, 0.9183879)
 bones/339/name = "DEF-lip.B.R"
 bones/339/parent = 336
 bones/339/rest = Transform3D(0.34875414, -0.9157714, 0.19933146, 0.076752536, 0.23987815, 0.9677642, -0.93406606, -0.32221258, 0.15394631, -2.1211388e-09, -8.79267e-07, -8.682956e-08)
 bones/339/enabled = true
 bones/339/position = Vector3(-2.1211388e-09, -8.79267e-07, -8.682956e-08)
-bones/339/rotation = Quaternion(-0.2862267, 0.54748374, 0.3345537, 0.71162474)
-bones/339/scale = Vector3(0.92280775, 1.1743037, 0.9228079)
+bones/339/rotation = Quaternion(-0.26022783, 0.55718786, 0.31946975, 0.7209454)
+bones/339/scale = Vector3(0.911661, 1.2031939, 0.9116611)
 bones/340/name = "MCH-jaw_master.001"
 bones/340/parent = 136
 bones/340/rest = Transform3D(1, -1.7053023e-13, 1.4305268e-06, 6.663209e-07, -0.88489693, -0.4657865, 1.2658699e-06, 0.4657868, -0.8848963, 2.0397505e-17, 0.75213623, 0.0028706938)
 bones/340/enabled = true
 bones/340/position = Vector3(3.2523423e-07, 0.3476775, -0.15887317)
-bones/340/rotation = Quaternion(0.93262, 0.0050521973, -0.0050923894, 0.36078885)
+bones/340/rotation = Quaternion(0.93825173, 0.0017041427, -0.0017172771, 0.3459448)
 bones/340/scale = Vector3(1, 1, 0.9999992)
 bones/341/name = "lip.B.L.001"
 bones/341/parent = 340
@@ -10173,8 +10172,8 @@ bones/342/parent = 341
 bones/342/rest = Transform3D(0.4491742, 0.88517547, -0.12127205, -0.20686613, 0.23508525, 0.94970584, 0.8691657, -0.40149626, 0.28870702, 2.2019577e-09, -4.8674572e-08, 3.4591494e-09)
 bones/342/enabled = true
 bones/342/position = Vector3(2.2019577e-09, -4.8674572e-08, 3.4591494e-09)
-bones/342/rotation = Quaternion(-0.15743305, -0.49058482, -0.24060783, 0.82258695)
-bones/342/scale = Vector3(0.8254069, 1.4678957, 0.8254066)
+bones/342/rotation = Quaternion(-0.13967048, -0.49881032, -0.23924734, 0.82124376)
+bones/342/scale = Vector3(0.79709905, 1.5739524, 0.79709893)
 bones/343/name = "ORG-lip.B.L.001"
 bones/343/parent = 341
 bones/343/rest = Transform3D(0.4491742, 0.88517547, -0.12127205, -0.20686613, 0.23508525, 0.94970584, 0.8691657, -0.40149626, 0.28870702, 2.2019577e-09, -4.8674572e-08, 3.4591494e-09)
@@ -10194,8 +10193,8 @@ bones/345/parent = 344
 bones/345/rest = Transform3D(0.4491741, -0.8851755, 0.12127217, 0.20686612, 0.23508538, 0.9497059, -0.86916566, -0.40149623, 0.28870714, 4.578064e-09, -7.079926e-08, -1.4177203e-08)
 bones/345/enabled = true
 bones/345/position = Vector3(4.578064e-09, -7.079926e-08, -1.4177203e-08)
-bones/345/rotation = Quaternion(-0.1743875, 0.48915532, 0.25799602, 0.81471115)
-bones/345/scale = Vector3(0.80595756, 1.539512, 0.8059576)
+bones/345/rotation = Quaternion(-0.14545992, 0.49830952, 0.24494198, 0.8188605)
+bones/345/scale = Vector3(0.79136485, 1.596804, 0.79136485)
 bones/346/name = "ORG-lip.B.R.001"
 bones/346/parent = 344
 bones/346/rest = Transform3D(0.4491741, -0.8851755, 0.12127217, 0.20686612, 0.23508538, 0.9497059, -0.86916566, -0.40149623, 0.28870714, 4.578064e-09, -7.079926e-08, -1.4177203e-08)
@@ -10208,7 +10207,7 @@ bones/347/parent = 136
 bones/347/rest = Transform3D(1, -2.5579533e-13, 1.4305264e-06, 6.663206e-07, -0.88489693, -0.46578634, 1.2658697e-06, 0.4657867, -0.8848963, 2.0397505e-17, 0.75213623, 0.0028706938)
 bones/347/enabled = true
 bones/347/position = Vector3(5.4913994e-07, 0.5633887, -0.072609484)
-bones/347/rotation = Quaternion(0.9548978, 0.002362747, -0.0023811024, 0.29691595)
+bones/347/rotation = Quaternion(0.95707595, 0.00079664646, -0.00080232613, 0.28983498)
 bones/347/scale = Vector3(1, 0.99999994, 0.99999917)
 bones/348/name = "cheek.B.L.001"
 bones/348/parent = 347
@@ -10222,8 +10221,8 @@ bones/349/parent = 348
 bones/349/rest = Transform3D(0.9929332, 0.09083116, -0.076376066, -0.06442249, 0.95304644, 0.2958922, 0.099666186, -0.2888809, 0.952163, -3.936634e-08, 4.4664503e-08, -3.3180513e-08)
 bones/349/enabled = true
 bones/349/position = Vector3(-3.936634e-08, 4.4664503e-08, -3.3180513e-08)
-bones/349/rotation = Quaternion(-0.05580009, -0.048404295, -0.03747207, 0.99656373)
-bones/349/scale = Vector3(0.91608506, 1.1915957, 0.91608495)
+bones/349/rotation = Quaternion(-0.05874118, -0.048244737, -0.037235122, 0.9964114)
+bones/349/scale = Vector3(0.91254234, 1.2008651, 0.9125424)
 bones/350/name = "ORG-cheek.B.L.001"
 bones/350/parent = 348
 bones/350/rest = Transform3D(0.9929332, 0.09083116, -0.076376066, -0.06442249, 0.95304644, 0.2958922, 0.099666186, -0.2888809, 0.952163, -3.936634e-08, 4.4664503e-08, -3.3180513e-08)
@@ -10243,8 +10242,8 @@ bones/352/parent = 351
 bones/352/rest = Transform3D(0.9929333, -0.09083061, 0.076376244, 0.064421915, 0.95304644, 0.2958922, -0.09966619, -0.28888088, 0.95216304, -3.900459e-08, -6.708176e-07, -1.972569e-08)
 bones/352/enabled = true
 bones/352/position = Vector3(-3.900459e-08, -6.708176e-07, -1.972569e-08)
-bones/352/rotation = Quaternion(-0.059107002, 0.048328683, 0.037906956, 0.99636024)
-bones/352/scale = Vector3(0.913468, 1.198432, 0.91346806)
+bones/352/rotation = Quaternion(-0.05985214, 0.04821828, 0.037374478, 0.9963413)
+bones/352/scale = Vector3(0.91167176, 1.2031591, 0.9116718)
 bones/353/name = "ORG-cheek.B.R.001"
 bones/353/parent = 351
 bones/353/rest = Transform3D(0.9929333, -0.09083061, 0.076376244, 0.064421915, 0.95304644, 0.2958922, -0.09966619, -0.28888088, 0.95216304, -3.900459e-08, -6.708176e-07, -1.972569e-08)
@@ -10285,7 +10284,7 @@ bones/358/parent = 136
 bones/358/rest = Transform3D(1, -5.684341e-14, 1.4305275e-06, 6.663217e-07, -0.8848967, -0.46578714, 1.2658695e-06, 0.4657873, -0.88489646, 2.0397505e-17, 0.75213623, 0.0028706938)
 bones/358/enabled = true
 bones/358/position = Vector3(1.2283745e-07, 0.69820786, -0.018694852)
-bones/358/rotation = Quaternion(0.9666009, 0.00067551795, -0.0006802425, 0.25628462)
+bones/358/rotation = Quaternion(0.9671417, 0.00022783533, -0.00022877807, 0.25423816)
 bones/358/scale = Vector3(1, 0.99999994, 0.9999997)
 bones/359/name = "lip.T"
 bones/359/parent = 358
@@ -10327,8 +10326,8 @@ bones/364/parent = 363
 bones/364/rest = Transform3D(0.7199517, 0.6789487, 0.14386934, 0.0973602, -0.304051, 0.9476676, 0.6871613, -0.66826785, -0.28500453, -1.15062235e-08, 3.590371e-07, 3.9928864e-08)
 bones/364/enabled = true
 bones/364/position = Vector3(-1.15062235e-08, 3.590371e-07, 3.9928864e-08)
-bones/364/rotation = Quaternion(-0.858384, -0.17621271, -0.30758163, 0.3708363)
-bones/364/scale = Vector3(0.8663043, 1.3324946, 0.86630404)
+bones/364/rotation = Quaternion(-0.864852, -0.16184689, -0.30085576, 0.36786205)
+bones/364/scale = Vector3(0.85243934, 1.3761845, 0.8524393)
 bones/365/name = "ORG-lip.T.L.001"
 bones/365/parent = 363
 bones/365/rest = Transform3D(0.7199517, 0.6789487, 0.14386934, 0.0973602, -0.304051, 0.9476676, 0.6871613, -0.66826785, -0.28500453, -1.15062235e-08, 3.590371e-07, 3.9928864e-08)
@@ -10348,8 +10347,8 @@ bones/367/parent = 366
 bones/367/rest = Transform3D(0.71995157, -0.67894864, -0.14386933, -0.097360164, -0.30405083, 0.94766766, -0.6871613, -0.6682677, -0.2850044, 2.86596e-09, 4.0850895e-07, 3.5779863e-08)
 bones/367/enabled = true
 bones/367/position = Vector3(2.86596e-09, 4.0850895e-07, 3.5779863e-08)
-bones/367/rotation = Quaternion(-0.8659773, 0.1619458, 0.30277148, 0.36357445)
-bones/367/scale = Vector3(0.8761191, 1.3028318, 0.8761192)
+bones/367/rotation = Quaternion(-0.8672797, 0.1571463, 0.2992341, 0.3654997)
+bones/367/scale = Vector3(0.85543877, 1.366563, 0.85543865)
 bones/368/name = "ORG-lip.T.R.001"
 bones/368/parent = 366
 bones/368/rest = Transform3D(0.71995157, -0.67894864, -0.14386933, -0.097360164, -0.30405083, 0.94766766, -0.6871613, -0.6682677, -0.2850044, 2.86596e-09, 4.0850895e-07, 3.5779863e-08)
@@ -10362,7 +10361,7 @@ bones/369/parent = 136
 bones/369/rest = Transform3D(1, -5.684341e-14, 1.4305275e-06, 6.663217e-07, -0.8848967, -0.46578714, 1.2658695e-06, 0.4657873, -0.88489646, 2.0397505e-17, 0.75213623, 0.0028706938)
 bones/369/enabled = true
 bones/369/position = Vector3(5.5224876e-07, 0.7386547, -0.0025200113)
-bones/369/rotation = Quaternion(0.9697747, 0.00016896853, -0.00016958594, 0.24400218)
+bones/369/rotation = Quaternion(0.9699037, 5.711549e-05, -5.6635625e-05, 0.24348903)
 bones/369/scale = Vector3(1, 0.99999994, 0.9999997)
 bones/370/name = "cheek.T.L.001"
 bones/370/parent = 369
@@ -10376,8 +10375,8 @@ bones/371/parent = 370
 bones/371/rest = Transform3D(0.41499206, -0.77457064, 0.47730693, 0.42071202, 0.6285267, 0.6541832, -0.8067112, -0.07067204, 0.58670485, 7.757649e-09, 3.6786412e-07, 7.349854e-09)
 bones/371/enabled = true
 bones/371/position = Vector3(7.757649e-09, 3.6786412e-07, 7.349854e-09)
-bones/371/rotation = Quaternion(-0.21051648, 0.4017891, 0.36432976, 0.81333405)
-bones/371/scale = Vector3(0.98952997, 1.0212735, 0.98952997)
+bones/371/rotation = Quaternion(-0.21023902, 0.40188542, 0.363602, 0.81368375)
+bones/371/scale = Vector3(0.9891092, 1.0221426, 0.9891092)
 bones/372/name = "ORG-cheek.T.L.001"
 bones/372/parent = 370
 bones/372/rest = Transform3D(0.41499206, -0.77457064, 0.47730693, 0.42071202, 0.6285267, 0.6541832, -0.8067112, -0.07067204, 0.58670485, 7.757649e-09, 3.6786412e-07, 7.349854e-09)
@@ -10397,8 +10396,8 @@ bones/374/parent = 373
 bones/374/rest = Transform3D(0.41499206, 0.7745706, -0.47730702, -0.42071205, 0.62852675, 0.6541831, 0.80671114, -0.070672, 0.5867048, 3.0494675e-08, 3.2292598e-07, -1.684316e-08)
 bones/374/enabled = true
 bones/374/position = Vector3(3.0494675e-08, 3.2292598e-07, -1.684316e-08)
-bones/374/rotation = Quaternion(-0.21037498, -0.40183535, -0.3638947, 0.8135425)
-bones/374/scale = Vector3(0.98996127, 1.0203838, 0.9899614)
+bones/374/rotation = Quaternion(-0.2101917, -0.4019008, -0.36345503, 0.813754)
+bones/374/scale = Vector3(0.98925567, 1.0218401, 0.9892557)
 bones/375/name = "ORG-cheek.T.R.001"
 bones/375/parent = 373
 bones/375/rest = Transform3D(0.41499206, 0.7745706, -0.47730702, -0.42071205, 0.62852675, 0.6541831, 0.80671114, -0.070672, 0.5867048, 3.0494675e-08, 3.2292598e-07, -1.684316e-08)
@@ -10488,8 +10487,8 @@ bones/387/parent = 386
 bones/387/rest = Transform3D(1, -1.3212988e-07, 3.5148835e-07, 1.7624677e-07, -0.6613784, -0.75005263, 3.3157107e-07, 0.75005245, -0.66137856, 6.8114866e-15, 1.1912847e-06, 4.3916998e-08)
 bones/387/enabled = true
 bones/387/position = Vector3(6.8114866e-15, 1.1912847e-06, 4.3916998e-08)
-bones/387/rotation = Quaternion(0.92615485, 0.0022521347, -0.0010165388, 0.3771357)
-bones/387/scale = Vector3(0.971886, 1.0586914, 0.9718863)
+bones/387/rotation = Quaternion(0.9281898, 0.00075778045, -0.00034192996, 0.37210613)
+bones/387/scale = Vector3(0.9710918, 1.0604239, 0.9710919)
 bones/388/name = "ORG-nose.004"
 bones/388/parent = 386
 bones/388/rest = Transform3D(1, -1.3212988e-07, 3.5148835e-07, 1.7624677e-07, -0.6613784, -0.75005263, 3.3157107e-07, 0.75005245, -0.66137856, 6.8114866e-15, 1.1912847e-06, 4.3916998e-08)
@@ -10544,7 +10543,7 @@ bones/395/parent = 136
 bones/395/rest = Transform3D(1, -5.6843426e-14, 1.4305277e-06, 6.663211e-07, -0.88489693, -0.46578687, 1.2658697e-06, 0.4657869, -0.8848969, 2.0397505e-17, 0.75213623, 0.0028706938)
 bones/395/enabled = true
 bones/395/position = Vector3(5.4369747e-07, 0.64428115, -0.040260814)
-bones/395/rotation = Quaternion(0.9621267, 0.0013507617, -0.0013609101, 0.27259633)
+bones/395/rotation = Quaternion(0.9632735, 0.00045541857, -0.00045830756, 0.2685213)
 bones/395/scale = Vector3(1, 1, 0.99999994)
 bones/396/name = "nose"
 bones/396/parent = 136
@@ -10558,8 +10557,8 @@ bones/397/parent = 396
 bones/397/rest = Transform3D(1, -3.1912955e-15, 1.1141922e-14, 3.191297e-15, -0.8483642, -0.52941334, 1.1141917e-14, 0.52941316, -0.8483645, 1.4370337e-17, 1.0273891e-06, 5.960465e-08)
 bones/397/enabled = true
 bones/397/position = Vector3(1.4370337e-17, 1.0273891e-06, 5.960465e-08)
-bones/397/rotation = Quaternion(0.9634805, 0.00041898657, -0.00012001079, 0.26777825)
-bones/397/scale = Vector3(0.9953184, 1.0094292, 0.99531883)
+bones/397/rotation = Quaternion(0.96367204, 0.00014057297, -4.0266932e-05, 0.26708844)
+bones/397/scale = Vector3(0.9946271, 1.0108333, 0.9946274)
 bones/398/name = "ORG-nose"
 bones/398/parent = 396
 bones/398/rest = Transform3D(1, -3.1912955e-15, 1.1141922e-14, 3.191297e-15, -0.8483642, -0.52941334, 1.1141917e-14, 0.52941316, -0.8483645, 1.4370337e-17, 1.0273891e-06, 5.960465e-08)
@@ -10579,8 +10578,8 @@ bones/400/parent = 399
 bones/400/rest = Transform3D(0.9894691, -0.051469203, 0.13528362, 0.005004508, -0.9219188, -0.3873505, 0.14465721, 0.3839486, -0.9119521, -8.951173e-16, 1.02181e-06, -2.887099e-08)
 bones/400/enabled = true
 bones/400/position = Vector3(-8.951173e-16, 1.02181e-06, -2.887099e-08)
-bones/400/rotation = Quaternion(0.97905666, -0.011203595, 0.07163369, 0.19024)
-bones/400/scale = Vector3(0.9921227, 1.0159426, 0.9921222)
+bones/400/rotation = Quaternion(0.97917783, -0.011462024, 0.071702816, 0.18957365)
+bones/400/scale = Vector3(0.9914338, 1.0173548, 0.99143314)
 bones/401/name = "ORG-nose.L"
 bones/401/parent = 399
 bones/401/rest = Transform3D(0.9894691, -0.051469203, 0.13528362, 0.005004508, -0.9219188, -0.3873505, 0.14465721, 0.3839486, -0.9119521, -8.951173e-16, 1.02181e-06, -2.887099e-08)
@@ -10600,8 +10599,8 @@ bones/403/parent = 402
 bones/403/rest = Transform3D(0.9894691, 0.051469203, -0.13528362, -0.005004508, -0.9219188, -0.3873505, -0.14465721, 0.3839486, -0.9119521, 8.951173e-16, 1.02181e-06, -2.887099e-08)
 bones/403/enabled = true
 bones/403/position = Vector3(8.951173e-16, 1.02181e-06, -2.887099e-08)
-bones/403/rotation = Quaternion(0.97902197, 0.012051545, -0.07180144, 0.19030358)
-bones/403/scale = Vector3(0.9920052, 1.0161834, 0.9920046)
+bones/403/rotation = Quaternion(0.97916603, 0.011748167, -0.071759365, 0.18959539)
+bones/403/scale = Vector3(0.9913943, 1.0174361, 0.9913937)
 bones/404/name = "ORG-nose.R"
 bones/404/parent = 402
 bones/404/rest = Transform3D(0.9894691, 0.051469203, -0.13528362, -0.005004508, -0.9219188, -0.3873505, -0.14465721, 0.3839486, -0.9119521, 8.951173e-16, 1.02181e-06, -2.887099e-08)
@@ -10739,8 +10738,8 @@ bones/423/name = "ORG-teeth.B"
 bones/423/parent = 136
 bones/423/rest = Transform3D(1, -7.1054244e-15, -4.6586812e-21, 2.1175824e-21, -3.5762787e-07, 0.99999994, -7.1054244e-15, -0.99999994, -3.5762787e-07, 3.9730733e-15, -0.022737429, 0.5591606)
 bones/423/enabled = true
-bones/423/position = Vector3(0.015367765, -0.13171382, 0.5168837)
-bones/423/rotation = Quaternion(-0.6540168, 0.004474734, 0.0084309615, 0.75641996)
+bones/423/position = Vector3(0.005177186, -0.16234626, 0.5017688)
+bones/423/rotation = Quaternion(-0.6378829, 0.001510172, 0.0028450226, 0.7701267)
 bones/423/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/424/name = "ORG-teeth.T"
 bones/424/parent = 136
@@ -10845,36 +10844,36 @@ bones/438/parent = 436
 bones/438/rest = Transform3D(0.51344573, 0.2396272, 0.8239856, -0.1868105, 0.9684028, -0.16521971, -0.8375412, -0.069097795, 0.54198724, -0.016021162, 1.0148143, -0.010411273)
 bones/438/enabled = true
 bones/438/position = Vector3(-0.016021162, 1.0148143, -0.010411273)
-bones/438/rotation = Quaternion(-0.4975501, 0.42803642, -0.41961855, 0.62701595)
-bones/438/scale = Vector3(1.0235552, 0.9545037, 1.023555)
+bones/438/rotation = Quaternion(-0.49717712, 0.4285213, -0.4179558, 0.62809026)
+bones/438/scale = Vector3(1.0235678, 0.9544801, 1.0235674)
 bones/439/name = "DEF-upper_arm.L.001"
 bones/439/parent = 438
 bones/439/rest = Transform3D(1, -6.9849198e-09, -2.2118911e-08, 6.984919e-09, 1, -2.2351742e-08, 2.2118911e-08, 2.2351742e-08, 1, -1.758337e-06, 1.2754532, 8.530915e-07)
 bones/439/enabled = true
 bones/439/position = Vector3(-1.758337e-06, 1.2754532, 8.530915e-07)
-bones/439/rotation = Quaternion(-7.131901e-08, -0.0013287603, 9.0783686e-08, 0.99999917)
+bones/439/rotation = Quaternion(5.154153e-09, -0.001559353, 9.7886755e-08, 0.9999988)
 bones/439/scale = Vector3(1, 1, 1)
 bones/440/name = "DEF-forearm.L"
 bones/440/parent = 439
 bones/440/rest = Transform3D(1, -4.046431e-08, -1.7784308e-07, 8.895791e-09, 0.98473936, -0.17403549, 1.8217132e-07, 0.17403549, 0.98473936, -8.493662e-07, 1.2754531, 8.1956387e-07)
 bones/440/enabled = true
 bones/440/position = Vector3(-8.493662e-07, 1.2754531, 8.1956387e-07)
-bones/440/rotation = Quaternion(0.7670265, -0.0013457594, 0.0015829704, 0.6416121)
-bones/440/scale = Vector3(0.99717766, 0.9400078, 1.0671462)
+bones/440/rotation = Quaternion(0.7692042, -0.0015803548, 0.0018706229, 0.6389983)
+bones/440/scale = Vector3(0.99718904, 0.94012153, 1.0670285)
 bones/441/name = "DEF-forearm.L.001"
 bones/441/parent = 440
 bones/441/rest = Transform3D(1.0000001, -9.778886e-09, 6.362097e-08, 9.778886e-09, 1, 1.816079e-08, -6.362098e-08, -1.816079e-08, 1, -3.259629e-07, 1.6143835, 3.7625432e-07)
 bones/441/enabled = true
 bones/441/position = Vector3(-3.259629e-07, 1.6143835, 3.7625432e-07)
-bones/441/rotation = Quaternion(-2.8773888e-09, -0.32001638, -7.1318276e-09, 0.947412)
+bones/441/rotation = Quaternion(-3.263028e-08, -0.31737533, 1.7225107e-08, 0.9483)
 bones/441/scale = Vector3(1.0000001, 1, 1)
 bones/442/name = "DEF-hand.L"
 bones/442/parent = 441
 bones/442/rest = Transform3D(0.99846846, 0.055322126, 1.5739492e-07, -0.054634698, 0.9860611, 0.15715715, 0.008694113, -0.1569165, 0.98757356, -7.5250864e-07, 1.6143831, -2.644956e-07)
 bones/442/enabled = true
 bones/442/position = Vector3(-7.5250864e-07, 1.6143831, -2.644956e-07)
-bones/442/rotation = Quaternion(0.48029456, -0.31852385, 0.3311849, 0.74711204)
-bones/442/scale = Vector3(0.9819067, 0.98647666, 1.0333513)
+bones/442/rotation = Quaternion(0.47909272, -0.31593373, 0.33282155, 0.74825525)
+bones/442/scale = Vector3(0.982039, 0.98647785, 1.0332302)
 bones/443/name = "ORG-palm.01.L"
 bones/443/parent = 442
 bones/443/rest = Transform3D(-0.43112507, -0.10348883, 0.8963376, 0.057364374, 0.98824716, 0.14169191, -0.9004668, 0.112504765, -0.42012158, 0.074866846, 0.3686746, 0.2072055)
@@ -11545,22 +11544,22 @@ bones/538/parent = 537
 bones/538/rest = Transform3D(-0.013439653, 0.9998634, 0.009618475, -0.5028073, 0.0015568348, -0.86439705, -0.8642939, -0.01645344, 0.5027178, -3.815647e-09, 6.140755e-08, 3.437627e-09)
 bones/538/enabled = true
 bones/538/position = Vector3(-3.815647e-09, 6.140755e-08, 3.437627e-09)
-bones/538/rotation = Quaternion(0.31367123, 0.30692086, -0.87200224, 0.2168459)
+bones/538/rotation = Quaternion(0.31537288, 0.30605832, -0.8711114, 0.21916491)
 bones/538/scale = Vector3(0.9999999, 0.99999994, 0.99999994)
 bones/539/name = "upper_arm_ik.L"
 bones/539/parent = 538
 bones/539/rest = Transform3D(0.9986863, 0.005000896, -0.050997008, -1.5017577e-07, 0.99522656, 0.09759149, 0.051241625, -0.09746328, 0.9939191, -5.206093e-07, -4.301546e-08, 8.0652535e-07)
 bones/539/enabled = true
 bones/539/position = Vector3(-5.206093e-07, -4.301546e-08, 8.0652535e-07)
-bones/539/rotation = Quaternion(-0.45654345, -0.30247888, -0.16849694, 0.8195629)
-bones/539/scale = Vector3(0.95450383, 0.9545037, 0.9545038)
+bones/539/rotation = Quaternion(-0.458328, -0.30211025, -0.16915505, 0.81856674)
+bones/539/scale = Vector3(0.95448023, 0.95448035, 0.95448035)
 bones/540/name = "MCH-forearm_ik.L"
 bones/540/parent = 539
 bones/540/rest = Transform3D(1, -3.304813e-08, -9.326735e-08, 1.6311969e-08, 0.98473936, -0.17403552, 9.7595574e-08, 0.1740355, 0.9847394, -8.08388e-07, 2.550906, 3.6507845e-07)
 bones/540/enabled = true
 bones/540/position = Vector3(-8.08388e-07, 2.550906, 3.6507845e-07)
-bones/540/rotation = Quaternion(0.76692456, -2.8987634e-08, 1.7636438e-08, 0.6417374)
-bones/540/scale = Vector3(1.0056686, 1.0056684, 1.0056689)
+bones/540/rotation = Quaternion(0.76910084, -2.7628083e-08, 5.0555897e-08, 0.6391274)
+bones/540/scale = Vector3(1.0056453, 1.0056453, 1.0056453)
 bones/541/name = "upper_arm_fk.L"
 bones/541/parent = 537
 bones/541/rest = Transform3D(-0.01292944, 0.994086, 0.10782344, -0.5464401, 0.083281726, -0.8333471, -0.83739847, -0.06969376, 0.5421316, -3.815647e-09, 6.140755e-08, 3.437627e-09)
@@ -11594,7 +11593,7 @@ bones/545/parent = 436
 bones/545/rest = Transform3D(0.51344526, 0.23962724, 0.8239858, -0.1868098, 0.9684028, -0.16522028, -0.8375417, -0.06909706, 0.54198664, -0.016021162, 1.0148143, -0.010411273)
 bones/545/enabled = true
 bones/545/position = Vector3(-0.016021162, 1.0148143, -0.010411273)
-bones/545/rotation = Quaternion(-0.49754977, 0.4280368, -0.4196189, 0.6270157)
+bones/545/rotation = Quaternion(-0.49717674, 0.42852175, -0.4179561, 0.6280901)
 bones/545/scale = Vector3(1, 0.99999976, 0.99999994)
 bones/546/name = "upper_arm_tweak.L"
 bones/546/parent = 545
@@ -11608,22 +11607,22 @@ bones/547/parent = 436
 bones/547/rest = Transform3D(0.5134457, 0.23962732, 0.82398564, -0.18681057, 0.9684031, -0.16521974, -0.8375414, -0.06909788, 0.5419872, -0.016021132, 1.0148143, -0.010411273)
 bones/547/enabled = true
 bones/547/position = Vector3(-0.016021132, 1.0148143, -0.010411273)
-bones/547/rotation = Quaternion(-0.4989737, 0.42590258, -0.41792497, 0.6284672)
-bones/547/scale = Vector3(0.9545038, 0.9545039, 0.9545041)
+bones/547/rotation = Quaternion(-0.49884453, 0.42600602, -0.41596413, 0.6297992)
+bones/547/scale = Vector3(0.95448047, 0.9544803, 0.9544805)
 bones/548/name = "MCH-upper_arm_parent_widget.L"
 bones/548/parent = 547
 bones/548/rest = Transform3D(1, 6.295743e-07, -7.086199e-07, -6.2957383e-07, 1, 5.6251906e-07, 7.0862023e-07, -5.625186e-07, 1, 2.7474016e-07, -3.213063e-08, -5.5134296e-07)
 bones/548/enabled = true
 bones/548/position = Vector3(2.7474016e-07, -3.213063e-08, -5.5134296e-07)
 bones/548/rotation = Quaternion(-2.8125942e-07, -3.5431003e-07, -3.1478703e-07, 1)
-bones/548/scale = Vector3(1.0476648, 1.0476648, 1.0476646)
+bones/548/scale = Vector3(1.0476905, 1.0476905, 1.0476904)
 bones/549/name = "MCH-upper_arm_tweak.L.001"
 bones/549/parent = 547
 bones/549/rest = Transform3D(1, -6.7753734e-07, -8.33068e-07, 6.77537e-07, 1.0000001, -3.7439196e-07, 8.330681e-07, 3.743914e-07, 1.0000001, 1.8812716e-07, 1.2754531, -5.085021e-07)
 bones/549/enabled = true
 bones/549/position = Vector3(1.8812716e-07, 1.2754531, -5.085021e-07)
-bones/549/rotation = Quaternion(6.095522e-09, 0.0020703336, 1.6021237e-07, 0.99999785)
-bones/549/scale = Vector3(1.0476648, 1.0476649, 1.0476644)
+bones/549/rotation = Quaternion(1.8566478e-08, 0.002439805, 1.2593564e-08, 0.999997)
+bones/549/scale = Vector3(1.0476907, 1.0476905, 1.0476904)
 bones/550/name = "upper_arm_tweak.L.001"
 bones/550/parent = 549
 bones/550/rest = Transform3D(1.0000001, 1.2437813e-06, 1.6210883e-07, -1.2437814e-06, 1.0000001, 8.0466253e-07, -1.6210785e-07, -8.046629e-07, 1, 2.9802322e-08, 3.1595118e-07, 5.699694e-07)
@@ -11636,15 +11635,15 @@ bones/551/parent = 547
 bones/551/rest = Transform3D(1, -7.833362e-08, -1.8695735e-07, 4.4600974e-08, 0.9847394, -0.17403552, 1.977371e-07, 0.17403553, 0.98473936, 7.0780516e-08, 2.5509062, -4.8428774e-07)
 bones/551/enabled = true
 bones/551/position = Vector3(7.0780516e-08, 2.5509062, -4.8428774e-07)
-bones/551/rotation = Quaternion(0.76692456, -3.095059e-08, 2.179088e-08, 0.6417374)
-bones/551/scale = Vector3(1.0056685, 1.0056685, 1.0056686)
+bones/551/rotation = Quaternion(0.76910096, -2.578127e-08, 4.833459e-08, 0.6391273)
+bones/551/scale = Vector3(1.0056453, 1.0056454, 1.005645)
 bones/552/name = "MCH-forearm_tweak.L"
 bones/552/parent = 551
 bones/552/rest = Transform3D(1, -4.814936e-07, 6.1775796e-07, 4.814939e-07, 0.99999994, -3.5623077e-07, -6.177578e-07, 3.5623103e-07, 1, -5.9604645e-07, -2.8125942e-07, -4.4703484e-08)
 bones/552/enabled = true
 bones/552/position = Vector3(-5.9604645e-07, -2.8125942e-07, -4.4703484e-08)
 bones/552/rotation = Quaternion(1.7811546e-07, 3.0887895e-07, 2.4074689e-07, 1)
-bones/552/scale = Vector3(1.0417595, 1.0417595, 1.0417594)
+bones/552/scale = Vector3(1.0418091, 1.0418091, 1.0418092)
 bones/553/name = "forearm_tweak.L"
 bones/553/parent = 552
 bones/553/rest = Transform3D(1, 9.834771e-07, -1.260341e-06, -9.834762e-07, 1, 6.859197e-07, 1.2603417e-06, -6.8591845e-07, 1, -5.5879354e-07, 4.1909516e-08, 0)
@@ -11657,8 +11656,8 @@ bones/554/parent = 551
 bones/554/rest = Transform3D(0.9999976, -4.999662e-07, -0.0021839761, 4.9934283e-07, 0.99999994, -2.8599598e-07, 0.0021839761, 2.8490473e-07, 0.9999976, -1.0430813e-07, 1.6143825, 2.3283064e-07)
 bones/554/enabled = true
 bones/554/position = Vector3(-1.0430813e-07, 1.6143825, 2.3283064e-07)
-bones/554/rotation = Quaternion(-1.1201063e-07, -0.32105082, -3.2422864e-08, 0.947062)
-bones/554/scale = Vector3(1.0417593, 1.0417593, 1.0417594)
+bones/554/rotation = Quaternion(-2.5092184e-08, -0.31841072, -7.4250837e-09, 0.9479529)
+bones/554/scale = Vector3(1.0418091, 1.0418088, 1.041809)
 bones/555/name = "forearm_tweak.L.001"
 bones/555/parent = 554
 bones/555/rest = Transform3D(0.99999756, 1.0168288e-06, 0.002183423, -1.018111e-06, 0.99999994, 5.8608805e-07, -0.002183423, -5.8830966e-07, 0.9999975, -5.736947e-07, -8.35862e-08, 6.8731606e-07)
@@ -11671,8 +11670,8 @@ bones/556/parent = 551
 bones/556/rest = Transform3D(0.9984685, 0.055322252, 2.0722068e-07, -0.054634836, 0.98606104, 0.15715712, 0.008694083, -0.15691645, 0.98757356, -6.519258e-07, 3.2287662, -1.4156103e-07)
 bones/556/enabled = true
 bones/556/position = Vector3(-6.519258e-07, 3.2287662, -1.4156103e-07)
-bones/556/rotation = Quaternion(0.34842938, -0.5441609, 0.46498063, 0.6052099)
-bones/556/scale = Vector3(1.0417594, 1.0417593, 1.0417594)
+bones/556/rotation = Quaternion(0.3480657, -0.5403714, 0.4650376, 0.60876036)
+bones/556/scale = Vector3(1.0418093, 1.0418091, 1.0418091)
 bones/557/name = "MCH-hand_tweak.L"
 bones/557/parent = 556
 bones/557/rest = Transform3D(1.0000001, -1.9483252e-06, 2.1536848e-06, 1.9483284e-06, 0.99999994, -1.2367942e-06, -2.1536825e-06, 1.2367983e-06, 1, 7.4133277e-07, -5.189795e-07, 2.4959445e-07)
@@ -11713,36 +11712,36 @@ bones/562/parent = 560
 bones/562/rest = Transform3D(0.51344573, -0.2396272, -0.8239856, 0.1868105, 0.9684028, -0.16521971, 0.8375412, -0.069097795, 0.54198724, 0.016021162, 1.0148143, -0.010411273)
 bones/562/enabled = true
 bones/562/position = Vector3(0.016021162, 1.0148143, -0.010411273)
-bones/562/rotation = Quaternion(0.35234392, -0.36714134, 0.45233893, 0.73242784)
-bones/562/scale = Vector3(1.0232712, 0.9550333, 1.0232713)
+bones/562/rotation = Quaternion(0.34732124, -0.36803302, 0.4552189, 0.732595)
+bones/562/scale = Vector3(1.0232577, 0.9550586, 1.0232577)
 bones/563/name = "DEF-upper_arm.R.001"
 bones/563/parent = 562
 bones/563/rest = Transform3D(1, 6.9849198e-09, 2.2118911e-08, -6.984919e-09, 1, -2.2351742e-08, -2.2118911e-08, 2.2351742e-08, 1, 1.758337e-06, 1.2754532, 8.530915e-07)
 bones/563/enabled = true
 bones/563/position = Vector3(1.758337e-06, 1.2754532, 8.530915e-07)
-bones/563/rotation = Quaternion(-4.4592905e-08, -0.0070490786, -8.8023576e-08, 0.99997514)
+bones/563/rotation = Quaternion(1.2053458e-07, -0.007931941, 6.706992e-08, 0.9999685)
 bones/563/scale = Vector3(1, 1, 1)
 bones/564/name = "DEF-forearm.R"
 bones/564/parent = 563
 bones/564/rest = Transform3D(1, 4.046431e-08, 1.7784308e-07, -8.895791e-09, 0.98473936, -0.17403549, -1.8217132e-07, 0.17403549, 0.98473936, 8.493662e-07, 1.2754531, 8.1956387e-07)
 bones/564/enabled = true
 bones/564/position = Vector3(8.493662e-07, 1.2754531, 8.1956387e-07)
-bones/564/rotation = Quaternion(0.74879736, -0.0071073677, 0.007951076, 0.6627132)
-bones/564/scale = Vector3(0.9970681, 0.9398324, 1.067296)
+bones/564/rotation = Quaternion(0.7478017, -0.007995831, 0.008920589, 0.66381407)
+bones/564/scale = Vector3(0.9970608, 0.93983305, 1.0672957)
 bones/565/name = "DEF-forearm.R.001"
 bones/565/parent = 564
 bones/565/rest = Transform3D(1.0000001, 9.778886e-09, -6.362097e-08, -9.778886e-09, 1, 1.816079e-08, 6.362098e-08, -1.816079e-08, 1, 3.259629e-07, 1.6143835, 3.7625432e-07)
 bones/565/enabled = true
 bones/565/position = Vector3(3.259629e-07, 1.6143835, 3.7625432e-07)
-bones/565/rotation = Quaternion(1.6217163e-08, 0.23061195, 5.6367334e-08, 0.9730458)
+bones/565/rotation = Quaternion(-1.1478562e-07, 0.23177049, 2.2657385e-08, 0.9727705)
 bones/565/scale = Vector3(1.0000001, 1, 1)
 bones/566/name = "DEF-hand.R"
 bones/566/parent = 565
 bones/566/rest = Transform3D(0.99846846, -0.055322126, -1.5739492e-07, 0.054634698, 0.9860611, 0.15715715, -0.008694113, -0.1569165, 0.98757356, 7.5250864e-07, 1.6143831, -2.644956e-07)
 bones/566/enabled = true
 bones/566/position = Vector3(7.5250864e-07, 1.6143831, -2.644956e-07)
-bones/566/rotation = Quaternion(-0.07315981, 0.23189011, -0.26834968, 0.9321283)
-bones/566/scale = Vector3(0.9978381, 1.0239714, 0.9801523)
+bones/566/rotation = Quaternion(-0.06919135, 0.23304917, -0.26728556, 0.93244797)
+bones/566/scale = Vector3(0.99761665, 1.0241773, 0.98015857)
 bones/567/name = "ORG-palm.01.R"
 bones/567/parent = 566
 bones/567/rest = Transform3D(-0.43112507, 0.10348883, -0.8963376, -0.057364374, 0.98824716, 0.14169191, 0.9004668, 0.112504765, -0.42012158, -0.074866846, 0.3686746, 0.2072055)
@@ -12413,22 +12412,22 @@ bones/662/parent = 661
 bones/662/rest = Transform3D(-0.013439653, -0.9998634, -0.009618475, 0.5028073, 0.0015568348, -0.86439705, 0.8642939, -0.01645344, 0.5027178, 3.815647e-09, 6.140755e-08, 3.437627e-09)
 bones/662/enabled = true
 bones/662/position = Vector3(3.815647e-09, 6.140755e-08, 3.437627e-09)
-bones/662/rotation = Quaternion(0.6936652, 0.27504352, 0.66057444, 0.08258981)
+bones/662/rotation = Quaternion(0.6916215, 0.27121946, 0.66437167, 0.08191484)
 bones/662/scale = Vector3(0.9999999, 0.99999994, 0.99999994)
 bones/663/name = "upper_arm_ik.R"
 bones/663/parent = 662
 bones/663/rest = Transform3D(0.9986863, -0.005000896, 0.050997008, 1.5017577e-07, 0.99522656, 0.09759149, -0.051241625, -0.09746328, 0.9939191, 5.206093e-07, -4.301546e-08, 8.0652535e-07)
 bones/663/enabled = true
 bones/663/position = Vector3(5.206093e-07, -4.301546e-08, 8.0652535e-07)
-bones/663/rotation = Quaternion(-0.46764922, 0.106592864, 0.056929097, 0.8756148)
-bones/663/scale = Vector3(0.955033, 0.9550333, 0.9550329)
+bones/663/rotation = Quaternion(-0.46682996, 0.106646165, 0.05682942, 0.8760518)
+bones/663/scale = Vector3(0.9550585, 0.9550585, 0.95505834)
 bones/664/name = "MCH-forearm_ik.R"
 bones/664/parent = 663
 bones/664/rest = Transform3D(1, 3.304813e-08, 9.326735e-08, -1.6311969e-08, 0.98473936, -0.17403552, -9.7595574e-08, 0.1740355, 0.9847394, 8.08388e-07, 2.550906, 3.6507845e-07)
 bones/664/enabled = true
 bones/664/position = Vector3(8.08388e-07, 2.550906, 3.6507845e-07)
-bones/664/rotation = Quaternion(0.7487581, 4.4656304e-08, -6.517717e-08, 0.66284347)
-bones/664/scale = Vector3(1.0058901, 1.0058903, 1.0058899)
+bones/664/rotation = Quaternion(0.7477751, -2.1588376e-09, -6.6598645e-08, 0.6639522)
+bones/664/scale = Vector3(1.0059038, 1.0059037, 1.0059037)
 bones/665/name = "upper_arm_fk.R"
 bones/665/parent = 661
 bones/665/rest = Transform3D(-0.01292944, -0.994086, -0.10782344, 0.5464401, 0.083281726, -0.8333471, 0.83739847, -0.06969376, 0.5421316, 3.815647e-09, 6.140755e-08, 3.437627e-09)
@@ -12462,7 +12461,7 @@ bones/669/parent = 560
 bones/669/rest = Transform3D(0.51344526, -0.23962724, -0.8239858, 0.1868098, 0.9684028, -0.16522028, 0.8375417, -0.06909706, 0.54198664, 0.016021162, 1.0148143, -0.010411273)
 bones/669/enabled = true
 bones/669/position = Vector3(0.016021162, 1.0148143, -0.010411273)
-bones/669/rotation = Quaternion(0.35234424, -0.36714184, 0.45233864, 0.73242754)
+bones/669/rotation = Quaternion(0.34732166, -0.36803356, 0.45521876, 0.73259467)
 bones/669/scale = Vector3(1, 0.99999976, 0.99999994)
 bones/670/name = "upper_arm_tweak.R"
 bones/670/parent = 669
@@ -12476,22 +12475,22 @@ bones/671/parent = 560
 bones/671/rest = Transform3D(0.5134457, -0.23962732, -0.82398564, 0.18681057, 0.9684031, -0.16521974, 0.8375414, -0.06909788, 0.5419872, 0.016021132, 1.0148143, -0.010411273)
 bones/671/enabled = true
 bones/671/position = Vector3(0.016021132, 1.0148143, -0.010411273)
-bones/671/rotation = Quaternion(0.36028755, -0.38003528, 0.44603792, 0.72582114)
-bones/671/scale = Vector3(0.95503294, 0.95503336, 0.95503306)
+bones/671/rotation = Quaternion(0.35630125, -0.3825223, 0.44822526, 0.7251347)
+bones/671/scale = Vector3(0.9550584, 0.9550586, 0.95505846)
 bones/672/name = "MCH-upper_arm_parent_widget.R"
 bones/672/parent = 671
 bones/672/rest = Transform3D(1, -6.295743e-07, 7.086199e-07, 6.2957383e-07, 1, 5.6251906e-07, -7.0862023e-07, -5.625186e-07, 1, -2.7474016e-07, -3.213063e-08, -5.5134296e-07)
 bones/672/enabled = true
 bones/672/position = Vector3(-2.7474016e-07, -3.213063e-08, -5.5134296e-07)
 bones/672/rotation = Quaternion(-2.8125942e-07, 3.5431003e-07, 3.1478703e-07, 1)
-bones/672/scale = Vector3(1.0470843, 1.047084, 1.0470842)
+bones/672/scale = Vector3(1.0470563, 1.0470564, 1.0470564)
 bones/673/name = "MCH-upper_arm_tweak.R.001"
 bones/673/parent = 671
 bones/673/rest = Transform3D(1, 6.7753734e-07, 8.33068e-07, -6.77537e-07, 1.0000001, -3.7439196e-07, -8.330681e-07, 3.743914e-07, 1.0000001, -1.8812716e-07, 1.2754531, -5.085021e-07)
 bones/673/enabled = true
 bones/673/position = Vector3(-1.8812716e-07, 1.2754531, -5.085021e-07)
-bones/673/rotation = Quaternion(-4.862035e-08, 0.0106344875, -5.2094908e-08, 0.9999435)
-bones/673/scale = Vector3(1.0470841, 1.0470839, 1.0470843)
+bones/673/rotation = Quaternion(4.323561e-08, 0.011946397, 8.849312e-08, 0.99992865)
+bones/673/scale = Vector3(1.0470564, 1.0470566, 1.0470564)
 bones/674/name = "upper_arm_tweak.R.001"
 bones/674/parent = 673
 bones/674/rest = Transform3D(1.0000001, -1.2437813e-06, -1.6210883e-07, 1.2437814e-06, 1.0000001, 8.0466253e-07, 1.6210785e-07, -8.046629e-07, 1, -2.9802322e-08, 3.1595118e-07, 5.699694e-07)
@@ -12504,15 +12503,15 @@ bones/675/parent = 671
 bones/675/rest = Transform3D(1, 7.833362e-08, 1.8695735e-07, -4.4600974e-08, 0.9847394, -0.17403552, -1.977371e-07, 0.17403553, 0.98473936, -7.0780516e-08, 2.5509062, -4.8428774e-07)
 bones/675/enabled = true
 bones/675/position = Vector3(-7.0780516e-08, 2.5509062, -4.8428774e-07)
-bones/675/rotation = Quaternion(0.7487581, 2.9559615e-08, -7.213995e-08, 0.6628434)
-bones/675/scale = Vector3(1.0058901, 1.0058904, 1.0058898)
+bones/675/rotation = Quaternion(0.7477751, 6.87774e-10, -5.5119166e-08, 0.6639522)
+bones/675/scale = Vector3(1.0059038, 1.0059038, 1.0059037)
 bones/676/name = "MCH-forearm_tweak.R"
 bones/676/parent = 675
 bones/676/rest = Transform3D(1, 4.814936e-07, -6.1775796e-07, -4.814939e-07, 0.99999994, -3.5623077e-07, 6.177578e-07, 3.5623103e-07, 1, 5.9604645e-07, -2.8125942e-07, -4.4703484e-08)
 bones/676/enabled = true
 bones/676/position = Vector3(5.9604645e-07, -2.8125942e-07, -4.4703484e-08)
 bones/676/rotation = Quaternion(1.7811546e-07, -3.0887895e-07, -2.4074689e-07, 1)
-bones/676/scale = Vector3(1.0409529, 1.0409528, 1.0409529)
+bones/676/scale = Vector3(1.0409108, 1.040911, 1.0409111)
 bones/677/name = "forearm_tweak.R"
 bones/677/parent = 676
 bones/677/rest = Transform3D(1, -9.834771e-07, 1.260341e-06, 9.834762e-07, 1, 6.859197e-07, -1.2603417e-06, -6.8591845e-07, 1, 5.5879354e-07, 4.1909516e-08, 0)
@@ -12525,8 +12524,8 @@ bones/678/parent = 675
 bones/678/rest = Transform3D(0.9999976, 4.999662e-07, 0.0021839761, -4.9934283e-07, 0.99999994, -2.8599598e-07, -0.0021839761, 2.8490473e-07, 0.9999976, 1.0430813e-07, 1.6143825, 2.3283064e-07)
 bones/678/enabled = true
 bones/678/position = Vector3(1.0430813e-07, 1.6143825, 2.3283064e-07)
-bones/678/rotation = Quaternion(4.2969663e-08, 0.2316745, 1.0580023e-07, 0.9727934)
-bones/678/scale = Vector3(1.0409533, 1.0409533, 1.0409529)
+bones/678/rotation = Quaternion(-1.6891715e-07, 0.23283266, -1.2913746e-07, 0.97251683)
+bones/678/scale = Vector3(1.0409108, 1.040911, 1.0409111)
 bones/679/name = "forearm_tweak.R.001"
 bones/679/parent = 678
 bones/679/rest = Transform3D(0.99999756, -1.0168288e-06, -0.002183423, 1.018111e-06, 0.99999994, 5.8608805e-07, 0.002183423, -5.8830966e-07, 0.9999975, 5.736947e-07, -8.35862e-08, 6.8731606e-07)
@@ -12539,8 +12538,8 @@ bones/680/parent = 675
 bones/680/rest = Transform3D(0.9984685, -0.055322252, -2.0722068e-07, 0.054634836, 0.98606104, 0.15715712, -0.008694083, -0.15691645, 0.98757356, 6.519258e-07, 3.2287662, -1.4156103e-07)
 bones/680/enabled = true
 bones/680/position = Vector3(6.519258e-07, 3.2287662, -1.4156103e-07)
-bones/680/rotation = Quaternion(-0.13608697, 0.4413449, -0.24241687, 0.8531877)
-bones/680/scale = Vector3(1.0409527, 1.0409528, 1.040953)
+bones/680/rotation = Quaternion(-0.13232228, 0.44356146, -0.24216075, 0.852703)
+bones/680/scale = Vector3(1.040911, 1.0409108, 1.0409111)
 bones/681/name = "MCH-hand_tweak.R"
 bones/681/parent = 680
 bones/681/rest = Transform3D(1.0000001, 1.9483252e-06, -2.1536848e-06, -1.9483284e-06, 0.99999994, -1.2367942e-06, 2.1536825e-06, 1.2367983e-06, 1, -7.4133277e-07, -5.189795e-07, 2.4959445e-07)
@@ -12580,8 +12579,8 @@ bones/686/name = "MCH-upper_arm_ik_target.parent.L"
 bones/686/parent = -1
 bones/686/rest = Transform3D(1, 0, 0, 0, 0, 1, 0, -0.99999994, 0, 3.5439377, 6.580751, -4.9592547)
 bones/686/enabled = true
-bones/686/position = Vector3(-2.3540668, 11.949154, -3.3587074)
-bones/686/rotation = Quaternion(-0.24288869, -0.15884553, 0.3728496, 0.88133794)
+bones/686/position = Vector3(-2.2970505, 11.919358, -3.4016526)
+bones/686/rotation = Quaternion(-0.2469604, -0.15636031, 0.3690244, 0.8822602)
 bones/686/scale = Vector3(1, 0.99999994, 1)
 bones/687/name = "upper_arm_ik_target.L"
 bones/687/parent = 686
@@ -12594,8 +12593,8 @@ bones/688/name = "MCH-upper_arm_ik_target.parent.R"
 bones/688/parent = -1
 bones/688/rest = Transform3D(1, 0, 0, 0, 0, 1, 0, -0.99999994, 0, -3.5439377, 6.580751, -4.9592547)
 bones/688/enabled = true
-bones/688/position = Vector3(-7.1135907, 6.7439933, -4.059498)
-bones/688/rotation = Quaternion(-0.24288863, -0.1588455, 0.37284955, 0.8813379)
+bones/688/position = Vector3(-7.1079082, 6.7566915, -4.0653067)
+bones/688/rotation = Quaternion(-0.24696049, -0.15636031, 0.3690244, 0.88226026)
 bones/688/scale = Vector3(1, 0.99999994, 1)
 bones/689/name = "upper_arm_ik_target.R"
 bones/689/parent = 688
@@ -12615,8 +12614,8 @@ bones/691/name = "DEF-spine"
 bones/691/parent = 690
 bones/691/rest = Transform3D(1, 0, 0, 0, -0.24963963, -0.96833885, 0, 0.96833885, -0.24963963, 0, 0.33550453, 6.1381617)
 bones/691/enabled = true
-bones/691/position = Vector3(-1.4083993, -0.34782016, 4.8775134)
-bones/691/rotation = Quaternion(0.7455743, -0.24806829, 0.12977663, 0.6047638)
+bones/691/position = Vector3(-1.4010768, -0.34592122, 4.8812814)
+bones/691/rotation = Quaternion(0.7453123, -0.24862999, 0.13060087, 0.6046786)
 bones/691/scale = Vector3(1, 1, 1)
 bones/692/name = "DEF-spine.001"
 bones/692/parent = 691
@@ -12630,21 +12629,21 @@ bones/693/parent = 692
 bones/693/rest = Transform3D(1, 0, 0, 0, 0.9879986, 0.15446275, 0, -0.15446274, 0.9879986, 0, 0.8304769, 1.8626451e-09)
 bones/693/enabled = true
 bones/693/position = Vector3(0, 0.8304769, 1.8626451e-09)
-bones/693/rotation = Quaternion(0.20680916, 0.032818098, 0.048796095, 0.9766125)
+bones/693/rotation = Quaternion(0.2036755, 0.033028632, 0.04534725, 0.9774298)
 bones/693/scale = Vector3(1, 0.99999994, 0.99999994)
 bones/694/name = "DEF-spine.003"
 bones/694/parent = 693
 bones/694/rest = Transform3D(1, 0, 0, 0, 0.9999947, -0.0032543233, 0, 0.0032543233, 0.9999947, 0, 1.0508091, 1.4901161e-08)
 bones/694/enabled = true
 bones/694/position = Vector3(0, 1.0508091, 1.4901161e-08)
-bones/694/rotation = Quaternion(0.27975377, 0.08725623, 0.049228176, 0.9548303)
+bones/694/rotation = Quaternion(0.2792535, 0.086678974, 0.047085993, 0.95513725)
 bones/694/scale = Vector3(1, 1, 1)
 bones/695/name = "DEF-spine.004"
 bones/695/parent = 694
 bones/695/rest = Transform3D(1, 0, 0, 0, 0.91860354, -0.39518046, 0, 0.39518046, 0.91860354, 0, 1.1704912, 2.2351742e-08)
 bones/695/enabled = true
 bones/695/position = Vector3(0, 1.1704912, 2.2351742e-08)
-bones/695/rotation = Quaternion(-0.07953322, -0.069069296, -0.045703605, 0.9933857)
+bones/695/rotation = Quaternion(-0.07781026, -0.0682879, -0.04273017, 0.9937085)
 bones/695/scale = Vector3(0.99999964, 0.9999996, 0.9999996)
 bones/696/name = "DEF-spine.005"
 bones/696/parent = 695
@@ -12658,14 +12657,14 @@ bones/697/parent = 696
 bones/697/rest = Transform3D(1, 2.9189298e-08, -2.3662496e-07, -8.881784e-16, 0.9924773, 0.12242882, 2.3841851e-07, -0.12242882, 0.9924773, 5.0418425e-15, 0.5808465, 4.4703484e-08)
 bones/697/enabled = true
 bones/697/position = Vector3(5.0418425e-15, 0.5808465, 4.4703484e-08)
-bones/697/rotation = Quaternion(-0.33646578, -0.063464686, -0.053213052, 0.9380466)
+bones/697/rotation = Quaternion(-0.33488682, -0.06302423, -0.050170507, 0.93880874)
 bones/697/scale = Vector3(0.9999999, 1, 1)
 bones/698/name = "MCH-eyes_parent"
 bones/698/parent = 690
 bones/698/rest = Transform3D(1, 0, -7.1054252e-15, -7.1054252e-15, 0, -1, 0, 1, 0, 0, -0.15012693, 11.028796)
 bones/698/enabled = true
-bones/698/position = Vector3(-4.036803, -2.4723036, 8.036579)
-bones/698/rotation = Quaternion(0.66355807, -0.2624253, 0.09753339, 0.6937657)
+bones/698/position = Vector3(-4.023065, -2.4598505, 8.061216)
+bones/698/rotation = Quaternion(0.66330886, -0.2630863, 0.09828044, 0.69364834)
 bones/698/scale = Vector3(1, 1, 1)
 bones/699/name = "eyes"
 bones/699/parent = 698
@@ -12692,126 +12691,124 @@ bones/702/name = "VIS_thigh_ik_pole.L"
 bones/702/parent = 690
 bones/702/rest = Transform3D(1, 5.421011e-20, -8.823296e-13, -8.823296e-13, 0, -1, -5.421011e-20, 1, 0, 0.7027315, -0.17383099, 3.6334722)
 bones/702/enabled = true
-bones/702/position = Vector3(0.5967068, -0.73946255, 3.1952388)
-bones/702/rotation = Quaternion(0.98206365, -0.13329542, 0.13329542, -0.00395599)
-bones/702/scale = Vector3(1, 20.038412, 0.9999999)
+bones/702/position = Vector3(0.5993336, -0.73692036, 3.197308)
+bones/702/rotation = Quaternion(0.9822593, -0.13257591, 0.13257588, -0.003749907)
+bones/702/scale = Vector3(0.99999994, 20.0351, 0.9999999)
 bones/703/name = "VIS_thigh_ik_pole.R"
 bones/703/parent = 690
 bones/703/rest = Transform3D(1, -5.421011e-20, 8.823296e-13, 8.823296e-13, 0, -1, 5.421011e-20, 1, 0, -0.7027315, -0.17383099, 3.6334722)
 bones/703/enabled = true
-bones/703/position = Vector3(-3.292664, -1.1500969, 2.4148066)
-bones/703/rotation = Quaternion(0.9930622, 0.08280636, -0.08280638, -0.010666908)
-bones/703/scale = Vector3(1, 17.451939, 0.99999994)
+bones/703/position = Vector3(-3.2885923, -1.1490163, 2.4187732)
+bones/703/rotation = Quaternion(0.99293935, 0.08355296, -0.08355296, -0.01045987)
+bones/703/scale = Vector3(1.0000001, 17.457495, 1)
 bones/704/name = "VIS_upper_arm_ik_pole.L"
 bones/704/parent = 690
 bones/704/rest = Transform3D(0.5689118, 0, 0.82239854, 0.82239854, -1.1920929e-07, -0.5689118, 8.940697e-08, 1, -1.1920929e-07, 3.6032174, 0.13704586, 9.726545)
 bones/704/enabled = true
-bones/704/position = Vector3(-1.171788, -0.025250956, 7.6245303)
-bones/704/rotation = Quaternion(0.35189217, 0.34388122, 0.2737705, 0.8264184)
-bones/704/scale = Vector3(1, 17.39692, 1)
+bones/704/position = Vector3(-1.1574638, -0.012689874, 7.6173034)
+bones/704/rotation = Quaternion(0.35039684, 0.34718254, 0.26995304, 0.8269291)
+bones/704/scale = Vector3(1, 17.372831, 1)
 bones/705/name = "VIS_upper_arm_ik_pole.R"
 bones/705/parent = 690
 bones/705/rest = Transform3D(0.5689118, 0, -0.82239854, -0.82239854, -1.1920929e-07, -0.5689118, -8.940697e-08, 1, -1.1920929e-07, -3.6032174, 0.13704586, 9.726545)
 bones/705/enabled = true
-bones/705/position = Vector3(-4.20497, -2.9400039, 4.4584117)
-bones/705/rotation = Quaternion(-0.1557058, -0.3988383, 0.0067619095, 0.9036804)
-bones/705/scale = Vector3(0.99999994, 19.637573, 0.99999994)
+bones/705/position = Vector3(-4.214656, -2.9314847, 4.4812527)
+bones/705/rotation = Quaternion(-0.15834543, -0.40031302, 0.010220036, 0.9025363)
+bones/705/scale = Vector3(0.99999994, 19.563896, 0.99999994)
 
-[node name="neck" type="BoneAttachment3D" parent="Stitcher/rig/Skeleton3D"]
-transform = Transform3D(0.78227895, -0.5398722, 0.31076932, 0.61225957, 0.5744289, -0.54329515, 0.1147951, 0.6152798, 0.77990544, -3.5102801, 7.476354, 1.8722359)
+[node name="neck" type="BoneAttachment3D" parent="Stitcher/rig/Skeleton3D" unique_id=649727139]
+transform = Transform3D(0.7849909, -0.5377651, 0.3075676, 0.60896206, 0.5786015, -0.54257286, 0.11381774, 0.61321187, 0.78167546, -3.4985957, 7.496919, 1.8617995)
 bone_name = "neck"
 bone_idx = 125
 
-[node name="Circle" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D/neck"]
+[node name="Circle" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D/neck" unique_id=359854476]
 transform = Transform3D(2.0635395, -2.3281878e-08, -2.9104712e-08, 2.142159e-08, 2.0595229, -0.12868299, 3.0499933e-08, 0.12868297, 2.059523, -0.019871816, 0.30508256, -0.09062017)
 mesh = SubResource("ArrayMesh_hxw8v")
 skeleton = NodePath("")
 
-[node name="master_eye_L" type="BoneAttachment3D" parent="Stitcher/rig/Skeleton3D"]
-transform = Transform3D(-0.84324014, -0.23468462, -0.4835995, -0.49356157, -0.018353442, 0.86951673, -0.21293813, 0.9718977, -0.100355744, -4.307148, 8.9058695, 2.7916114)
+[node name="master_eye_L" type="BoneAttachment3D" parent="Stitcher/rig/Skeleton3D" unique_id=1156260083]
+transform = Transform3D(-0.8422526, -0.23459828, -0.48535898, -0.49535954, -0.018386373, 0.8684928, -0.21267118, 0.97191817, -0.100725144, -4.2951474, 8.9301, 2.7787776)
 bone_name = "master_eye.L"
 bone_idx = 237
 
-[node name="Sphere_001" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D/master_eye_L"]
+[node name="Sphere_001" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D/master_eye_L" unique_id=1538629592]
 transform = Transform3D(-0.99999994, 1.0989605e-07, 9.3130986e-10, 9.313296e-10, 1.7881392e-07, 0.9999999, 1.0989606e-07, 0.9999999, -1.7881392e-07, 0.013777252, 0.041904762, 0.008183448)
 mesh = SubResource("ArrayMesh_mqol3")
 skeleton = NodePath("")
 
-[node name="master_eye_R" type="BoneAttachment3D" parent="Stitcher/rig/Skeleton3D"]
-transform = Transform3D(-0.84324014, -0.23468462, -0.4835995, -0.49356157, -0.018353442, 0.86951673, -0.21293813, 0.9718977, -0.100355744, -4.7609386, 8.640259, 2.6770186)
+[node name="master_eye_R" type="BoneAttachment3D" parent="Stitcher/rig/Skeleton3D" unique_id=2038975748]
+transform = Transform3D(-0.8422526, -0.23459828, -0.48535898, -0.49535954, -0.018386373, 0.8684928, -0.21267118, 0.97191817, -0.100725144, -4.7484064, 8.663522, 2.6643283)
 bone_name = "master_eye.R"
 bone_idx = 286
 
-[node name="Sphere" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D/master_eye_R"]
+[node name="Sphere" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D/master_eye_R" unique_id=1573582236]
 transform = Transform3D(-0.99999994, 1.0989605e-07, 9.3130986e-10, 9.313296e-10, 1.7881392e-07, 0.9999999, 1.0989606e-07, 0.9999999, -1.7881392e-07, -0.023656491, 0.041904524, 0.008184358)
 mesh = SubResource("ArrayMesh_o7u6k")
 skeleton = NodePath("")
 
-[node name="Cube_001" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D"]
+[node name="Cube_001" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D" unique_id=1241856528]
 mesh = SubResource("ArrayMesh_oseq3")
 skin = SubResource("Skin_dh3ma")
 
-[node name="Teeth" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D"]
+[node name="Teeth" type="MeshInstance3D" parent="Stitcher/rig/Skeleton3D" unique_id=318691618]
 mesh = SubResource("ArrayMesh_gjmrg")
 skin = SubResource("Skin_dh3ma")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Stitcher/rig/Skeleton3D/Teeth"]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Stitcher/rig/Skeleton3D/Teeth" unique_id=88842190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6632593, 7.200113, -7.450581e-09)
 stream = ExtResource("8_albta")
 autoplay = true
 script = ExtResource("18_lo35o")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Stitcher"]
-libraries = {
-&"": SubResource("AnimationLibrary_wluiq")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Stitcher" unique_id=1237622902]
+libraries/ = SubResource("AnimationLibrary_wluiq")
 
-[node name="AnimationTree" type="AnimationTree" parent="Stitcher"]
+[node name="AnimationTree" type="AnimationTree" parent="Stitcher" unique_id=3369688]
 tree_root = SubResource("AnimationNodeBlendTree_ce3tv")
 anim_player = NodePath("../AnimationPlayer")
 parameters/StateMachine/conditions/Area3D = false
 
-[node name="Area3D" type="Area3D" parent="Stitcher"]
+[node name="Area3D" type="Area3D" parent="Stitcher" unique_id=575415199]
 transform = Transform3D(0.99415475, 0, -0.10796466, 0, 1, 0, 0.10796466, 0, 0.99415475, -2.1659455, 5.2926884, 86.4332)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Stitcher/Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stitcher/Area3D" unique_id=347153140]
 transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1.0000002, 0, 0, 0)
 shape = SubResource("BoxShape3D_2do6p")
 
-[node name="Map" type="Node3D" parent="."]
+[node name="Map" type="Node3D" parent="." unique_id=1201021622]
 
-[node name="CaveStalagmite2" parent="Map" instance=ExtResource("9_btpqx")]
+[node name="CaveStalagmite2" parent="Map" unique_id=1246660892 instance=ExtResource("9_btpqx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17006922, 2.6363368, 11.775303)
 
-[node name="CaveStalagmite1" parent="Map" instance=ExtResource("10_ix1eo")]
+[node name="CaveStalagmite1" parent="Map" unique_id=1096089530 instance=ExtResource("10_ix1eo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.973799, 2.3558645, 10.694198)
 
-[node name="CaveBoulder" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder" parent="Map" unique_id=1140246633 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.37941247, 0, 0.64695144, 0, 0.75, 0, -0.64695144, 0, 0.37941247, -2.0120454, -0.5170824, 2.976167)
 
-[node name="CaveShortWall3" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall3" parent="Map" unique_id=983390737 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.97583413, -0.2183306, 0.008907819, 0.2183215, 0.97587484, 0.0019929293, -0.009128034, 0, 0.9999583, -2.9602094, -0.32393372, 8.901461)
 
-[node name="Fence" parent="Map" instance=ExtResource("12_lo35o")]
+[node name="Fence" parent="Map" unique_id=1454875176 instance=ExtResource("12_lo35o")]
 transform = Transform3D(0.20373385, 0.08154474, 0.9756244, -0.09391093, 0.99355775, -0.0634328, -0.97451186, -0.07869838, 0.2100793, -2.743777, -0.13229628, 24.265951)
 
-[node name="Fence2" parent="Map" instance=ExtResource("12_lo35o")]
+[node name="Fence2" parent="Map" unique_id=1726540820 instance=ExtResource("12_lo35o")]
 transform = Transform3D(-0.40496847, -0.3131264, 0.8590417, 0.88373685, 0.10695962, 0.45559746, -0.23454238, 0.9436694, 0.23340596, -0.86539817, -0.95325106, 25.224766)
 
-[node name="WallLampBody" parent="Map" node_paths=PackedStringArray("_Switch") instance=ExtResource("13_0w6an")]
-transform = Transform3D(0.27565804, -0.11793712, 0.010172983, 0.11837506, 0.2746383, -0.023689665, 1.0148768e-09, 0.025781577, 0.29889017, -5.220208, 2.7139149, 27.554386)
-_Switch = NodePath("../Switch")
+[node name="WallLampBody" parent="Map" unique_id=1684371910 node_paths=PackedStringArray("_switch") instance=ExtResource("13_0w6an")]
+transform = Transform3D(0.27565804, -0.11793716, 0.010172984, 0.11837508, 0.27463827, -0.02368966, 3.3527614e-09, 0.025781577, 0.29889017, -5.220208, 2.7139149, 27.554386)
+_switch = NodePath("../Switch")
 
-[node name="Switch" parent="Map" instance=ExtResource("14_18l0e")]
+[node name="Switch" parent="Map" unique_id=1715942724 instance=ExtResource("14_18l0e")]
 transform = Transform3D(-0.87411606, 0.28862402, 0.39066267, 0.33779573, 0.93917817, 0.061954476, -0.34902024, 0.18611954, -0.91844666, -1.3540949, -0.2860582, 27.071604)
 
-[node name="Node3D" type="Node3D" parent="Map/Switch"]
+[node name="Node3D" type="Node3D" parent="Map/Switch" unique_id=681223218]
 transform = Transform3D(1, -1.5386695e-07, 1.4901161e-08, 6.720387e-10, 1, -3.66417e-09, 0, -3.3294807e-09, 0.9999996, 1.3997035, 2.2697363, 0.25672722)
 
-[node name="Node3D2" type="Node3D" parent="Map/Switch"]
+[node name="Node3D2" type="Node3D" parent="Map/Switch" unique_id=45009207]
 transform = Transform3D(1, -1.5298954e-07, 2.9802322e-08, 6.720387e-10, 1, -7.3894597e-09, 0, -8.113334e-09, 0.99999946, -0.0075569153, 0.23690772, -0.001373291)
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Map"]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Map" unique_id=126236418]
 transform = Transform3D(-0.9237696, 0.34343022, -0.16942683, 0.33779573, 0.9391782, 0.061954476, 0.18039902, 5.032073e-09, -0.9835935, -0.88184345, 0.25811255, 25.688236)
 stream = ExtResource("17_084ux")
 unit_size = 57.55
@@ -12819,116 +12816,116 @@ autoplay = true
 panning_strength = 0.0
 script = ExtResource("18_lo35o")
 
-[node name="CaveHallway3Way" parent="Map" instance=ExtResource("17_lo35o")]
+[node name="CaveHallway3Way" parent="Map" unique_id=446659460 instance=ExtResource("17_lo35o")]
 transform = Transform3D(0.017487306, 0, 0.9998471, 0, 1, 0, -0.9998471, 0, 0.017487306, -3.4068756, 0.6154013, 26.24288)
 
-[node name="CavePlatform" parent="Map" instance=ExtResource("18_0w6an")]
+[node name="CavePlatform" parent="Map" unique_id=889026973 instance=ExtResource("18_0w6an")]
 transform = Transform3D(0.08914954, 0.88527393, -0.4564455, -0.9930489, 0.04364179, -0.109311864, -0.076850854, 0.46301782, 0.8830111, -1.2719789, -1.5883484, 20.361229)
 
-[node name="CaveHallway2" parent="Map" instance=ExtResource("4_fcl41")]
+[node name="CaveHallway2" parent="Map" unique_id=1907619877 instance=ExtResource("4_fcl41")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -18.412996, 0.64065623, 26.051912)
 
-[node name="CaveTIntersection" parent="Map" instance=ExtResource("20_qxojr")]
+[node name="CaveTIntersection" parent="Map" unique_id=1522859952 instance=ExtResource("20_qxojr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.526287, 0.6527691, 26.216204)
 
-[node name="CaveHallwayBend2" parent="Map" instance=ExtResource("21_q8h8q")]
+[node name="CaveHallwayBend2" parent="Map" unique_id=2009937872 instance=ExtResource("21_q8h8q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4501162, 0.6003041, 42.229816)
 
-[node name="CaveRoom2" parent="Map" instance=ExtResource("22_q8h8q")]
+[node name="CaveRoom2" parent="Map" unique_id=1558159929 instance=ExtResource("22_q8h8q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.290258, 0.83116055, 42.19615)
 
-[node name="CaveHallway3" parent="Map" instance=ExtResource("3_vcrik")]
+[node name="CaveHallway3" parent="Map" unique_id=1734370383 instance=ExtResource("3_vcrik")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.500538, 0.7072234, 12.608382)
 
-[node name="CaveHallway3" parent="Map/CaveHallway3" instance=ExtResource("3_vcrik")]
+[node name="CaveHallway3" parent="Map/CaveHallway3" unique_id=1032223750 instance=ExtResource("3_vcrik")]
 transform = Transform3D(-0.1277571, 0, 0.9918055, 0, 1, 0, -0.9918055, 0, -0.1277571, -13.538399, 0.045847893, 14.26867)
 
-[node name="CaveHallway4" parent="Map" instance=ExtResource("3_vcrik")]
+[node name="CaveHallway4" parent="Map" unique_id=1011082202 instance=ExtResource("3_vcrik")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.500538, 0.7072234, 1.1447315)
 
-[node name="CaveHallway6" parent="Map" instance=ExtResource("3_vcrik")]
+[node name="CaveHallway6" parent="Map" unique_id=1510172651 instance=ExtResource("3_vcrik")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.500538, 0.7072234, -21.631691)
 
-[node name="CaveHallway5" parent="Map" instance=ExtResource("4_fcl41")]
+[node name="CaveHallway5" parent="Map" unique_id=700551524 instance=ExtResource("4_fcl41")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.519264, 0.42473817, -9.844131)
 
-[node name="Node3D" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D" parent="Map" unique_id=1527133000 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.026368855, 0, 0.99965227, 0, 1, 0, -0.99965227, 0, 0.026368855, -7.4442406, -0.44225216, 27.627447)
 
-[node name="Node3D9" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D9" parent="Map" unique_id=1303160011 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.016352993, 0, 0.99986637, 0, 1, 0, -0.99986637, 0, 0.016352993, -9.659771, -0.44225216, 27.627447)
 
-[node name="Node3D10" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D10" parent="Map" unique_id=1680487258 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.0019198433, 0, 0.9999982, 0, 1, 0, -0.9999982, 0, 0.0019198433, -11.884356, -0.44225216, 27.600363)
 
-[node name="Decal" type="Decal" parent="Map/Node3D10"]
+[node name="Decal" type="Decal" parent="Map/Node3D10" unique_id=866090557]
 transform = Transform3D(0.00077476137, 0.9999982, 0.0017565526, -0.9149457, -4.004687e-08, 0.4035773, 0.40357652, -0.0019198257, 0.9149442, -0.00061035156, -0.14295816, -0.31947994)
 layers = 2
 size = Vector3(3, 3, 3)
 texture_albedo = ExtResource("24_tvsol")
 cull_mask = 1048574
 
-[node name="Decal2" type="Decal" parent="Map/Node3D10"]
+[node name="Decal2" type="Decal" parent="Map/Node3D10" unique_id=1323833699]
 transform = Transform3D(-0.0007194784, 0.9999982, 0.0017799479, -0.9271318, -4.0512532e-08, -0.37473625, -0.3747355, -0.0019198601, 0.9271302, 0.0072612762, 1.868598, 3.7799168)
 layers = 2
 size = Vector3(3, 3, 3)
 texture_albedo = ExtResource("24_tvsol")
 cull_mask = 1048574
 
-[node name="Decal3" type="Decal" parent="Map/Node3D10"]
+[node name="Decal3" type="Decal" parent="Map/Node3D10" unique_id=2042063670]
 transform = Transform3D(0.0016963189, 0.9999982, 0.00089897425, -0.46825388, -2.1187589e-08, 0.8835944, 0.8835927, -0.0019198047, 0.46825314, 0.0065231323, -0.5091361, 3.3959894)
 layers = 2
 size = Vector3(3, 3, 3)
 texture_albedo = ExtResource("24_tvsol")
 cull_mask = 1048574
 
-[node name="Decal4" type="Decal" parent="Map/Node3D10"]
+[node name="Decal4" type="Decal" parent="Map/Node3D10" unique_id=33056695]
 transform = Transform3D(0.0015002282, 0.9999982, 0.0011979089, -0.6239617, -2.7910573e-08, 0.78145546, 0.78145397, -0.0019198094, 0.6239607, -0.0043640137, 1.9153063, -2.2752552)
 layers = 2
 size = Vector3(3, 3, 3)
 texture_albedo = ExtResource("24_tvsol")
 cull_mask = 1048574
 
-[node name="Node3D11" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D11" parent="Map" unique_id=1142208697 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(-0.008098248, 0, 0.9999673, 0, 1, 0, -0.9999673, 0, -0.008098248, -14.099224, -0.44225216, 27.654531)
 
-[node name="Node3D12" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D12" parent="Map" unique_id=981456320 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(-0.9962038, 0, 0.08705139, 0, 1, 0, -0.08705139, 0, -0.9962038, -15.2487545, -0.44225216, 28.722656)
 
-[node name="Node3D2" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D2" parent="Map" unique_id=325814376 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.85544574, 0, 0.5178927, 0, 1, 0, -0.5178927, 0, 0.85544574, -5.713699, -0.44225216, 28.412327)
 
-[node name="Decal" type="Decal" parent="Map/Node3D2"]
+[node name="Decal" type="Decal" parent="Map/Node3D2" unique_id=900044118]
 transform = Transform3D(0, 1, -4.371139e-08, 4.371139e-08, -4.3711385e-08, -1, -1, 0, -4.371139e-08, 6.695263e-08, 1.3760805, -0.118017815)
 layers = 2
 texture_albedo = ExtResource("24_8g72l")
 cull_mask = 1048574
 
-[node name="Node3D3" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D3" parent="Map" unique_id=849202660 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.99958444, 0, -0.0288288, 0, 1, 0, 0.0288288, 0, 0.99958444, -5.0448937, -0.44225216, 30.42802)
 
-[node name="Node3D4" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D4" parent="Map" unique_id=2054203256 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.99970835, 0, 0.024153061, 0, 1, 0, -0.024153061, 0, 0.99970835, -5.0448937, -0.44225216, 32.674725)
 
-[node name="Node3D5" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D5" parent="Map" unique_id=1655802398 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.99818766, 0, -0.06017743, 0, 1, 0, 0.06017743, 0, 0.99818766, -5.0557947, -0.44225216, 34.80008)
 
-[node name="Node3D6" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D6" parent="Map" unique_id=2097707400 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.9998171, 0, -0.019127596, 0, 1, 0, 0.019127596, 0, 0.9998171, -5.033993, -0.44225216, 37.046677)
 
-[node name="Node3D7" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D7" parent="Map" unique_id=264883638 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.9989217, 0, -0.046426468, 0, 1, 0, 0.046426468, 0, 0.9989217, -5.059193, -0.43617034, 39.174927)
 
-[node name="Node3D8" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="Node3D8" parent="Map" unique_id=990701962 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.9998171, 0, -0.019127596, 0, 1, 0, 0.019127596, 0, 0.9998171, -5.037391, -0.43617034, 41.421524)
 
-[node name="room2door" parent="Map" instance=ExtResource("23_2ixhs")]
+[node name="room2door" parent="Map" unique_id=2089151149 instance=ExtResource("23_2ixhs")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -66.161194, 1.3339252, 34.217785)
 
-[node name="room2doorL" parent="Map" instance=ExtResource("24_muubk")]
+[node name="room2doorL" parent="Map" unique_id=2064644702 instance=ExtResource("24_muubk")]
 transform = Transform3D(-0.0024261624, 0, -0.999997, 0, 1, 0, 0.999997, 0, -0.0024261624, -34.880623, 1.1157193, 42.86718)
 
-[node name="Decal" type="Decal" parent="Map/room2doorL"]
+[node name="Decal" type="Decal" parent="Map/room2doorL" unique_id=583901808]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57019424, -2.3666658, -2.923872)
 layers = 2
 size = Vector3(4, 4, 4)
@@ -12936,346 +12933,354 @@ texture_albedo = ExtResource("27_3kn1r")
 texture_orm = ExtResource("29_5nykb")
 cull_mask = 1048574
 
-[node name="CaveBoulder2" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder2" parent="Map" unique_id=727522209 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.31862727, -0.19917972, 0.64907944, 0.08777056, 0.72306806, 0.17879848, -0.67325556, 0, 0.3304951, -33.93924, -1.1735626, 30.7636)
 
-[node name="CaveBoulder3" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder3" parent="Map" unique_id=1688399918 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.15262796, 0.25010833, 0.6903988, -0.05398845, 0.70706844, -0.24421187, -0.73231816, 0, 0.16189517, -35.85913, -1.1068263, 31.172031)
 
-[node name="CaveBoulder8" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder8" parent="Map" unique_id=1887930163 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.15262796, 0.25010833, 0.6903988, -0.05398845, 0.70706844, -0.24421187, -0.73231816, 0, 0.16189517, -35.85913, -0.15882611, 31.849327)
 
-[node name="CaveBoulder9" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder9" parent="Map" unique_id=709377306 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.15262796, 0.25010833, 0.6903988, -0.05398845, 0.70706844, -0.24421187, -0.73231816, 0, 0.16189517, -34.556446, -0.40548086, 31.849327)
 
-[node name="CaveBoulder10" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder10" parent="Map" unique_id=1082471410 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.15262796, 0.25010833, 0.6903988, -0.05398845, 0.70706844, -0.24421187, -0.73231816, 0, 0.16189517, -34.556446, -0.40548086, 33.22003)
 
-[node name="CaveBoulder11" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder11" parent="Map" unique_id=35018937 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.15262796, 0.25010833, 0.6903988, -0.05398845, 0.70706844, -0.24421187, -0.73231816, 0, 0.16189517, -34.556446, -0.40548086, 33.22003)
 
-[node name="CaveBoulder4" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder4" parent="Map" unique_id=945965634 instance=ExtResource("11_084ux")]
 transform = Transform3D(-0.13819471, -0.25006002, -0.69344956, -0.05398845, 0.7070684, -0.24421187, 0.73517853, 0.004919291, -0.14828466, -32.392803, -0.82426775, 31.172031)
 
-[node name="CaveBoulder5" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder5" parent="Map" unique_id=418668175 instance=ExtResource("11_084ux")]
 transform = Transform3D(-0.24332803, -0.14232305, 0.6950077, 0.08777057, 0.72306806, 0.17879848, -0.7039801, 0.13934386, -0.21793462, -34.111897, -1.1735628, 33.88226)
 
-[node name="CaveBoulder6" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder6" parent="Map" unique_id=854961105 instance=ExtResource("11_084ux")]
 transform = Transform3D(0.64532375, -0.37936595, 0.046246264, -0.3587588, -0.6326131, -0.18328345, 0.13171668, 0.13558117, -0.7257883, -35.76741, -0.7964965, 33.042957)
 
-[node name="CaveBoulder7" parent="Map" instance=ExtResource("11_084ux")]
+[node name="CaveBoulder7" parent="Map" unique_id=211489612 instance=ExtResource("11_084ux")]
 transform = Transform3D(-0.13819471, -0.25006002, -0.69344956, -0.05398845, 0.7070684, -0.24421187, 0.73517853, 0.004919291, -0.14828466, -32.886276, -0.82426775, 34.09278)
 
-[node name="CaveShortWall4" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall4" parent="Map" unique_id=2104214808 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.03959117, 0, 0.99921596, 0.2909081, 0.95668155, -0.011526429, -0.9559315, 0.29113635, 0.037876144, -35.799255, -0.92928004, 32.45981)
 
-[node name="CaveShortWall5" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall5" parent="Map" unique_id=1721107412 instance=ExtResource("7_yyory")]
 transform = Transform3D(-0.29587337, -0.76198715, -0.5760505, -0.07665976, 0.620047, -0.78081036, 0.9521461, -0.1868612, -0.24186921, -33.149796, -1.0615131, 31.79536)
 
-[node name="CaveShortWall6" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall6" parent="Map" unique_id=778596552 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.06390345, 0.99605185, 0.061619036, -0.014316008, 0.062653854, -0.9979327, -0.99785334, 0.06288937, 0.018263372, -37.24615, 0.7748003, 22.931944)
 
-[node name="CaveWallTall7" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall7" parent="Map" unique_id=996521080 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.013229179, 0, 0.9999125, -0.06905398, 0.99761254, 0.00091360736, -0.9975253, -0.06906002, 0.013197595, -34.18377, -1.0261103, 32.749058)
 
-[node name="CaveWallTall8" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall8" parent="Map" unique_id=1081049905 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.013229179, 0, 0.9999125, -0.06905398, 0.99761254, 0.00091360736, -0.9975253, -0.06906002, 0.013197595, -43.057495, -1.02611, 23.878841)
 
-[node name="CaveWallTall9" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall9" parent="Map" unique_id=291416270 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.023902409, 0.007914183, -0.999683, -0.07424164, 0.9972216, 0.0061195786, 0.99695385, 0.07407183, 0.024423562, -52.114616, -0.21895874, 29.76749)
 
-[node name="CaveWallTall10" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall10" parent="Map" unique_id=107613309 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.12628411, -0.008049382, 0.9919614, 0.3878007, -0.9199895, -0.056835283, 0.9130515, 0.39186078, -0.11305848, -52.122803, 1.880274, 29.641573)
 
-[node name="CaveWallTall13" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall13" parent="Map" unique_id=963653009 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.11713902, 0.06838659, -0.9907582, -0.48609284, 0.8739026, 0.0028490836, 0.86602086, 0.48126698, 0.13561025, -49.497643, 1.880274, 24.699638)
 
-[node name="CaveWallTall14" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall14" parent="Map" unique_id=1049348938 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.117139034, 0.0683866, -0.9907582, -0.54474664, -0.82972646, -0.12167771, -0.83037925, 0.55396545, -0.05993998, -49.497643, -0.4893744, 24.083195)
 
-[node name="CaveWallTall15" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall15" parent="Map" unique_id=40637879 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.996817, 0.07240364, 0.03337527, -0.029126512, -0.05896481, 0.99783516, 0.07421479, -0.9956312, -0.056668196, -46.277622, -0.4893744, 30.77463)
 
-[node name="CaveWallTall16" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall16" parent="Map" unique_id=1191285122 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.99681693, 0.07240364, 0.033375256, 0.057226837, -0.9412683, 0.33277568, 0.055509247, -0.32980642, -0.9424151, -46.277622, 3.6785355, 29.646423)
 
-[node name="CaveStalagmitePillarTHICK" parent="Map" instance=ExtResource("28_rvm0p")]
+[node name="CaveStalagmitePillarTHICK" parent="Map" unique_id=366407533 instance=ExtResource("28_rvm0p")]
 transform = Transform3D(0.9609629, 0.27667737, 0, -0.27667737, 0.9609629, 0, 0, 0, 1, -33.305878, 0.97464573, 33.164356)
 
-[node name="CaveStalagmitePillarTHICK2" parent="Map" instance=ExtResource("28_rvm0p")]
+[node name="CaveStalagmitePillarTHICK2" parent="Map" unique_id=954917250 instance=ExtResource("28_rvm0p")]
 transform = Transform3D(0.9986586, 0.051778167, 0, -0.051778167, 0.9986586, 0, 0, 0, 1, -42.09811, 0.6906854, 28.791225)
 
-[node name="ConcreteWall" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall" parent="Map" unique_id=984547006 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.3121, -0.42903924, 36.76384)
 
-[node name="ConcreteWall2" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall2" parent="Map" unique_id=1119164975 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 36.76384)
 
-[node name="ConcreteWall3" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall3" parent="Map" unique_id=1104574482 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.9988019, 0, 0.048936933, 0, 1, 0, -0.048936933, 0, 0.9988019, -31.3121, -0.42903924, 38.896255)
 
-[node name="ConcreteWall4" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall4" parent="Map" unique_id=1431879964 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 38.896255)
 
-[node name="ConcreteWall5" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall5" parent="Map" unique_id=2102251629 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.3121, -0.42903924, 41.070644)
 
-[node name="ConcreteWall6" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall6" parent="Map" unique_id=1635222724 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 41.070644)
 
-[node name="ConcreteWall7" type="Node3D" parent="Map"]
+[node name="ConcreteWall7" type="Node3D" parent="Map" unique_id=1100904961]
 transform = Transform3D(0.9990398, 0.002460112, 0.043742064, 0, 0.9984222, -0.056152597, -0.04381119, 0.05609868, 0.9974635, -31.31052, 1.412299, 43.34064)
 
-[node name="ConcreteWall" type="Node3D" parent="Map/ConcreteWall7"]
+[node name="ConcreteWall" type="Node3D" parent="Map/ConcreteWall7" unique_id=390660427]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
-[node name="Cube_143" type="MeshInstance3D" parent="Map/ConcreteWall7/ConcreteWall"]
+[node name="Cube_143" type="MeshInstance3D" parent="Map/ConcreteWall7/ConcreteWall" unique_id=1629090411]
 transform = Transform3D(0.45000002, 0, 0, 0, 2.4558349, 0, 0, 0, 0.45000002, 0, 0, 0)
 mesh = SubResource("ArrayMesh_l8oar")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Map/ConcreteWall7/ConcreteWall/Cube_143"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Map/ConcreteWall7/ConcreteWall/Cube_143" unique_id=1368994798]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Map/ConcreteWall7/ConcreteWall/Cube_143/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Map/ConcreteWall7/ConcreteWall/Cube_143/StaticBody3D" unique_id=1873051329]
 shape = SubResource("ConcavePolygonShape3D_5c5bk")
 
-[node name="ConcreteWall8" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall8" parent="Map" unique_id=1985197878 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 43.304638)
 
-[node name="ConcreteWall9" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall9" parent="Map" unique_id=1345910450 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.99944615, 0, -0.033277284, 0, 1, 0, 0.033277284, 0, 0.99944615, -31.3121, -0.42903924, 45.5328)
 
-[node name="ConcreteWall10" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall10" parent="Map" unique_id=821838610 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 45.5328)
 
-[node name="ConcreteWall11" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall11" parent="Map" unique_id=1156555361 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.3121, -0.42903924, 47.729828)
 
-[node name="ConcreteWall12" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall12" parent="Map" unique_id=343340860 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 47.729828)
 
-[node name="ConcreteWall13" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall13" parent="Map" unique_id=170623649 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.3121, -0.42903924, 49.976433)
 
-[node name="ConcreteWall14" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall14" parent="Map" unique_id=1065904947 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -31.804756, 1.7431884, 49.976433)
 
-[node name="ConcreteWall15" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall15" parent="Map" unique_id=1346731372 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 36.76424)
 
-[node name="ConcreteWall16" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall16" parent="Map" unique_id=1992522949 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 38.896656)
 
-[node name="ConcreteWall17" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall17" parent="Map" unique_id=682655817 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 41.071045)
 
-[node name="ConcreteWall18" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall18" parent="Map" unique_id=1191040646 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 43.30504)
 
-[node name="ConcreteWall19" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall19" parent="Map" unique_id=1345585528 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 45.5332)
 
-[node name="ConcreteWall20" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall20" parent="Map" unique_id=360615205 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 47.73023)
 
-[node name="ConcreteWall21" parent="Map" instance=ExtResource("23_ra3tu")]
+[node name="ConcreteWall21" parent="Map" unique_id=1940597030 instance=ExtResource("23_ra3tu")]
 transform = Transform3D(0.72268975, -0.6911726, 0, 0.6911726, 0.72268975, 0, 0, 0, 1, -33.508236, 4.557108, 49.976833)
 
-[node name="Crate" parent="Map" instance=ExtResource("29_w05sh")]
+[node name="Crate" parent="Map" unique_id=2042004373 instance=ExtResource("29_w05sh")]
 transform = Transform3D(0.9280639, 0, 0.37242094, 0, 1, 0, -0.37242094, 0, 0.9280639, -37.983665, -1.004593, 39.221634)
 
-[node name="Crate2" parent="Map" instance=ExtResource("29_w05sh")]
+[node name="Crate2" parent="Map" unique_id=1060587653 instance=ExtResource("29_w05sh")]
 transform = Transform3D(0.99506426, 0, -0.09923292, 0, 1, 0, 0.09923292, 0, 0.99506426, -36.001324, -0.96480525, 38.963097)
 
-[node name="Crate3" parent="Map" instance=ExtResource("29_w05sh")]
+[node name="Crate3" parent="Map" unique_id=585632639 instance=ExtResource("29_w05sh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.825966, -0.20590079, 38.909733)
 
-[node name="WallLampBody2" parent="Map" instance=ExtResource("13_0w6an")]
+[node name="WallLampBody2" parent="Map" unique_id=2103031462 node_paths=PackedStringArray("_switch") instance=ExtResource("13_0w6an")]
 transform = Transform3D(0.22787677, 0, -0.1951209, 0, 0.29999998, 0, 0.1951209, 0, 0.22787677, -33.678104, 4.174355, 39.986614)
+_switch = NodePath("../Switch")
 
-[node name="WallLampBody3" parent="Map" instance=ExtResource("13_0w6an")]
+[node name="WallLampBody3" parent="Map" unique_id=426292137 node_paths=PackedStringArray("_switch") instance=ExtResource("13_0w6an")]
 transform = Transform3D(0.22787677, 0, -0.1951209, 0, 0.29999998, 0, 0.1951209, 0, 0.22787677, -33.678104, 4.174355, 46.627632)
+_switch = NodePath("../Switch")
 
-[node name="Pinon" parent="Map" instance=ExtResource("30_8g72l")]
+[node name="Pinon" parent="Map" unique_id=912220213 instance=ExtResource("30_8g72l")]
 transform = Transform3D(-0.2577905, 0.9662008, 0, 0.2633857, 0.07027352, -0.9621276, -0.9296085, -0.24802737, -0.27259934, -42.007885, 1.2492374, 39.256374)
 
-[node name="CaveCrawlspacetransition2" parent="Map" instance=ExtResource("30_ucf84")]
+[node name="CaveCrawlspacetransition2" parent="Map" unique_id=1657751036 instance=ExtResource("30_ucf84")]
 transform = Transform3D(0.118196025, 0, 0.9929903, 0, 1, 0, -0.9929903, 0, 0.118196025, -54.389828, 0.7627475, 41.571423)
 
-[node name="CaveCrawlspacetransition3" parent="Map" instance=ExtResource("30_ucf84")]
+[node name="CaveCrawlspacetransition3" parent="Map" unique_id=492609951 instance=ExtResource("30_ucf84")]
 transform = Transform3D(-0.0922316, 0, -0.99573755, 0, 1, 0, 0.99573755, 0, -0.0922316, -45.931007, 0.7214873, 43.16894)
 
-[node name="CaveCrawlspaceTunnel" parent="Map" instance=ExtResource("31_3kn1r")]
+[node name="CaveCrawlspaceTunnel" parent="Map" unique_id=1470040199 instance=ExtResource("31_3kn1r")]
 transform = Transform3D(0.20995986, 0, 0.97771, 0, 1, 0, -0.97771, 0, 0.20995986, -50.21768, -0.25262642, 42.542446)
 
-[node name="CaveStalagmite3" parent="Map" instance=ExtResource("10_ix1eo")]
+[node name="CaveStalagmite3" parent="Map" unique_id=831914481 instance=ExtResource("10_ix1eo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.541466, 3.1289523, 27.022738)
 
-[node name="CaveStalagmite4" parent="Map" instance=ExtResource("9_btpqx")]
+[node name="CaveStalagmite4" parent="Map" unique_id=1908815531 instance=ExtResource("9_btpqx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.291527, 2.2760432, 29.70559)
 
-[node name="CaveStalagmite5" parent="Map" instance=ExtResource("35_5nykb")]
+[node name="CaveStalagmite5" parent="Map" unique_id=2039667284 instance=ExtResource("35_5nykb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.411625, 2.5672162, 24.318874)
 
-[node name="CaveWallTall11" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall11" parent="Map" unique_id=598874124 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.24320872, 0, 0.969974, 0.13454163, 0.99033356, -0.033734612, -0.96059775, 0.13870643, 0.24085777, -29.016573, 0.095303655, 28.61969)
 
-[node name="CaveWallTall17" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall17" parent="Map" unique_id=1816840510 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.79989773, 0.59952146, 0.027161015, 0.060215533, -0.03514692, -0.9975664, -0.5971077, 0.7995867, -0.06421441, -21.974901, 0.5456512, 30.620768)
 
-[node name="CaveWallTall19" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall19" parent="Map" unique_id=1098626987 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.08485213, 0.99594283, -0.029967824, 0.060215525, -0.03514691, -0.99756634, -0.99457216, 0.08284113, -0.062953465, -22.889856, 0.5456512, 28.829271)
 
-[node name="CaveWallTall20" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall20" parent="Map" unique_id=623332679 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.20049636, -0.6067858, -0.7691635, -0.94989127, 0.07177448, -0.3042285, 0.23980781, 0.79161847, -0.5619899, -22.889856, 2.9565194, 25.283804)
 
-[node name="CaveWallTall21" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall21" parent="Map" unique_id=547323775 instance=ExtResource("6_ws6la")]
 transform = Transform3D(-0.04129222, 0.9359381, 0.34973577, -0.9498914, 0.071774475, -0.3042285, -0.3098411, -0.3447731, 0.8860757, -19.742956, 3.8578193, 25.283804)
 
-[node name="CaveWallTall18" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall18" parent="Map" unique_id=78507219 instance=ExtResource("6_ws6la")]
 transform = Transform3D(-0.97873724, 0.11325119, 0.17101943, -0.09508809, 0.488248, -0.86750925, -0.1817463, -0.86532545, -0.46709758, -21.247911, 0.39778918, 33.849392)
 
-[node name="CaveWallTall12" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall12" parent="Map" unique_id=878444905 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.9505375, 0, -0.31061006, 0, 1, 0, 0.31061006, 0, 0.9505375, -32.55978, 0.095303655, 30.553085)
 
-[node name="CaveStalagmitePillarSmall2" parent="Map" instance=ExtResource("5_cmsra")]
+[node name="CaveStalagmitePillarSmall2" parent="Map" unique_id=2038043017 instance=ExtResource("5_cmsra")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.22278, 0.8324838, 28.147505)
 
-[node name="CaveStalagmitePillarSmall3" parent="Map" instance=ExtResource("5_cmsra")]
+[node name="CaveStalagmitePillarSmall3" parent="Map" unique_id=1048442426 instance=ExtResource("5_cmsra")]
 transform = Transform3D(0.20076646, -0.05409618, 0.9781444, -0.010876625, -0.99853575, -0.05299147, 0.97957873, 0, -0.20106086, -29.533567, 0.51785684, 24.611336)
 
-[node name="CaveStalagmitePillarSmall4" parent="Map" instance=ExtResource("5_cmsra")]
+[node name="CaveStalagmitePillarSmall4" parent="Map" unique_id=1459292701 instance=ExtResource("5_cmsra")]
 transform = Transform3D(0.20076646, -0.05409618, 0.9781444, -0.010876625, -0.99853575, -0.05299147, 0.97957873, 0, -0.20106086, -19.760118, 1.2561483, 24.243425)
 
-[node name="CaveStalagmitePillarSmall5" parent="Map" instance=ExtResource("5_cmsra")]
+[node name="CaveStalagmitePillarSmall5" parent="Map" unique_id=1887274565 instance=ExtResource("5_cmsra")]
 transform = Transform3D(0.20076646, -0.05409618, 0.9781444, 0.069890864, 0.99672097, 0.04077829, -0.9771428, 0.060176436, 0.20388892, -17.660152, 0.6841172, 29.890804)
 
-[node name="CaveStalagmitePillarTHICK3" parent="Map" instance=ExtResource("28_rvm0p")]
+[node name="CaveStalagmitePillarTHICK3" parent="Map" unique_id=986996115 instance=ExtResource("28_rvm0p")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.416452, 0.47895837, 23.696533)
 
-[node name="CaveShortWall7" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall7" parent="Map" unique_id=1982763818 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.07517315, -0.98890966, 0.12808836, 0.19138752, 0.14037222, 0.971425, -0.9786316, -0.04851059, 0.19981715, -44.512238, -0.57973135, 28.76962)
 
-[node name="CavePlatform2" parent="Map" instance=ExtResource("18_0w6an")]
+[node name="CavePlatform2" parent="Map" unique_id=1405819020 instance=ExtResource("18_0w6an")]
 transform = Transform3D(-0.14333719, 0, 0.98967385, 0, 1, 0, -0.98967385, 0, -0.14333719, -22.543802, 0.011070013, 23.792234)
 
-[node name="CaveStalagmite6" parent="Map" instance=ExtResource("10_ix1eo")]
+[node name="CaveStalagmite6" parent="Map" unique_id=1689491058 instance=ExtResource("10_ix1eo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.899593, 2.6479776, 25.812353)
 
-[node name="CaveStalagmite7" parent="Map" instance=ExtResource("9_btpqx")]
+[node name="CaveStalagmite7" parent="Map" unique_id=640123693 instance=ExtResource("9_btpqx")]
 transform = Transform3D(0.48720443, 0, 0.8732879, 0, 1, 0, -0.8732879, 0, 0.48720443, -44.937065, 2.6623087, 27.426329)
 
-[node name="CaveStalagmite8" parent="Map" instance=ExtResource("35_5nykb")]
+[node name="CaveStalagmite8" parent="Map" unique_id=397624554 instance=ExtResource("35_5nykb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.74208, 2.9588988, 26.539597)
 
-[node name="CaveStalagmite9" parent="Map" instance=ExtResource("9_btpqx")]
+[node name="CaveStalagmite9" parent="Map" unique_id=34728536 instance=ExtResource("9_btpqx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.248474, 2.6019866, 28.281126)
 
-[node name="CaveStalagmite10" parent="Map" instance=ExtResource("10_ix1eo")]
+[node name="CaveStalagmite10" parent="Map" unique_id=191125008 instance=ExtResource("10_ix1eo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.574635, 1.7739896, 28.545397)
 
-[node name="CaveShortWall11" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall11" parent="Map" unique_id=2082684240 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.7677136, -0.09387179, 0.6338802, -0.6246918, 0.110720426, 0.7729819, -0.14274473, -0.9894087, 0.026360653, -2.2203164, 2.214684, 2.207284)
 
-[node name="CaveWallTall22" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall22" parent="Map" unique_id=638293467 instance=ExtResource("6_ws6la")]
 transform = Transform3D(-0.060699955, 0.0024737706, 0.998153, -0.08418865, 0.99642086, -0.007589181, -0.9945992, -0.084493816, -0.06027443, -15.809173, 0.21176589, 23.55157)
 
-[node name="CaveStalagmitePillarTHICK4" parent="Map" instance=ExtResource("28_rvm0p")]
+[node name="CaveStalagmitePillarTHICK4" parent="Map" unique_id=785972347 instance=ExtResource("28_rvm0p")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8904772, 0.6691003, 31.297035)
 
-[node name="CaveStalagmitePillarSmall6" parent="Map" instance=ExtResource("5_cmsra")]
+[node name="CaveStalagmitePillarSmall6" parent="Map" unique_id=56750307 instance=ExtResource("5_cmsra")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1258223, 0.57818735, 42.441456)
 
-[node name="CaveStalagmitePillarBig" parent="Map" instance=ExtResource("37_lodhk")]
+[node name="CaveStalagmitePillarBig" parent="Map" unique_id=1729896082 instance=ExtResource("37_lodhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41310024, 0.8467242, 39.92883)
 
-[node name="CavePlatform3" parent="Map" instance=ExtResource("18_0w6an")]
+[node name="CavePlatform3" parent="Map" unique_id=747752477 instance=ExtResource("18_0w6an")]
 transform = Transform3D(-0.090667345, 0, 0.99588126, -0.20261581, -0.97908455, -0.018446615, 0.97505194, -0.20345376, 0.088771, -0.23552132, 0.97589207, 44.240173)
 
-[node name="CavePlatform4" parent="Map" instance=ExtResource("18_0w6an")]
+[node name="CavePlatform4" parent="Map" unique_id=1453163636 instance=ExtResource("18_0w6an")]
 transform = Transform3D(0.4397981, -0.8980967, 0, 0.8980967, 0.4397981, 0, 0, 0, 1, -3.4659693, 2.6437194, 32.15342)
 
-[node name="CaveShortWall12" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall12" parent="Map" unique_id=1120074013 instance=ExtResource("7_yyory")]
 transform = Transform3D(-0.46284688, 0.8864377, -0.0010310076, -0.25689736, -0.13302396, 0.9572401, 0.84839666, 0.4433202, 0.2892931, -9.260274, 0.35562342, 23.407234)
 
-[node name="CaveShortWall13" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall13" parent="Map" unique_id=1406640135 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.6169221, -0.6614472, 0.4264914, 0.3151861, -0.28890738, -0.9039857, 0.7211554, 0.6921128, 0.030245489, -13.081304, 1.0992225, 23.505947)
 
-[node name="planks" type="Node3D" parent="Map"]
+[node name="planks" type="Node3D" parent="Map" unique_id=503906830]
 
-[node name="Plank1" parent="Map/planks" instance=ExtResource("38_2do6p")]
+[node name="Plank1" parent="Map/planks" unique_id=679772920 instance=ExtResource("38_2do6p")]
 transform = Transform3D(1, 0, 0, 0, 0.99987054, 0.01609124, 0, -0.01609124, 0.99987054, -36.788208, 2.375629, 25.95349)
 
-[node name="Plank3" parent="Map/planks" instance=ExtResource("38_2do6p")]
+[node name="Plank3" parent="Map/planks" unique_id=205387390 instance=ExtResource("38_2do6p")]
 transform = Transform3D(1, 0, 0, 0, -0.09327423, 0.9956405, 0, -0.9956405, -0.09327423, -36.788208, 0.501499, 27.724478)
 
-[node name="Plank8" parent="Map/planks" instance=ExtResource("38_2do6p")]
+[node name="Plank8" parent="Map/planks" unique_id=1359380897 instance=ExtResource("38_2do6p")]
 transform = Transform3D(1, 0, 0, 0, 0.052039675, 0.99864507, 0, -0.99864507, 0.052039675, -36.788208, 0.38585538, 24.349842)
 
-[node name="Plank9" parent="Map/planks" instance=ExtResource("38_2do6p")]
+[node name="Plank9" parent="Map/planks" unique_id=843243654 instance=ExtResource("38_2do6p")]
 transform = Transform3D(-4.371139e-08, -1.0000001, 0, -0.9961551, 4.2375177e-08, 0.08760786, -0.08760786, -7.450581e-09, -0.99615514, -36.530766, 1.4482054, 26.134989)
 
-[node name="Plank2" parent="Map/planks" instance=ExtResource("38_2do6p")]
+[node name="Plank2" parent="Map/planks" unique_id=478330240 instance=ExtResource("38_2do6p")]
 transform = Transform3D(1, 0, 0, 0, 0.9998113, -0.019424295, 0, 0.019424295, 0.9998113, -37.663235, 2.375629, 25.95349)
 
-[node name="Plank4" parent="Map/planks" instance=ExtResource("39_yv81w")]
+[node name="Plank4" parent="Map/planks" unique_id=133820538 instance=ExtResource("39_yv81w")]
 transform = Transform3D(-0.050279196, 0, 0.9987352, 0, 1, 0, -0.9987352, 0, -0.050279196, -37.37258, 2.2013547, 27.140669)
 
-[node name="Plank5" parent="Map/planks" instance=ExtResource("39_yv81w")]
+[node name="Plank5" parent="Map/planks" unique_id=1494904727 instance=ExtResource("39_yv81w")]
 transform = Transform3D(0.07313706, 0.0031152223, 0.997317, -0.04255572, 0.99909407, 0, -0.9964135, -0.042441547, 0.07320336, -37.374718, 2.2013547, 26.25426)
 
-[node name="Plank6" parent="Map/planks" instance=ExtResource("39_yv81w")]
+[node name="Plank6" parent="Map/planks" unique_id=1669779508 instance=ExtResource("39_yv81w")]
 transform = Transform3D(-0.16870265, -0.0066430904, -0.9856446, -0.03934702, 0.9992256, 0, 0.9848813, 0.038782176, -0.16883339, -37.35856, 2.2013547, 24.932646)
 
-[node name="Plank7" parent="Map/planks" instance=ExtResource("39_yv81w")]
+[node name="Plank7" parent="Map/planks" unique_id=2020483897 instance=ExtResource("39_yv81w")]
 transform = Transform3D(-0.16402544, 0.02974046, -0.9860077, 0.17840724, 0.98395675, 0, 0.970189, -0.1759109, -0.16669986, -37.38593, 2.2013547, 25.587889)
 
-[node name="LargeCaveRoom1" parent="Map" instance=ExtResource("1_ihw2a")]
+[node name="LargeCaveRoom1" parent="Map" unique_id=1875606087 instance=ExtResource("1_ihw2a")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0574975, 0.007952929, -0.14899325)
 
-[node name="CaveHallwayCrawl" parent="Map" instance=ExtResource("2_37oky")]
+[node name="CaveHallwayCrawl" parent="Map" unique_id=978078770 instance=ExtResource("2_37oky")]
 transform = Transform3D(0.1402619, 0, 0.99011445, 0.074702784, 0.9971497, -0.010582569, -0.98729235, 0.07544863, 0.13986212, -0.5180702, 1.077538, 4.8227096)
 
-[node name="CaveHallwayCrawl2" parent="Map" instance=ExtResource("2_37oky")]
+[node name="CaveHallwayCrawl2" parent="Map" unique_id=714829695 instance=ExtResource("2_37oky")]
 transform = Transform3D(0.1402619, 0, 0.99011445, -0.025140792, 0.9996775, 0.0035615042, -0.9897952, -0.025391817, 0.1402167, -0.3286202, 1.077538, 5.411811)
 
-[node name="CaveHallway1" parent="Map" instance=ExtResource("3_vcrik")]
+[node name="CaveHallway1" parent="Map" unique_id=838876275 instance=ExtResource("3_vcrik")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0267906, 0.9335277, 13.162228)
 
-[node name="CaveStalagmitePillarSmall" parent="Map" instance=ExtResource("5_cmsra")]
+[node name="CaveStalagmitePillarSmall" parent="Map" unique_id=1700348592 instance=ExtResource("5_cmsra")]
 transform = Transform3D(0.9991243, 0.041840777, 0, -0.041840777, 0.9991243, 0, 0, 0, 1, -2.2135367, 0.93654525, 14.2087755)
 
-[node name="CaveWallTall" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall" parent="Map" unique_id=125835371 instance=ExtResource("6_ws6la")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2304726, 0.93085384, 15.924133)
 
-[node name="CaveWallTall4" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall4" parent="Map" unique_id=1450118953 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.9902462, -0.13932866, 0, 0.13932866, 0.9902462, 0, 0, 0, 1, 1.16853, 0.93085384, 20.63885)
 
-[node name="CaveShortWall" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall" parent="Map" unique_id=1899564440 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.004369085, 0.95800287, 0.28672543, -0.014596229, 0.28675866, -0.95789164, -0.99988395, 0, 0.015236102, -2.3988676, 0.5860331, 16.680439)
 
-[node name="CaveShortWall2" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall2" parent="Map" unique_id=512144912 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.004369085, 0.95800287, 0.28672543, -0.014596229, 0.28675866, -0.95789164, -0.99988395, 0, 0.015236102, -2.3988676, 0.5860331, 22.722296)
 
-[node name="CaveShortWall8" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall8" parent="Map" unique_id=1306966557 instance=ExtResource("7_yyory")]
 transform = Transform3D(-0.16641194, 0.97878164, 0.119556665, 0.015128388, -0.118698694, 0.992815, 0.98594034, 0.167025, 0.0049455017, -4.021537, 0.5860331, 23.325514)
 
-[node name="CaveShortWall10" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall10" parent="Map" unique_id=809419763 instance=ExtResource("7_yyory")]
 transform = Transform3D(0.10649625, 0.16351831, 0.98077536, -0.6189309, 0.782889, -0.063320056, -0.7781922, -0.6002889, 0.18458118, -4.474784, -1.1139463, 23.682123)
 
-[node name="CaveShortWall9" parent="Map" instance=ExtResource("7_yyory")]
+[node name="CaveShortWall9" parent="Map" unique_id=1634233927 instance=ExtResource("7_yyory")]
 transform = Transform3D(-0.11256878, 0.21446224, 0.9702239, 0.12817667, -0.9651376, 0.2282094, 0.9853422, 0.15004934, 0.08115535, -2.6828246, 2.3033695, 23.373571)
 
-[node name="CaveWallTall2" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall2" parent="Map" unique_id=1939614253 instance=ExtResource("6_ws6la")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7037456, 0.9885442, 19.629463)
 
-[node name="CaveWallTall3" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall3" parent="Map" unique_id=1438891187 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.94473743, -0.32674715, -0.026599444, -0.32782805, -0.9416225, -0.07665449, 0, 0.0811384, -0.99670285, -1.7037456, 1.4747734, 19.629463)
 
-[node name="CaveWallTall5" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall5" parent="Map" unique_id=2143677164 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.9554794, -0.07651035, -0.28496516, -0.10345221, -0.9913549, -0.08070305, -0.27632704, 0.106590375, -0.95513463, -2.701199, 1.32867, 14.635725)
 
-[node name="CaveWallTall6" parent="Map" instance=ExtResource("6_ws6la")]
+[node name="CaveWallTall6" parent="Map" unique_id=566417475 instance=ExtResource("6_ws6la")]
 transform = Transform3D(0.9805501, -0.17802487, 0.08263576, 0.15208532, 0.9553202, 0.2534434, -0.12406272, -0.23594618, 0.96381444, 1.1422429, -0.16585565, 7.9922285)
+
+[node name="CharacterBody3D" parent="." unique_id=1903810893 instance=ExtResource("8_37oky")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017566169, -0.55491364, -6.456534)
+
+[node name="Node3D" parent="." unique_id=1485933406 instance=ExtResource("45_0ul20")]
+transform = Transform3D(-0.99471253, 0, 0.10269853, 0, 1, 0, -0.10269853, 0, -0.99471253, -21.74165, 0.5018425, 26.221922)
 
 [connection signal="timeout" from="Stitcher/Timer" to="Stitcher" method="_on_timer_timeout"]

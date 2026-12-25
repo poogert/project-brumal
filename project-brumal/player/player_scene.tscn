@@ -13,6 +13,11 @@
 [ext_resource type="PackedScene" uid="uid://c8pgtyfm87bke" path="res://2D Assets/UI/aaronsUI_TW.tscn" id="10_3jmlc"]
 [ext_resource type="Texture2D" uid="uid://ce8qh7ff3cm7m" path="res://2D Assets/UI/UI assets/crosshari.png" id="11_x61a0"]
 
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_rrjt8"]
+frequency = 0.0186
+fractal_gain = 0.965
+fractal_weighted_strength = 1.0
+
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ciewh"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0khpw"]
@@ -28,6 +33,7 @@ size = Vector3(1.2277527, 2.522644, 1.6583786)
 disable_mode = 2
 slide_on_ceiling = false
 script = ExtResource("1_tr6w4")
+noise = SubResource("FastNoiseLite_rrjt8")
 dev_mode_check = false
 stand_col = NodePath("StandingCollision")
 crouch_col = NodePath("CrouchedCollision")

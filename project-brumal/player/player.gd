@@ -1,5 +1,6 @@
 extends CharacterBody3D
 class_name player
+@export var noise: FastNoiseLite
 @export var DEFAULT_SPEED: float = 3
 @export var CROUCH_SPEED: float = 2
 @export var CRAWL_SPEED: float = 1.5
@@ -10,7 +11,8 @@ class_name player
 @export var dev_mode_check: bool = true
 const DEV_MODE: float = 3.0
 const PLAYER_MODE: float = 1.0
-
+var ALIVE = true
+var input_dir := Vector2(0,0)
 const HEAD_CROUCH_OFFSET: float = -0.6
 const HEAD_CRAWL_OFFSET: float = -1.2
 const FOV_DEFAULT: float = 70.0
@@ -259,20 +261,25 @@ func _ready() -> void:
 		rope_detector.body_exited.connect(on_rope_exited)
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventMouseMotion:
-		camera.rotate_x(-event.relative.y * sensitivity)
-		if player_node:
-			player_node.rotate_y(-event.relative.x * sensitivity)
-		
-		# Clamp camera X rotation between -90 and 90 degrees
-		camera.rotation_degrees = Vector3(
-			clamp(camera.rotation_degrees.x, -90.0, 90.0),
-			camera.rotation_degrees.y,
-			camera.rotation_degrees.z
-		)
+	if ALIVE:
+		if event is InputEventMouseMotion:
+			camera.rotate_x(-event.relative.y * sensitivity)
+			if player_node:
+				player_node.rotate_y(-event.relative.x * sensitivity)
+			
+			# Clamp camera X rotation between -90 and 90 degrees
+			camera.rotation_degrees = Vector3(
+				clamp(camera.rotation_degrees.x, -90.0, 90.0),
+				camera.rotation_degrees.y,
+				camera.rotation_degrees.z
+			)
 
 func _process(delta: float) -> void:
 	_handle_fov()
+	match playerdata.health:
+		var x when x<1:
+			set_state(MovementState.CRAWLING)
+			ALIVE = false
 	_handle_input()
 
 func _physics_process(delta: float) -> void:
@@ -300,99 +307,103 @@ func _handle_input() -> void:
 	# Close window
 	if Input.is_action_just_pressed("escape"):
 		get_tree().quit()
+	if(ALIVE):
+		# Debug print
+		if Input.is_action_just_pressed("debug print"):
+			print_items()
 
-	# Debug print
-	if Input.is_action_just_pressed("debug print"):
-		print_items()
+		# Items
+		if Input.is_action_just_pressed("itemone"):
+			await set_item(Items.LAMP, lamp_scene)
+		if Input.is_action_just_pressed("itemtwo"):
+			await set_item(Items.PICKAXE, pickaxe_scene)
+		if Input.is_action_just_pressed("itemthree"):
+			await set_item(Items.FLARE, flare_scene)
+		if Input.is_action_just_pressed("itemfour"):
+			await set_item(Items.GHOOK, ghook_scene)
+		if Input.is_action_just_pressed("itemfive"):
+			await set_item(Items.GHOOK, CHAINSAW_scene)
 
-	# Items
-	if Input.is_action_just_pressed("itemone"):
-		await set_item(Items.LAMP, lamp_scene)
-	if Input.is_action_just_pressed("itemtwo"):
-		await set_item(Items.PICKAXE, pickaxe_scene)
-	if Input.is_action_just_pressed("itemthree"):
-		await set_item(Items.FLARE, flare_scene)
-	if Input.is_action_just_pressed("itemfour"):
-		await set_item(Items.GHOOK, ghook_scene)
-	if Input.is_action_just_pressed("itemfive"):
-		await set_item(Items.GHOOK, CHAINSAW_scene)
+		# Crouching
+		if Input.is_action_just_pressed("crouch"):
+			if is_neutral_state():
+				finished_lowering = false
+				set_state(MovementState.CROUCHING)
+				if stand_col: stand_col.disabled = true
+				speed = CROUCH_SPEED * DEV_MODE if dev_mode_check else CROUCH_SPEED * PLAYER_MODE
+				lerp_head_height(HEAD_CROUCH_OFFSET)
+			elif can_un_crouch_check():
+				finished_lowering = true
+				set_default_state()
+				if stand_col: stand_col.disabled = false
+				set_default_speed()
+				reset_head_height()
 
-	# Crouching
-	if Input.is_action_just_pressed("crouch"):
-		if is_neutral_state():
-			finished_lowering = false
-			set_state(MovementState.CROUCHING)
-			if stand_col: stand_col.disabled = true
-			speed = CROUCH_SPEED * DEV_MODE if dev_mode_check else CROUCH_SPEED * PLAYER_MODE
-			lerp_head_height(HEAD_CROUCH_OFFSET)
-		elif can_un_crouch_check():
-			finished_lowering = true
-			set_default_state()
-			if stand_col: stand_col.disabled = false
-			set_default_speed()
-			reset_head_height()
+		# Crawling
+		if Input.is_action_just_pressed("crawl"):
+			if is_neutral_state():
+				finished_lowering = false
+				set_state(MovementState.CRAWLING)
+				if stand_col: stand_col.disabled = true
+				speed = CRAWL_SPEED * DEV_MODE if dev_mode_check else CRAWL_SPEED * PLAYER_MODE
+				lerp_head_height(HEAD_CRAWL_OFFSET)
+			elif can_un_crouch_check():
+				finished_lowering = true
+				set_default_state()
+				if stand_col: stand_col.disabled = false
+				set_default_speed()
+				reset_head_height()
 
-	# Crawling
-	if Input.is_action_just_pressed("crawl"):
-		if is_neutral_state():
-			finished_lowering = false
-			set_state(MovementState.CRAWLING)
-			if stand_col: stand_col.disabled = true
-			speed = CRAWL_SPEED * DEV_MODE if dev_mode_check else CRAWL_SPEED * PLAYER_MODE
-			lerp_head_height(HEAD_CRAWL_OFFSET)
-		elif can_un_crouch_check():
-			finished_lowering = true
-			set_default_state()
-			if stand_col: stand_col.disabled = false
-			set_default_speed()
-			reset_head_height()
+		# Sprinting
+		if Input.is_action_pressed("sprint") and is_neutral_state() and has_min_action_stamina(SPRINT_USAGE_RATE):
+			set_state(MovementState.RUNNING)
+			speed = SPRINT_SPEED * DEV_MODE if dev_mode_check else SPRINT_SPEED * PLAYER_MODE
+			target_fov = FOV_SPRINT
 
-	# Sprinting
-	if Input.is_action_pressed("sprint") and is_neutral_state() and has_min_action_stamina(SPRINT_USAGE_RATE):
-		set_state(MovementState.RUNNING)
-		speed = SPRINT_SPEED * DEV_MODE if dev_mode_check else SPRINT_SPEED * PLAYER_MODE
-		target_fov = FOV_SPRINT
+		if Input.is_action_just_released("sprint") and current_state == MovementState.RUNNING:
+			stop_sprint()
 
-	if Input.is_action_just_released("sprint") and current_state == MovementState.RUNNING:
-		stop_sprint()
+		# Leaning
+		if Input.is_action_pressed("LeanLeft"):
+			leaning_check = true
+			target_rotation_z = ROTATION_AMOUNT
+		if Input.is_action_just_released("LeanLeft"):
+			leaning_check = false
+			target_rotation_z = 0.0
+		if Input.is_action_pressed("LeanRight"):
+			leaning_check = true
+			target_rotation_z = -ROTATION_AMOUNT
+		if Input.is_action_just_released("LeanRight"):
+			leaning_check = false
+			target_rotation_z = 0.0
 
-	# Leaning
-	if Input.is_action_pressed("LeanLeft"):
-		leaning_check = true
-		target_rotation_z = ROTATION_AMOUNT
-	if Input.is_action_just_released("LeanLeft"):
-		leaning_check = false
-		target_rotation_z = 0.0
-	if Input.is_action_pressed("LeanRight"):
-		leaning_check = true
-		target_rotation_z = -ROTATION_AMOUNT
-	if Input.is_action_just_released("LeanRight"):
-		leaning_check = false
-		target_rotation_z = 0.0
+		# Jumping
+		if Input.is_action_just_pressed("jump") and is_on_floor() and has_min_action_stamina(JUMP_USAGE_RATE) and not is_on_rope:
+			velocity.y = jump_velocity
+			jump_drain_stamina()
 
-	# Jumping
-	if Input.is_action_just_pressed("jump") and is_on_floor() and has_min_action_stamina(JUMP_USAGE_RATE) and not is_on_rope:
-		velocity.y = jump_velocity
-		jump_drain_stamina()
+		if Input.is_action_pressed("jump") and is_on_rope:
+			velocity.y = CLIMBING_SPEED
 
-	if Input.is_action_pressed("jump") and is_on_rope:
-		velocity.y = CLIMBING_SPEED
-
-	if Input.is_action_just_released("jump") and is_on_rope:
-		velocity.y = 0.0
+		if Input.is_action_just_released("jump") and is_on_rope:
+			velocity.y = 0.0
 
 func _handle_movement(delta: float) -> void:
 	var vel = velocity
-
+	
 	if not is_on_floor() and not is_on_rope:
 		vel += get_gravity() * delta
 		PlayerData.IsInAir = true
 	else:
 		PlayerData.IsInAir = false
+	if(ALIVE):
+		input_dir = Input.get_vector("left", "right", "forward", "backward")
+	else:
+		input_dir.x = 0
+		input_dir.y = 0
 
-	var input_dir := Input.get_vector("left", "right", "forward", "backward")
 	var direction := (head.global_transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
-
+	
 	if direction != Vector3.ZERO:
 		if current_state == MovementState.IDLE:
 			set_state(MovementState.WALKING)
@@ -419,10 +430,13 @@ func _handle_bobbing(delta: float) -> void:
 		var bob_hand := sin(bob_time + HAND_OFFSET) * 0.06
 
 		var het = headeffects.transform
+		if(playerdata.health < 75):
+			het.origin.x = bob * ((playerdata.health * noise.get_noise_1d(delta)) * 200 - 1)
 		het.origin.y = bob
 		headeffects.transform = het
 
 		var hand = handeffects.transform
+		hand.origin.x = bob_hand * ((playerdata.health * noise.get_noise_1d(delta)) * 200 - 1)
 		hand.origin.y = bob_hand
 		handeffects.transform = hand
 	else:

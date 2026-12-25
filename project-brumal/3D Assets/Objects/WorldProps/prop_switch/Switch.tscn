@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=4 uid="uid://c5cwdcujmfd8v"]
+[gd_scene format=4 uid="uid://c5cwdcujmfd8v"]
 
 [ext_resource type="Texture2D" uid="uid://khn6566hakl1" path="res://3D Assets/Objects/WorldProps/prop_switch/switchhandle/SwitchHandle_Switch.png" id="1_aiv04"]
 [ext_resource type="Script" uid="uid://crejro67n23qc" path="res://3D Assets/Objects/WorldProps/prop_switch/switch.gd" id="1_mvaax"]
@@ -254,36 +254,36 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_62svj")
 
-[node name="Switch" type="Node3D"]
+[node name="Switch" type="Node3D" unique_id=320292026]
 script = ExtResource("1_mvaax")
 
-[node name="SwitchHandle" type="Node3D" parent="."]
+[node name="SwitchHandle" type="Node3D" parent="." unique_id=1620860534]
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0.073449254, 0, 0)
 
-[node name="Cylinder_010" type="MeshInstance3D" parent="SwitchHandle"]
+[node name="Cylinder_010" type="MeshInstance3D" parent="SwitchHandle" unique_id=266957697]
 transform = Transform3D(0, 0.7, 0, -0.7, 0, 0, 0, 0, 0.7, 0.06278913, 0, 0)
 gi_mode = 2
 mesh = SubResource("ArrayMesh_p6odh")
 skeleton = NodePath("")
 
-[node name="SwitchHousing" type="StaticBody3D" parent="."]
+[node name="SwitchHousing" type="StaticBody3D" parent="." unique_id=959879384]
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)
 visible = false
 
-[node name="Cylinder_007" type="MeshInstance3D" parent="SwitchHousing"]
+[node name="Cylinder_007" type="MeshInstance3D" parent="SwitchHousing" unique_id=414226771]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
 gi_mode = 2
 mesh = SubResource("ArrayMesh_xciwc")
 skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="SwitchHousing"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SwitchHousing" unique_id=749100497]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("ConvexPolygonShape3D_eqp7c")
 
-[node name="SwitchHousingBrass" type="Node3D" parent="."]
+[node name="SwitchHousingBrass" type="Node3D" parent="." unique_id=1619730093]
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)
 
-[node name="BrassHousingMesh" type="MeshInstance3D" parent="SwitchHousingBrass"]
+[node name="BrassHousingMesh" type="MeshInstance3D" parent="SwitchHousingBrass" unique_id=1801206824]
 material_overlay = SubResource("ShaderMaterial_svf6b")
 gi_mode = 2
 mesh = SubResource("ArrayMesh_6cbuc")

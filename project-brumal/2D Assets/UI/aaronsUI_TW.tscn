@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://c8pgtyfm87bke"]
+[gd_scene format=3 uid="uid://c8pgtyfm87bke"]
 
 [ext_resource type="Script" uid="uid://ccr3hx5pc5vlv" path="res://2D Assets/UI/hotbarButtonManager.gd" id="1_3sp5r"]
 [ext_resource type="Texture2D" uid="uid://blqmnm1k5m13o" path="res://2D Assets/UI/UI assets/ItemSlotsBackpack.png" id="1_thwdi"]
@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dnn24t7tqp5ir" path="res://2D Assets/UI (2)/CharlieUI/CharlieUiStanceStand.png" id="3_gt3wb"]
 [ext_resource type="Texture2D" uid="uid://c3ntjbf8ryp8k" path="res://2D Assets/UI (2)/CharlieUI/CharlieUiStanceCrouch.png" id="4_gbe71"]
 [ext_resource type="Texture2D" uid="uid://c85j2s4ggl6dk" path="res://2D Assets/UI (2)/CharlieUI/CharlieUiStanceCrawl.png" id="5_4itnv"]
+[ext_resource type="Texture2D" uid="uid://koxqvlv2k6qb" path="res://2D Assets/UI (2)/CharlieUI/BloodyMess.png" id="5_rrjt8"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vxycp"]
 texture = ExtResource("1_thwdi")
@@ -51,7 +52,28 @@ region_rect = Rect2(384, 0, 128, 128)
 texture = ExtResource("1_thwdi")
 region_rect = Rect2(384, 0, 128, 128)
 
-[node name="AaronsUiTw" type="Control"]
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_rmtvx"]
+frames = 3
+one_shot = true
+frame_0/texture = ExtResource("3_gt3wb")
+frame_1/texture = ExtResource("4_gbe71")
+frame_1/duration = 1.0
+frame_2/texture = ExtResource("5_4itnv")
+frame_2/duration = 1.0
+
+[sub_resource type="Gradient" id="Gradient_rrjt8"]
+interpolation_mode = 2
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.32421875, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0.23, 0, 0.015333319, 1, 0.22770017, 6.437488e-07, 0.015158798, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3yb1x"]
+gradient = SubResource("Gradient_rrjt8")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(2.75, 1)
+
+[node name="AaronsUiTw" type="Control" unique_id=1250747177]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -59,13 +81,20 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HotbarMenu" type="MarginContainer" parent="." node_paths=PackedStringArray("menu_screen", "buttonPic", "buttonFlare", "buttonLight", "buttonGrapple")]
+[node name="HotbarMenu" type="MarginContainer" parent="." unique_id=1103691071 node_paths=PackedStringArray("menu_screen", "buttonPic", "buttonFlare", "buttonLight", "buttonGrapple")]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
 anchor_bottom = 1.0
+offset_left = 309.0
+offset_top = -702.0
+offset_right = 1009.0
+offset_bottom = -552.0
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
 script = ExtResource("1_3sp5r")
 menu_screen = NodePath("VBoxContainer")
 buttonPic = NodePath("VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer/PicButton")
@@ -73,24 +102,24 @@ buttonFlare = NodePath("VBoxContainer/baseMenuScreen/NinePatchRect/MarginContain
 buttonLight = NodePath("VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer/LightButton")
 buttonGrapple = NodePath("VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer/GrappleButton")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HotbarMenu"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HotbarMenu" unique_id=1588631820]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 8
 theme_override_constants/separation = 30
 
-[node name="baseMenuScreen" type="MarginContainer" parent="HotbarMenu/VBoxContainer"]
+[node name="baseMenuScreen" type="MarginContainer" parent="HotbarMenu/VBoxContainer" unique_id=173124789]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="NinePatchRect" type="NinePatchRect" parent="HotbarMenu/VBoxContainer/baseMenuScreen"]
+[node name="NinePatchRect" type="NinePatchRect" parent="HotbarMenu/VBoxContainer/baseMenuScreen" unique_id=1748485465]
 layout_mode = 2
 patch_margin_left = 350
 patch_margin_top = 150
 patch_margin_right = 350
 
-[node name="MarginContainer" type="MarginContainer" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect"]
+[node name="MarginContainer" type="MarginContainer" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect" unique_id=2062088873]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -98,11 +127,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer" unique_id=1105433588]
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="PicButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer"]
+[node name="PicButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer" unique_id=1118879015]
 custom_minimum_size = Vector2(125, 125)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -110,7 +139,7 @@ size_flags_vertical = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_vxycp")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_143ap")
 
-[node name="FlareButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer"]
+[node name="FlareButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer" unique_id=68116115]
 custom_minimum_size = Vector2(125, 125)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -118,7 +147,7 @@ size_flags_vertical = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_sf0lj")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_3sp5r")
 
-[node name="LightButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer"]
+[node name="LightButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer" unique_id=1511427109]
 custom_minimum_size = Vector2(125, 125)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -126,7 +155,7 @@ size_flags_vertical = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_a84ms")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_n8xg5")
 
-[node name="GrappleButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer"]
+[node name="GrappleButton" type="Button" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect/MarginContainer/HBoxContainer" unique_id=1783699994]
 custom_minimum_size = Vector2(125, 125)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -134,40 +163,78 @@ size_flags_vertical = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_kefjd")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_bxlry")
 
-[node name="Seperator" type="Control" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect"]
+[node name="Seperator" type="Control" parent="HotbarMenu/VBoxContainer/baseMenuScreen/NinePatchRect" unique_id=772007103]
 anchors_preset = 0
 offset_top = -30.0
 offset_bottom = -30.0
 
-[node name="Container" type="Container" parent="."]
-layout_mode = 0
-offset_left = 101.0
-offset_top = 64.0
-offset_right = 141.0
-offset_bottom = 104.0
-scale = Vector2(19.920002, 18.279999)
+[node name="Container" type="Container" parent="." unique_id=399868126]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -200.0
+offset_right = 20.0
+offset_bottom = -200.0
+grow_vertical = 0
+scale = Vector2(0.75, 0.75)
 script = ExtResource("3_4itnv")
 
-[node name="CrouchSprite" type="TextureRect" parent="Container"]
-visible = false
-layout_mode = 2
-texture = ExtResource("4_gbe71")
-expand_mode = 3
-stretch_mode = 4
-
-[node name="CrawlSprite" type="TextureRect" parent="Container"]
-visible = false
-layout_mode = 2
-texture = ExtResource("5_4itnv")
-expand_mode = 3
-stretch_mode = 4
-
-[node name="StandSprite" type="TextureRect" parent="."]
+[node name="StandSprite" type="TextureRect" parent="." unique_id=1473851164]
+modulate = Color(1, 1, 1, 0.78431374)
+clip_children = 2
 layout_mode = 0
-offset_left = 1.0
-offset_top = 3.0
-offset_right = 167.0
-offset_bottom = 215.0
-texture = ExtResource("3_gt3wb")
-expand_mode = 3
+offset_left = 8.23494
+offset_top = 444.49725
+offset_right = 174.23494
+offset_bottom = 700.49725
+texture = SubResource("AnimatedTexture_rmtvx")
 stretch_mode = 4
+
+[node name="Dead" type="TextureRect" parent="StandSprite" unique_id=1608004910]
+visible = false
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 180.0
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_rrjt8")
+stretch_mode = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="StandSprite" unique_id=363352106]
+modulate = Color(0, 0.16683318, 0.91, 1)
+clip_contents = true
+layout_mode = 0
+offset_left = 3.7650604
+offset_top = 2.5027466
+offset_right = 102.76506
+offset_bottom = 258.50275
+step = 1.0
+value = 13.0
+fill_mode = 3
+show_percentage = false
+
+[node name="CrouchSprite" type="TextureRect" parent="StandSprite/ProgressBar" unique_id=365415355]
+visible = false
+layout_mode = 0
+offset_right = 99.0
+offset_bottom = 256.0
+texture = ExtResource("4_gbe71")
+stretch_mode = 4
+
+[node name="CrawlSprite" type="TextureRect" parent="StandSprite/ProgressBar" unique_id=1650970765]
+visible = false
+layout_mode = 0
+offset_right = 99.0
+offset_bottom = 256.0
+texture = ExtResource("5_4itnv")
+stretch_mode = 4
+
+[node name="Hurt" type="TextureRect" parent="." unique_id=555974441]
+modulate = Color(0.7507996, 0.7507996, 0.7507996, 1)
+layout_mode = 0
+offset_top = -100.0
+offset_right = 64.0
+offset_bottom = -36.0
+scale = Vector2(20, 15)
+texture = SubResource("GradientTexture2D_3yb1x")

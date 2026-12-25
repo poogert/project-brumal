@@ -24,21 +24,25 @@ func _ready() -> void:
 	state_machine.start(EQUIP)
 
 
-func _process(delta: float) -> void:
+func _physics_process(delta: float) -> void:
+	print(holding_timer)
 	
-	if ( not (Input.is_action_just_pressed("leftclick")) ):
+	var is_running_and_not_holding: bool = (get_player_state() == "RUNNING") and (is_holding == false)
+	var is_not_running_and_not_holding: bool = (get_player_state() != "RUNNING") and (is_holding == false)
+	if ( not (Input.is_action_pressed("leftclick")) ):
+		is_holding = false
+		if (is_running_and_not_holding):
+			state_machine.travel(SPRINT)
+		elif ( is_not_running_and_not_holding ):
+			state_machine.travel(IDLE)
 		return
 	
-	var is_running_and_not_holding: bool = (get_player_state() == "running") and (is_holding == false)
-	var is_not_running_and_not_holding: bool = (get_player_state() != "running") and (is_holding == false)
+	
+
 	
 	var is_miss: bool = state_machine.get_current_node() == MISS
 	var is_hit: bool = state_machine.get_current_node() == HIT
-	
-	if (is_running_and_not_holding):
-		state_machine.travel(SPRINT)
-	elif ( is_not_running_and_not_holding ):
-		state_machine.travel(IDLE)
+
 		
 	if ( not is_miss and not is_hit ):
 		holding_timer += delta
@@ -95,7 +99,9 @@ func find_object(target: Node) -> Node:
 
 	
 func get_player_state():
+	print(playerdata.CurrentState)
 	return playerdata.CurrentState
+	
 
 func get_player_collider() -> Node:
 	return playerdata.collider

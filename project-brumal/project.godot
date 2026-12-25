@@ -15,6 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="project_brumal"
+config/version="1.0.0"
 run/main_scene="uid://c86q2ic77i40y"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 boot_splash/bg_color=Color(0.14050123, 5.0055983e-06, 0.6258102, 1)
@@ -24,6 +25,7 @@ boot_splash/bg_color=Color(0.14050123, 5.0055983e-06, 0.6258102, 1)
 PlayerStateController="*res://player/PlayerStateController.cs"
 PlayerScript="*res://player/playerone.cs"
 PlayerData="*res://player/PlayerData.cs"
+DebugMenu="*uid://cggqb75a8w8r"
 
 [display]
 
@@ -38,7 +40,7 @@ project/assembly_name="project_brumal"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/asset_placer/plugin.cfg")
+enabled=PackedStringArray("res://addons/PathMesh3D/plugin.cfg", "res://addons/asset_placer/plugin.cfg")
 
 [global_group]
 

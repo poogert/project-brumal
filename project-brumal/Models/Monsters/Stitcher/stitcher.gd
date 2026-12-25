@@ -2,7 +2,7 @@ extends Node3D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var animation_tree: AnimationTree = $AnimationTree
 @onready var area_3d: Area3D = $Area3D
-
+@export var Player: CharacterBody3D
 @onready var timer: Timer = $Timer
 
 var check1 = true
@@ -13,7 +13,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if (area_3d.overlaps_body($"../Player") && check1 == true):
+	if (area_3d.overlaps_body(Player) && check1 == true):
 		check1 = false
 		print("contact")
 		timer.start()

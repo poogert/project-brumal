@@ -1,11 +1,21 @@
-[gd_scene load_steps=6 format=4 uid="uid://02kbbpsgn64d"]
+[gd_scene format=4 uid="uid://02kbbpsgn64d"]
 
-[ext_resource type="Texture2D" uid="uid://cuuga68l7g2s0" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveDecor/CaveBoulder/CaveBoulder_CaveWall2.png" id="1_3byth"]
+[ext_resource type="Texture2D" uid="uid://dh0q30hlins2q" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveRooms/roombig2exit/room2door_CaveWall2.png" id="1_giyti"]
+[ext_resource type="Texture2D" uid="uid://c2mfdel7nnf7q" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveRooms/roombig2exit/CaveWall2_displacement.png" id="2_6xmac"]
+[ext_resource type="Texture2D" uid="uid://blsr7kkewh2b3" path="res://3D Assets/MapChunks/MapSegments/CaveSegments/CaveRooms/LargeCaveRoom1/CaveWallNormapMap.png" id="3_3fpof"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_isdp3"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6xecu"]
 resource_name = "CaveText2"
 cull_mode = 2
-albedo_texture = ExtResource("1_3byth")
+albedo_texture = ExtResource("1_giyti")
+normal_enabled = true
+normal_texture = ExtResource("3_3fpof")
+bent_normal_texture = ExtResource("2_6xmac")
+heightmap_scale = -5.97
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_texture = ExtResource("2_6xmac")
 texture_filter = 2
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_gnwg5"]
@@ -30,7 +40,7 @@ _surfaces = [{
 "format": 34896613399,
 "index_count": 84,
 "index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACQAKAAsADAANAA4ADwAQABEAEgATABQAFQAWABcAGAAZABoAGwAcAB0AHgAfACAAIQAiACMAJAAlACYAJwAoACkAKgArACwALQAuAC8AMAAxADIAMwA0ADUANgA3ADgAOQA6ADsAPAA9AD4APwBAAEEAQgBDAEQARQBGAEcASABJAEoASwBMAE0ATgBPAFAAUQBSAFMA"),
-"material": SubResource("StandardMaterial3D_isdp3"),
+"material": SubResource("StandardMaterial3D_6xecu"),
 "name": "CaveText2",
 "primitive": 3,
 "uv_scale": Vector4(2, 2, 0, 0),
@@ -43,15 +53,15 @@ shadow_mesh = SubResource("ArrayMesh_gnwg5")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_r1yca"]
 data = PackedVector3Array(1.0001, -0.63019997, 0.7291, 1.1388999, -0.7039, 0, 0.4973, -0.9278, -0.6774, 1.0001, -0.63019997, 0.7291, 0.986, 0.3297, -0.3083, 1.1388999, -0.7039, 0, -0.50519997, -0.4797, 1.1395999, 0.19559999, 0.4847, 1.0081999, 1.0001, -0.63019997, 0.7291, 1.0001, -0.63019997, 0.7291, 0.19559999, 0.4847, 1.0081999, 0.986, 0.3297, -0.3083, 0.466, -0.5923, -0.9539, 0.986, 0.3297, -0.3083, 0.3525, 0.6155, -0.8294, -0.75259995, 0.4725, 0.5108, -0.3885, 0.99499995, -0.039899997, 0.19559999, 0.4847, 1.0081999, -0.76949996, 0.39229998, -0.3938, -0.3885, 0.99499995, -0.039899997, -0.75259995, 0.4725, 0.5108, 0.0823, 0.83919996, 0.1469, 0.3525, 0.6155, -0.8294, 0.986, 0.3297, -0.3083, 0.3525, 0.6155, -0.8294, 0.0823, 0.83919996, 0.1469, -0.3885, 0.99499995, -0.039899997, 0.3525, 0.6155, -0.8294, -0.3885, 0.99499995, -0.039899997, -0.2616, 0.54649997, -1.0079, -0.2616, 0.54649997, -1.0079, -0.3885, 0.99499995, -0.039899997, -0.76949996, 0.39229998, -0.3938, -0.3885, 0.99499995, -0.039899997, 0.0823, 0.83919996, 0.1469, 0.19559999, 0.4847, 1.0081999, -0.59499997, -0.20989999, -0.9503, -0.2616, 0.54649997, -1.0079, -0.76949996, 0.39229998, -0.3938, -0.76949996, 0.39229998, -0.3938, -0.75259995, 0.4725, 0.5108, -1.0164, -0.5731, 0.2668, -0.50519997, -0.4797, 1.1395999, -0.75259995, 0.4725, 0.5108, 0.19559999, 0.4847, 1.0081999, 0.19559999, 0.4847, 1.0081999, 0.0823, 0.83919996, 0.1469, 0.986, 0.3297, -0.3083, 0.3525, 0.6155, -0.8294, -0.2616, 0.54649997, -1.0079, 0.466, -0.5923, -0.9539, 0.466, -0.5923, -0.9539, -0.2616, 0.54649997, -1.0079, -0.59499997, -0.20989999, -0.9503, -0.59499997, -0.20989999, -0.9503, -0.76949996, 0.39229998, -0.3938, -0.653, -0.5715, -0.45369998, -0.653, -0.5715, -0.45369998, -0.76949996, 0.39229998, -0.3938, -1.0164, -0.5731, 0.2668, -1.0164, -0.5731, 0.2668, -0.75259995, 0.4725, 0.5108, -0.50519997, -0.4797, 1.1395999, 1.1388999, -0.7039, 0, 0.986, 0.3297, -0.3083, 0.466, -0.5923, -0.9539, 0.4973, -0.9278, -0.6774, 0.466, -0.5923, -0.9539, -0.59499997, -0.20989999, -0.9503, 0.4973, -0.9278, -0.6774, -0.59499997, -0.20989999, -0.9503, -0.653, -0.5715, -0.45369998, -0.653, -0.5715, -0.45369998, -1.0164, -0.5731, 0.2668, 0.4973, -0.9278, -0.6774, 0.4973, -0.9278, -0.6774, -1.0164, -0.5731, 0.2668, -0.50519997, -0.4797, 1.1395999, 1.1388999, -0.7039, 0, 0.466, -0.5923, -0.9539, 0.4973, -0.9278, -0.6774, 0.4973, -0.9278, -0.6774, -0.50519997, -0.4797, 1.1395999, 1.0001, -0.63019997, 0.7291)
 
-[node name="CaveBoulder" type="Node3D"]
+[node name="CaveBoulder" type="Node3D" unique_id=85305466]
 transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0, 0)
 
-[node name="Icosphere" type="MeshInstance3D" parent="."]
+[node name="Icosphere" type="MeshInstance3D" parent="." unique_id=1776592781]
 transform = Transform3D(0.9800528, -0.104639456, -0.16895857, 0.06517476, 0.97237074, -0.22415927, 0.18774629, 0.2086761, 0.9597946, 0, 0, 0)
 mesh = SubResource("ArrayMesh_cksa1")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Icosphere"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Icosphere" unique_id=47803829]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Icosphere/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Icosphere/StaticBody3D" unique_id=396012510]
 shape = SubResource("ConcavePolygonShape3D_r1yca")
