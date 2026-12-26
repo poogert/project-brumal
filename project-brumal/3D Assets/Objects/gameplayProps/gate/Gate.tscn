@@ -4,10 +4,12 @@
 [ext_resource type="Texture2D" uid="uid://bw23cjnmuckp8" path="res://3D Assets/Objects/gameplayProps/gate/gateNewtest_WireGate.png" id="1_ni2ex"]
 [ext_resource type="Texture2D" uid="uid://bj2unlremn20l" path="res://3D Assets/Objects/gameplayProps/gate/gateNewtest_MetalWalkwaySupport.png" id="2_hx6yk"]
 [ext_resource type="Animation" uid="uid://ddbooq4oyjcm6" path="res://3D Assets/Objects/gameplayProps/gate/GBClose.res" id="3_1fwf2"]
+[ext_resource type="Texture2D" uid="uid://dk3db4nqiqbc0" path="res://3D Assets/Objects/gameplayProps/gate/WireGateNormal.png" id="3_m5bka"]
 [ext_resource type="Animation" uid="uid://5ewqgn7qrd6p" path="res://3D Assets/Objects/gameplayProps/gate/GBOpen.res" id="4_2ygba"]
 [ext_resource type="Texture2D" uid="uid://cxa45f4ucvyuq" path="res://3D Assets/Objects/gameplayProps/gate/GateBody_Concrete1.png" id="5_2ygba"]
 [ext_resource type="PackedScene" uid="uid://c1p2baivkuvf0" path="res://3D Assets/Objects/gameplayProps/gate/FenceWound.glb" id="6_s1y0s"]
 [ext_resource type="Texture2D" uid="uid://bbhwa0wouphm0" path="res://3D Assets/Objects/gameplayProps/gate/leverRed_LeverHandle.png" id="8_0wrds"]
+[ext_resource type="Texture2D" uid="uid://uex8ut7ld5hx" path="res://3D Assets/Objects/gameplayProps/gate/Concrete1normal.png" id="8_snubd"]
 [ext_resource type="Script" uid="uid://behof7eu8smxa" path="res://3D Assets/Objects/gameplayProps/gate/Lever.gd" id="8_xknih"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1fwf2"]
@@ -17,6 +19,8 @@ cull_mode = 2
 albedo_texture = ExtResource("1_ni2ex")
 metallic = 0.4409091
 roughness = 0.6227273
+normal_enabled = true
+normal_texture = ExtResource("3_m5bka")
 uv1_triplanar = true
 uv1_triplanar_sharpness = 150.0
 texture_filter = 2
@@ -123,6 +127,9 @@ _data = {
 resource_name = "Material.039"
 cull_mode = 2
 albedo_texture = ExtResource("5_2ygba")
+normal_enabled = true
+normal_scale = 0.6
+normal_texture = ExtResource("8_snubd")
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 

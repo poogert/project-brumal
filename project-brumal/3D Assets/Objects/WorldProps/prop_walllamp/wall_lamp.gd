@@ -4,8 +4,8 @@ var omnilight: OmniLight3D
 @export var _switch: Switch
 
 func _ready() -> void:
-	await  _switch
-	_switch.switch_status.connect(_on_switch_status_reached_signal)
+	if _switch != null:
+		_switch.switch_status.connect(_on_switch_status_reached_signal)
 	omnilight = get_node("LightBulb/Bulb") as OmniLight3D
 	print( str(omnilight) + " <--- omnilight")
 

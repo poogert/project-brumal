@@ -4,6 +4,7 @@ extends Node3D
 @export var _switch: Switch
 @export var Opened = true
 @onready var Lever = $GateBody/leverRed
+var StartClosed = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if _switch != null:
@@ -12,15 +13,21 @@ func _ready() -> void:
 		Lever.lever_status.connect(_on_switch_status_reached_signal)
 		
 	if Opened:
-		animation_player.play("GBClose")
+		animation_player.play("GBOpen")
 	else:
-		pass
+		StartClosed = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _on_switch_status_reached_signal(switch_toggle: bool) -> void:
 	Opened = !Opened
-	if Opened:
-		animation_player.play("GBClose")
+	if StartClosed:
+		if Opened:
+			animation_player.play("GBClose")
+		else:
+			animation_player.play("GBOpen")
 	else:
-		animation_player.play("GBOpen")
+		if Opened:
+			animation_player.play("GBOpen")
+		else:
+			animation_player.play("GBClose")
